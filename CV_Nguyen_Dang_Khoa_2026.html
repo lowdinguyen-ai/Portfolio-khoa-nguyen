@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>CV - Nguyễn Đăng Khoa - Kiến trúc sư Cảnh quan</title>
+<style>
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #222629;
+    background: #eef1ef;
+    line-height: 1.48;
+    font-size: 10.2pt;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 12mm auto;
+    background: #ffffff;
+    display: grid;
+    grid-template-columns: 66mm 1fr;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  }
+  @media print {
+    body { background: #ffffff; }
+    .page {
+      margin: 0;
+      box-shadow: none;
+      width: 210mm;
+      min-height: 297mm;
+    }
+  }
+
+  /* Sidebar */
+  .sidebar {
+    background: #1f3327;
+    color: #f3f5f4;
+    padding: 18mm 8mm 14mm 9mm;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .monogram {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 2px solid #8fb399;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20pt;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #d6e6db;
+    margin-bottom: 4px;
+  }
+  .side-section h3 {
+    font-size: 9.5pt;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #9ec4aa;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding-bottom: 4px;
+    margin-bottom: 8px;
+  }
+  .contact-item {
+    font-size: 9.2pt;
+    margin-bottom: 5px;
+    word-break: break-word;
+  }
+  .contact-label {
+    color: #a7b8ad;
+    font-size: 8.2pt;
+    display: block;
+  }
+  .edu-school {
+    font-weight: 700;
+    font-size: 9.6pt;
+    color: #ffffff;
+    margin-bottom: 3px;
+  }
+  .edu-meta {
+    font-size: 8.9pt;
+    color: #dce5df;
+    margin-bottom: 4px;
+  }
+  .side-list {
+    list-style: none;
+  }
+  .side-list li {
+    font-size: 9pt;
+    color: #e4ebe6;
+    margin-bottom: 5px;
+    padding-left: 10px;
+    position: relative;
+  }
+  .side-list li::before {
+    content: "•";
+    color: #8fb399;
+    position: absolute;
+    left: 0;
+  }
+  .software-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .tag {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(158,196,170,0.35);
+    color: #eef5f0;
+    font-size: 8.4pt;
+    padding: 3px 7px;
+    border-radius: 3px;
+  }
+
+  /* Main Content */
+  .main {
+    padding: 16mm 13mm 14mm 12mm;
+  }
+  .header {
+    border-bottom: 2px solid #1f3327;
+    padding-bottom: 10px;
+    margin-bottom: 13px;
+  }
+  .role-badge {
+    font-size: 9.5pt;
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+    color: #3d634c;
+    font-weight: 700;
+    margin-bottom: 2px;
+  }
+  .header h1 {
+    font-size: 22pt;
+    font-weight: 800;
+    color: #16241b;
+    letter-spacing: 0.4px;
+    line-height: 1.15;
+  }
+  .sub-meta {
+    font-size: 9pt;
+    color: #555c57;
+    margin-top: 3px;
+  }
+
+  .section {
+    margin-bottom: 13px;
+  }
+  .section-title {
+    font-size: 11pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #1f3327;
+    border-bottom: 1.5px solid #d5ded8;
+    padding-bottom: 3px;
+    margin-bottom: 8px;
+  }
+  .summary {
+    font-size: 9.6pt;
+    color: #2f3632;
+    text-align: justify;
+  }
+
+  .job {
+    margin-bottom: 11px;
+    break-inside: avoid;
+  }
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .job-company {
+    font-weight: 700;
+    font-size: 10.2pt;
+    color: #16241b;
+  }
+  .job-date {
+    font-size: 8.8pt;
+    font-weight: 600;
+    color: #3d634c;
+    white-space: nowrap;
+  }
+  .job-role {
+    font-size: 9.3pt;
+    font-weight: 600;
+    color: #46524b;
+    margin-bottom: 4px;
+  }
+  .job-bullets {
+    list-style: none;
+    padding-left: 0;
+  }
+  .job-bullets li {
+    font-size: 9.3pt;
+    color: #2d332f;
+    margin-bottom: 3.5px;
+    padding-left: 11px;
+    position: relative;
+    text-align: justify;
+  }
+  .job-bullets li::before {
+    content: "▪";
+    color: #3d634c;
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+  .project-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3px 10px;
+    margin: 4px 0 5px 11px;
+    font-size: 8.7pt;
+    color: #333b36;
+  }
+  .project-item strong {
+    color: #1f3327;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <aside class="sidebar">
+    <div class="monogram">NK</div>
+
+    <div class="side-section">
+      <h3>Thông tin liên hệ</h3>
+      <div class="contact-item">
+        <span class="contact-label">Email</span>
+        lowdinguyen@gmail.com
+      </div>
+      <div class="contact-item">
+        <span class="contact-label">Điện thoại</span>
+        0582805979
+      </div>
+      <div class="contact-item">
+        <span class="contact-label">Địa chỉ</span>
+        Gò Vấp, TP. Hồ Chí Minh
+      </div>
+    </div>
+
+    <div class="side-section">
+      <h3>Học vấn</h3>
+      <div class="edu-school">ĐH Kiến trúc TP. Hồ Chí Minh</div>
+      <div class="edu-meta"><strong>Kiến trúc sư</strong> • Chính quy (2020 – 2025)</div>
+      <div class="edu-meta">Chuyên ngành: Kiến trúc Cảnh quan</div>
+      <div class="edu-meta"><strong>Đồ án tốt nghiệp (03/2025):</strong> Đạt <strong>8.3/10</strong> — <em>Quy hoạch kiến trúc cảnh quan KDL sinh thái nghỉ dưỡng Cồn Quạ (Đồng Tháp)</em>.</div>
+      <div class="edu-meta">Học tập: Loại B (Khá) • Rèn luyện: Loại A</div>
+    </div>
+
+    <div class="side-section">
+      <h3>Phần mềm</h3>
+      <div class="software-grid">
+        <span class="tag">AutoCAD</span>
+        <span class="tag">SketchUp</span>
+        <span class="tag">D5 Render</span>
+        <span class="tag">Lumion</span>
+        <span class="tag">Photoshop</span>
+        <span class="tag">Stability AI</span>
+      </div>
+    </div>
+
+    <div class="side-section">
+      <h3>Kỹ năng</h3>
+      <ul class="side-list">
+        <li>Thiết kế ý tưởng (Concept Design)</li>
+        <li>Khai triển hồ sơ thi công (CD)</li>
+        <li>Dựng 3D &amp; Diễn họa ảnh/video</li>
+        <li>Ứng dụng AI phát triển ý tưởng</li>
+        <li>Làm việc nhóm &amp; Quản lý thời gian</li>
+        <li>Thuyết trình &amp; Thích ứng nhanh</li>
+      </ul>
+    </div>
+
+    <div class="side-section">
+      <h3>Ngôn ngữ</h3>
+      <ul class="side-list">
+        <li>Tiếng Anh (Giao tiếp cơ bản, đọc hiểu tài liệu chuyên ngành)</li>
+      </ul>
+    </div>
+
+    <div class="side-section">
+      <h3>Hoạt động khác</h3>
+      <ul class="side-list">
+        <li>Trưởng nhóm thiết kế — Startup nước hoa không cồn NAROMA</li>
+        <li>Hỗ trợ đồ án sinh viên</li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="header">
+      <div class="role-badge">Landscape Architect • Kiến trúc sư Cảnh quan</div>
+      <h1>NGUYỄN ĐĂNG KHOA</h1>
+      <div class="sub-meta">18/11/2002 • Bà Rịa, TP. Hồ Chí Minh</div>
+    </header>
+
+    <section class="section">
+      <div class="section-title">Giới thiệu bản thân</div>
+      <p class="summary">
+        Kiến trúc sư Cảnh quan tốt nghiệp Đại học Kiến trúc TP. Hồ Chí Minh với gần 2 năm kinh nghiệm làm việc thực tế tại công ty tư vấn thiết kế chuyên nghiệp (ONG&amp;ONG) cùng nền tảng triển khai kiến trúc – xây dựng. Có năng lực tham gia xuyên suốt từ giai đoạn thiết kế ý tưởng (Concept Design), dựng mô hình 3D (SketchUp), diễn họa ảnh &amp; video (D5 Render, Lumion, Photoshop), ứng dụng AI phát triển ý tưởng đến phối hợp khai triển hồ sơ kỹ thuật thi công (Construction Design) cho các dự án khu đô thị, chung cư, clubhouse, trung tâm thương mại và quy hoạch tổng thể.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="section-title">Kinh nghiệm làm việc</div>
+
+      <div class="job">
+        <div class="job-header">
+          <span class="job-company">ONG&amp;ONG (Studio LS005)</span>
+          <span class="job-date">02/2025 – 11/2026</span>
+        </div>
+        <div class="job-role">Landscape Architect (Kiến trúc sư Cảnh quan)</div>
+        <ul class="job-bullets">
+          <li><strong>Thiết kế ý tưởng &amp; Diễn họa 3D (Concept Design):</strong> Phối hợp thiết kế ý tưởng, dựng mô hình 3D (SketchUp), thiết lập ánh sáng/vật liệu và xuất ảnh/video diễn họa (D5 Render) cho các dự án trọng điểm:</li>
+        </ul>
+        <div class="project-grid">
+          <div class="project-item">• <strong>La Vida Landscape</strong> (Concept, 3D, D5)</div>
+          <div class="project-item">• <strong>CIT Happy Home Cà Mau</strong> (Concept, 3D, D5)</div>
+          <div class="project-item">• <strong>HKK Riverside Serena</strong> (Concept, 3D, D5 Video)</div>
+          <div class="project-item">• <strong>Ocean Link Hải Phòng</strong> (Concept, 3D, D5)</div>
+          <div class="project-item">• <strong>Vạn Xuân Elite Center</strong> (Concept, 3D, D5)</div>
+          <div class="project-item">• <strong>ROX Living – 411 Tam Trinh</strong> (Base 2D, 3D)</div>
+          <div class="project-item">• <strong>Opal CityView</strong> (Concept, 3D, D5)</div>
+          <div class="project-item">• <strong>HPO City Masterplan</strong> (3D Masterplan, D5)</div>
+          <div class="project-item">• <strong>KOG ZenSignature</strong> (Concept, CAD, 3D, D5)</div>
+          <div class="project-item">• <strong>AR1 – 48 Phan Chu Trinh</strong> (CAD, 3D, D5, Record)</div>
+        </div>
+        <ul class="job-bullets">
+          <li><strong>Khai triển hồ sơ thi công (Construction Design):</strong> Phối hợp triển khai bản vẽ 2D AutoCAD và bộ hồ sơ kỹ thuật thi công (Full Construction Document) cho các dự án <em>Senturia Nam Sài Gòn</em> (Clubhouse, NOXH, TTTM), <em>Park View</em> và <em>Kim Sơn 2</em>.</li>
+          <li><strong>Phối hợp liên bộ môn:</strong> Làm việc trực tiếp với quản lý thiết kế ý tưởng và trưởng nhóm triển khai kỹ thuật nhằm đảm bảo tính đồng bộ từ concept đến bản vẽ thi công và chuẩn hóa dữ liệu bàn giao.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span class="job-company">CÔNG TY CỔ PHẦN KIẾN TRÚC XÂY DỰNG ĐẤT MỘC</span>
+          <span class="job-date">07/2025 – 09/2025</span>
+        </div>
+        <div class="job-role">Nhân viên Thiết kế Kiến trúc</div>
+        <ul class="job-bullets">
+          <li>Thiết kế và triển khai bản vẽ kiến trúc 2D bằng AutoCAD; dựng mô hình 3D (SketchUp) và diễn họa phối cảnh công trình.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span class="job-company">CÔNG TY CỔ PHẦN KIẾN TRÚC VÀ XÂY DỰNG TECO</span>
+          <span class="job-date">09/2024 – 01/2025</span>
+        </div>
+        <div class="job-role">Thực tập sinh / Nhân viên Thiết kế Kiến trúc</div>
+        <ul class="job-bullets">
+          <li>Hỗ trợ thiết kế, triển khai hồ sơ bản vẽ kỹ thuật 2D; dựng mô hình 3D và diễn họa phối cảnh công trình.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span class="job-company">CÔNG TY TNHH KIẾN TRÚC VÀ NỘI THẤT SINGHOME</span>
+          <span class="job-date">09/2023 – 12/2023</span>
+        </div>
+        <div class="job-role">Nhân viên Kinh doanh &amp; Hỗ trợ Thiết kế</div>
+        <ul class="job-bullets">
+          <li>Tìm kiếm, tư vấn giải pháp thiết kế kiến trúc – nội thất cho khách hàng và hỗ trợ triển khai bản vẽ 2D.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <span class="job-company">CÔNG TY CỔ PHẦN KIẾN TRÚC HÀ THÀNH</span>
+          <span class="job-date">08/2022 – 01/2023</span>
+        </div>
+        <div class="job-role">Thực tập sinh Thiết kế Kiến trúc</div>
+        <ul class="job-bullets">
+          <li>Hỗ trợ thiết kế bản vẽ 2D và thực hiện mô hình kiến trúc.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>
