@@ -177,6 +177,10 @@ h1, h2, h3 {
   align-items: center;
 }
 
+.hero-grid > * {
+  min-width: 0;
+}
+
 .eyebrow {
   font-size: 12px;
   text-transform: uppercase;
@@ -238,6 +242,8 @@ h1, h2, h3 {
   border-radius: var(--radius);
   overflow: hidden;
   box-shadow: var(--shadow);
+  width: 100%;
+  max-width: 100%;
 }
 
 .hero-media-wrap {
