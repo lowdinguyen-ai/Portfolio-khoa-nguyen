@@ -253,23 +253,38 @@ h1, h2, h3 {
   transition: opacity 0.25s ease;
 }
 
-.hero-zoom-hint {
-  position: absolute;
-  bottom: 10px;
-  right: 12px;
-  background: rgba(15, 24, 18, 0.72);
-  color: #fff;
-  font-size: 11.5px;
-  font-weight: 600;
-  padding: 4px 10px;
-  border-radius: 99px;
-  opacity: 0;
-  transition: opacity 0.2s ease;
-  pointer-events: none;
+.hero-thumbs {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  padding: 8px 10px 0;
+  background: var(--surface);
 }
 
-.hero-media-wrap:hover .hero-zoom-hint {
-  opacity: 1;
+.hero-thumb-btn img {
+  width: 100%;
+  height: 36px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-caption-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-project-link {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+}
+
+.hero-project-link:hover {
+  color: var(--primary-light);
 }
 
 .modal-img {
@@ -285,39 +300,80 @@ h1, h2, h3 {
 .lightbox {
   position: fixed;
   inset: 0;
-  background: rgba(10, 16, 12, 0.93);
+  background: rgba(10, 16, 12, 0.94);
   display: none;
   align-items: center;
   justify-content: center;
   z-index: 200;
-  padding: 24px;
+  padding: 18px 64px;
 }
 
 .lightbox.open {
   display: flex;
 }
 
-.lightbox-figure {
-  max-width: 90vw;
-  max-height: 90vh;
+.lightbox-content {
+  width: 100%;
+  max-width: 1280px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
+}
+
+.lightbox-figure {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
 }
 
 .lightbox-figure img {
-  max-width: 90vw;
-  max-height: 82vh;
+  max-width: 92vw;
+  max-height: 76vh;
   object-fit: contain;
   border-radius: 6px;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
 }
 
 .lightbox-figure figcaption {
   color: #dce6df;
   font-size: 14px;
   text-align: center;
+}
+
+.lightbox-thumbs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  max-width: 90vw;
+  padding: 6px 4px;
+}
+
+.lightbox-thumb-btn {
+  flex: 0 0 auto;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  overflow: hidden;
+  padding: 0;
+  background: none;
+  opacity: 0.55;
+  cursor: pointer;
+  transition: opacity 0.2s, border-color 0.2s;
+}
+
+.lightbox-thumb-btn.active,
+.lightbox-thumb-btn:hover {
+  opacity: 1;
+  border-color: #9dc2a8;
+}
+
+.lightbox-thumb-btn img {
+  width: 78px;
+  height: 50px;
+  object-fit: cover;
+  display: block;
 }
 
 .lightbox-close {

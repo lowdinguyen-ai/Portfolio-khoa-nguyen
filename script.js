@@ -6,13 +6,22 @@ const projects = [
     date: "12/2025 – 03/2026",
     company: "ONG&ONG (LS005) • CĐT: Đạt Phước (HKK)",
     image: "assets/projects/serena/serena-aerial.jpg",
+    url: "https://hunterland.com.vn/serena-riverside/",
     gallery: [
       { src: "assets/projects/serena/serena-aerial.jpg", label: "Phối cảnh tổng thể ban ngày" },
-      { src: "assets/projects/serena/serena-night.jpg", label: "Phối cảnh tổng thể ban đêm" },
+      { src: "assets/projects/serena/serena-aerial-v1.jpg", label: "Toàn cảnh kết nối Metro & Sông Sài Gòn" },
+      { src: "assets/projects/serena/serena-aerial-overview.jpg", label: "Phối cảnh tổng thể dự án" },
+      { src: "assets/projects/serena/serena-night.jpg", label: "Phối cảnh tổng thể ban đêm (View 01)" },
+      { src: "assets/projects/serena/serena-night-v2.jpg", label: "Phối cảnh tổng thể ban đêm (View 02)" },
       { src: "assets/projects/serena/serena-pool.jpg", label: "Hồ bơi vô cực / gia nhiệt tầng 5" },
+      { src: "assets/projects/serena/serena-pool-view.jpg", label: "Góc nhìn khu hồ bơi tầng 5" },
       { src: "assets/projects/serena/serena-garden.jpg", label: "Vườn dạo & cảnh quan tầng 5" },
+      { src: "assets/projects/serena/serena-kidarea.jpg", label: "Khu vui chơi trẻ em tầng 5" },
       { src: "assets/projects/serena/serena-waterfall.jpg", label: "Thác nước cảnh quan tầng trệt" },
-      { src: "assets/projects/serena/serena-kidarea.jpg", label: "Khu vui chơi trẻ em tầng 5" }
+      { src: "assets/projects/serena/serena-gf-lobby.jpg", label: "Sảnh đón tầng trệt" },
+      { src: "assets/projects/serena/serena-gf-view01.jpg", label: "Cảnh quan tầng trệt (View 01)" },
+      { src: "assets/projects/serena/serena-gf-view02.jpg", label: "Cảnh quan tầng trệt (View 02)" },
+      { src: "assets/projects/serena/serena-gf-v5.jpg", label: "Phối cảnh tầng trệt (V5)" }
     ],
     summary: "Role: Project Manager — Giai đoạn Thiết kế ý tưởng (Concept Design). Dự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng 'Home Resort 5 sao ven sông'. Dự án đã chính thức ra mắt thị trường.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
@@ -229,7 +238,10 @@ grid.addEventListener("click", (e) => {
     ${galleryHtml}
     <span class="section-tag">${p.phase} • ${p.date}</span>
     <h2 style="margin-bottom:6px">${p.title}</h2>
-    <p style="font-size:14px;color:var(--accent);font-weight:600;margin-bottom:12px">${p.company}</p>
+    <p style="font-size:14px;color:var(--accent);font-weight:600;margin-bottom:12px">
+      ${p.company}
+      ${p.url ? ` • <a href="${p.url}" target="_blank" rel="noopener noreferrer" style="color:var(--primary);text-decoration:underline">Website dự án ↗</a>` : ""}
+    </p>
     <p style="margin-bottom:16px;color:var(--text)">${p.summary}</p>
     <p style="font-size:13.5px;font-weight:700;margin-bottom:6px">Sản phẩm bàn giao:</p>
     <ul style="padding-left:18px;margin-bottom:16px;color:var(--muted);font-size:14px">
@@ -272,6 +284,7 @@ const lightboxCaption = document.getElementById("lightboxCaption");
 const lightboxClose = document.getElementById("lightboxClose");
 const lightboxPrev = document.getElementById("lightboxPrev");
 const lightboxNext = document.getElementById("lightboxNext");
+const lightboxThumbs = document.getElementById("lightboxThumbs");
 let lightboxItems = [];
 let lightboxIndex = 0;
 
@@ -284,6 +297,30 @@ function renderLightbox() {
   const showNav = lightboxItems.length > 1;
   lightboxPrev.style.display = showNav ? "block" : "none";
   lightboxNext.style.display = showNav ? "block" : "none";
+  if (lightboxThumbs) {
+    lightboxThumbs.style.display = showNav ? "flex" : "none";
+    lightboxThumbs.innerHTML = showNav
+      ? lightboxItems
+          .map(
+            (it, i) => `
+          <button class="lightbox-thumb-btn ${i === lightboxIndex ? "active" : ""}" data-idx="${i}" title="${it.label || ""}">
+            <img src="${it.src}" alt="${it.label || ""}" />
+          </button>`
+          )
+          .join("")
+      : "";
+    const activeThumb = lightboxThumbs.querySelector(".lightbox-thumb-btn.active");
+    if (activeThumb) activeThumb.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+  }
+}
+
+if (lightboxThumbs) {
+  lightboxThumbs.addEventListener("click", (e) => {
+    const btn = e.target.closest(".lightbox-thumb-btn");
+    if (!btn) return;
+    lightboxIndex = Number(btn.dataset.idx);
+    renderLightbox();
+  });
 }
 
 function openLightbox(items, startIndex = 0) {
@@ -338,7 +375,7 @@ if (heroThumbs && heroMainImg) {
 
   function startHeroAuto() {
     stopHeroAuto();
-    heroTimer = setInterval(() => setHeroSlide(heroIndex + 1), 3000);
+    heroTimer = setInterval(() => setHeroSlide(heroIndex + 1), 2000);
   }
 
   function stopHeroAuto() {
@@ -356,8 +393,6 @@ if (heroThumbs && heroMainImg) {
   });
 
   if (heroMediaWrap) {
-    heroMediaWrap.addEventListener("mouseenter", stopHeroAuto);
-    heroMediaWrap.addEventListener("mouseleave", startHeroAuto);
     heroMediaWrap.addEventListener("click", () => {
       const items = thumbBtns.map((b) => ({ src: b.dataset.src, label: b.dataset.alt }));
       openLightbox(items, heroIndex);

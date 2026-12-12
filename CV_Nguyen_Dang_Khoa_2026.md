@@ -9,7 +9,7 @@
 ---
 
 ## GIỚI THIỆU BẢN THÂN
-Kiến trúc sư Cảnh quan tốt nghiệp Đại học Kiến trúc TP. HCM với gần 2 năm kinh nghiệm thực chiến. Tham gia xuyên suốt quy trình từ thiết kế ý tưởng (Concept Design), dựng mô hình 3D (SketchUp), diễn họa ảnh & video (D5 Render, Photoshop), đến giai đoạn thiết kế hồ sơ thi công. Trong quá trình làm việc, luôn chủ động ứng dụng AI để phát triển ý tưởng và hỗ trợ khai triển hồ sơ kỹ thuật một cách tối ưu.
+Kiến trúc sư Cảnh quan tốt nghiệp Đại học Kiến trúc TP. Hồ Chí Minh với gần 2 năm kinh nghiệm thực chiến từ thiết kế ý tưởng đến triển khai hồ sơ thiết kế thi công. Thế mạnh cốt lõi nằm ở **Concept Design, dựng model 3D (SketchUp) và diễn họa công trình (D5 Render, Photoshop)**, kết hợp ứng dụng AI để phát triển ý tưởng và tối ưu quy trình kỹ thuật.
 
 ---
 
