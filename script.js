@@ -371,6 +371,10 @@ if (heroThumbs && heroMainImg) {
     heroMainImg.alt = btn.dataset.alt || "Serena Riverside";
     thumbBtns.forEach((b) => b.classList.remove("active"));
     btn.classList.add("active");
+    if (heroThumbs) {
+      const targetLeft = btn.offsetLeft - heroThumbs.clientWidth / 2 + btn.clientWidth / 2;
+      heroThumbs.scrollTo({ left: Math.max(0, targetLeft), behavior: "smooth" });
+    }
   }
 
   function startHeroAuto() {
