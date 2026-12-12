@@ -1,5 +1,24 @@
 const projects = [
   {
+    title: "Serena Riverside",
+    category: "concept",
+    phase: "Project Manager • Concept • Đã ra mắt",
+    date: "12/2025 – 03/2026",
+    company: "ONG&ONG (LS005) • CĐT: Đạt Phước (HKK)",
+    image: "assets/projects/serena/serena-aerial.jpg",
+    gallery: [
+      { src: "assets/projects/serena/serena-aerial.jpg", label: "Phối cảnh tổng thể ban ngày" },
+      { src: "assets/projects/serena/serena-night.jpg", label: "Phối cảnh tổng thể ban đêm" },
+      { src: "assets/projects/serena/serena-pool.jpg", label: "Hồ bơi vô cực / gia nhiệt tầng 5" },
+      { src: "assets/projects/serena/serena-garden.jpg", label: "Vườn dạo & cảnh quan tầng 5" },
+      { src: "assets/projects/serena/serena-waterfall.jpg", label: "Thác nước cảnh quan tầng trệt" },
+      { src: "assets/projects/serena/serena-kidarea.jpg", label: "Khu vui chơi trẻ em tầng 5" }
+    ],
+    summary: "Role: Project Manager — Giai đoạn Thiết kế ý tưởng (Concept Design). Dự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng 'Home Resort 5 sao ven sông'. Dự án đã chính thức ra mắt thị trường.",
+    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
+    deliverables: ["Quản lý thiết kế ý tưởng cảnh quan", "Landscape Base (1F, 5F)", "Mô hình 3D SketchUp", "Bộ ảnh Render & Video D5"]
+  },
+  {
     title: "HPO City Masterplan",
     category: "masterplan",
     phase: "Concept Design • Masterplan",
@@ -20,17 +39,6 @@ const projects = [
     summary: "Phối hợp thiết kế ý tưởng cảnh quan các tầng tiện ích (3F, 29F), dựng 3D SketchUp, render và hoàn thiện ảnh diễn họa.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
     deliverables: ["Landscape Base 2D", "Mô hình 3D SketchUp", "Bộ ảnh Render & Diagram"]
-  },
-  {
-    title: "HKK – Riverside Serena",
-    category: "concept",
-    phase: "Concept Design & Video",
-    date: "12/2025 – 03/2026",
-    company: "ONG&ONG (LS005)",
-    image: "assets/projects/hkk-serena.jpg",
-    summary: "Phối hợp thiết kế ý tưởng cảnh quan tầng 1F & 5F, dựng 3D SketchUp, render ảnh và xuất video diễn họa bằng D5 Render.",
-    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Landscape Base", "Mô hình 3D", "Ảnh Render & Video D5"]
   },
   {
     title: "Vạn Xuân Elite Center (Sentury Hải Dương)",
@@ -204,8 +212,21 @@ grid.addEventListener("click", (e) => {
   const card = e.target.closest(".project-card");
   if (!card) return;
   const p = projects[Number(card.dataset.index)];
+  const galleryHtml = p.gallery
+    ? `<div class="modal-gallery" id="modalGallery">
+        ${p.gallery
+          .map(
+            (g, i) => `
+          <button class="modal-gallery-item ${i === 0 ? "active" : ""}" data-src="${g.src}" title="${g.label}">
+            <img src="${g.src}" alt="${g.label}" />
+          </button>`
+          )
+          .join("")}
+       </div>`
+    : "";
   modalBody.innerHTML = `
-    ${p.image ? `<img class="modal-img" src="${p.image}" alt="${p.title}" />` : ""}
+    ${p.image ? `<img id="modalMainImg" class="modal-img" src="${p.image}" alt="${p.title}" />` : ""}
+    ${galleryHtml}
     <span class="section-tag">${p.phase} • ${p.date}</span>
     <h2 style="margin-bottom:6px">${p.title}</h2>
     <p style="font-size:14px;color:var(--accent);font-weight:600;margin-bottom:12px">${p.company}</p>
@@ -218,9 +239,33 @@ grid.addEventListener("click", (e) => {
       ${p.tools.map((t) => `<span class="tool-pill">${t}</span>`).join("")}
     </div>
   `;
+  const modalGallery = document.getElementById("modalGallery");
+  if (modalGallery) {
+    modalGallery.addEventListener("click", (ev) => {
+      const item = ev.target.closest(".modal-gallery-item");
+      if (!item) return;
+      document.getElementById("modalMainImg").src = item.dataset.src;
+      modalGallery.querySelectorAll(".modal-gallery-item").forEach((el) => el.classList.remove("active"));
+      item.classList.add("active");
+    });
+  }
   modal.classList.add("open");
   modal.setAttribute("aria-hidden", "false");
 });
+
+// Hero featured project thumbnail switcher
+const heroMainImg = document.getElementById("heroMainImg");
+const heroThumbs = document.getElementById("heroThumbs");
+if (heroThumbs && heroMainImg) {
+  heroThumbs.addEventListener("click", (e) => {
+    const btn = e.target.closest(".hero-thumb-btn");
+    if (!btn) return;
+    heroMainImg.src = btn.dataset.src;
+    heroMainImg.alt = btn.dataset.alt || "Serena Riverside";
+    heroThumbs.querySelectorAll(".hero-thumb-btn").forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+  });
+}
 
 function closeModal() {
   modal.classList.remove("open");

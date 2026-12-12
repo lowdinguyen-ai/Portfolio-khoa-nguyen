@@ -9,7 +9,7 @@
 ---
 
 ## GIỚI THIỆU BẢN THÂN
-Kiến trúc sư Cảnh quan tốt nghiệp Đại học Kiến trúc TP. Hồ Chí Minh với gần 2 năm kinh nghiệm làm việc thực tế tại môi trường tư vấn thiết kế chuyên nghiệp (ONG&ONG) cùng kinh nghiệm triển khai kiến trúc – xây dựng. Có năng lực tham gia xuyên suốt từ giai đoạn thiết kế ý tưởng (Concept Design), dựng mô hình 3D (SketchUp), diễn họa ảnh và video (D5 Render, Lumion, Photoshop), ứng dụng AI phát triển ý tưởng đến phối hợp khai triển hồ sơ bản vẽ kỹ thuật thi công (Construction Design) cho nhiều dự án khu đô thị, chung cư, clubhouse, trung tâm thương mại và quy hoạch tổng thể.
+Kiến trúc sư Cảnh quan tốt nghiệp Đại học Kiến trúc TP. HCM với gần 2 năm kinh nghiệm thực chiến. Tham gia xuyên suốt quy trình từ thiết kế ý tưởng (Concept Design), dựng mô hình 3D (SketchUp), diễn họa ảnh & video (D5 Render, Photoshop), đến giai đoạn thiết kế hồ sơ thi công. Trong quá trình làm việc, luôn chủ động ứng dụng AI để phát triển ý tưởng và hỗ trợ khai triển hồ sơ kỹ thuật một cách tối ưu.
 
 ---
 
@@ -20,7 +20,7 @@ Kiến trúc sư Cảnh quan tốt nghiệp Đại học Kiến trúc TP. Hồ C
 - **Thiết kế ý tưởng & Diễn họa 3D (Concept Design):** Phối hợp thiết kế ý tưởng, dựng mô hình 3D bằng SketchUp, thiết lập ánh sáng/vật liệu và xuất ảnh, video diễn họa bằng D5 Render cho hơn 10 dự án quy mô lớn:
   - *La Vida Landscape* (Concept Design, SketchUp, D5 Render)
   - *CIT – Happy Home – Cà Mau* (Concept Design, SketchUp, D5 Render)
-  - *HKK – Riverside Serena* (Concept Design, CAD/PDF, SketchUp, D5 Render ảnh & video)
+  - *Serena Riverside (HKK)* (**Role: Project Manager** — Giai đoạn Thiết kế ý tưởng / Concept Design, dự án đã chính thức ra mắt; Landscape Base, SketchUp, D5 Render ảnh & video)
   - *Ocean Link – Hải Phòng (Frasers)* (Concept Design, SketchUp, D5 Render)
   - *Senturia Nam Sài Gòn – Clubhouse* (Concept Design, SketchUp, D5 Render)
   - *Vạn Xuân Elite Center – Sentury Hải Dương* (Concept Design, SketchUp, D5 Render)
