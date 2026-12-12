@@ -244,27 +244,127 @@ grid.addEventListener("click", (e) => {
     modalGallery.addEventListener("click", (ev) => {
       const item = ev.target.closest(".modal-gallery-item");
       if (!item) return;
-      document.getElementById("modalMainImg").src = item.dataset.src;
+      const mImg = document.getElementById("modalMainImg");
+      mImg.src = item.dataset.src;
+      mImg.alt = item.title || p.title;
       modalGallery.querySelectorAll(".modal-gallery-item").forEach((el) => el.classList.remove("active"));
       item.classList.add("active");
+    });
+  }
+  const modalMainImg = document.getElementById("modalMainImg");
+  if (modalMainImg) {
+    modalMainImg.addEventListener("click", () => {
+      const items = p.gallery
+        ? p.gallery.map((g) => ({ src: g.src, label: g.label }))
+        : [{ src: p.image, label: p.title }];
+      const curIdx = Math.max(0, items.findIndex((x) => x.src === modalMainImg.getAttribute("src")));
+      openLightbox(items, curIdx);
     });
   }
   modal.classList.add("open");
   modal.setAttribute("aria-hidden", "false");
 });
 
-// Hero featured project thumbnail switcher
+// Lightbox viewer
+const lightbox = document.getElementById("imgLightbox");
+const lightboxImg = document.getElementById("lightboxImg");
+const lightboxCaption = document.getElementById("lightboxCaption");
+const lightboxClose = document.getElementById("lightboxClose");
+const lightboxPrev = document.getElementById("lightboxPrev");
+const lightboxNext = document.getElementById("lightboxNext");
+let lightboxItems = [];
+let lightboxIndex = 0;
+
+function renderLightbox() {
+  const item = lightboxItems[lightboxIndex];
+  if (!item) return;
+  lightboxImg.src = item.src;
+  lightboxImg.alt = item.label || "";
+  lightboxCaption.textContent = item.label ? `${item.label} (${lightboxIndex + 1}/${lightboxItems.length})` : "";
+  const showNav = lightboxItems.length > 1;
+  lightboxPrev.style.display = showNav ? "block" : "none";
+  lightboxNext.style.display = showNav ? "block" : "none";
+}
+
+function openLightbox(items, startIndex = 0) {
+  lightboxItems = items;
+  lightboxIndex = startIndex;
+  renderLightbox();
+  lightbox.classList.add("open");
+  lightbox.setAttribute("aria-hidden", "false");
+}
+
+function closeLightbox() {
+  lightbox.classList.remove("open");
+  lightbox.setAttribute("aria-hidden", "true");
+}
+
+lightboxClose.addEventListener("click", closeLightbox);
+lightboxPrev.addEventListener("click", () => {
+  lightboxIndex = (lightboxIndex - 1 + lightboxItems.length) % lightboxItems.length;
+  renderLightbox();
+});
+lightboxNext.addEventListener("click", () => {
+  lightboxIndex = (lightboxIndex + 1) % lightboxItems.length;
+  renderLightbox();
+});
+lightbox.addEventListener("click", (e) => {
+  if (e.target === lightbox) closeLightbox();
+});
+document.addEventListener("keydown", (e) => {
+  if (!lightbox.classList.contains("open")) return;
+  if (e.key === "Escape") closeLightbox();
+  if (e.key === "ArrowLeft" && lightboxItems.length > 1) lightboxPrev.click();
+  if (e.key === "ArrowRight" && lightboxItems.length > 1) lightboxNext.click();
+});
+
+// Hero featured project thumbnail switcher + 3s auto-slideshow
 const heroMainImg = document.getElementById("heroMainImg");
 const heroThumbs = document.getElementById("heroThumbs");
+const heroMediaWrap = document.getElementById("heroMediaWrap");
 if (heroThumbs && heroMainImg) {
+  const thumbBtns = Array.from(heroThumbs.querySelectorAll(".hero-thumb-btn"));
+  let heroIndex = 0;
+  let heroTimer = null;
+
+  function setHeroSlide(idx) {
+    heroIndex = (idx + thumbBtns.length) % thumbBtns.length;
+    const btn = thumbBtns[heroIndex];
+    heroMainImg.src = btn.dataset.src;
+    heroMainImg.alt = btn.dataset.alt || "Serena Riverside";
+    thumbBtns.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+  }
+
+  function startHeroAuto() {
+    stopHeroAuto();
+    heroTimer = setInterval(() => setHeroSlide(heroIndex + 1), 3000);
+  }
+
+  function stopHeroAuto() {
+    if (heroTimer) {
+      clearInterval(heroTimer);
+      heroTimer = null;
+    }
+  }
+
   heroThumbs.addEventListener("click", (e) => {
     const btn = e.target.closest(".hero-thumb-btn");
     if (!btn) return;
-    heroMainImg.src = btn.dataset.src;
-    heroMainImg.alt = btn.dataset.alt || "Serena Riverside";
-    heroThumbs.querySelectorAll(".hero-thumb-btn").forEach((b) => b.classList.remove("active"));
-    btn.classList.add("active");
+    setHeroSlide(thumbBtns.indexOf(btn));
+    startHeroAuto();
   });
+
+  if (heroMediaWrap) {
+    heroMediaWrap.addEventListener("mouseenter", stopHeroAuto);
+    heroMediaWrap.addEventListener("mouseleave", startHeroAuto);
+    heroMediaWrap.addEventListener("click", () => {
+      const items = thumbBtns.map((b) => ({ src: b.dataset.src, label: b.dataset.alt }));
+      openLightbox(items, heroIndex);
+    });
+  }
+
+  startHeroAuto();
 }
 
 function closeModal() {

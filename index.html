@@ -61,9 +61,10 @@
         </div>
         <div class="hero-visual">
           <div class="hero-frame">
-            <div class="hero-media-wrap">
-              <img id="heroMainImg" src="assets/projects/serena/serena-aerial.jpg" alt="Serena Riverside — Phối cảnh cảnh quan dự án" />
+            <div class="hero-media-wrap" id="heroMediaWrap" title="Bấm vào ảnh để phóng to">
+              <img id="heroMainImg" src="assets/projects/serena/serena-aerial.jpg" alt="Serena Riverside — Phối cảnh tổng thể" />
               <span class="hero-status-pill">Đã ra mắt</span>
+              <span class="hero-zoom-hint">🔍 Phóng to</span>
             </div>
             <div class="hero-thumbs" id="heroThumbs">
               <button class="hero-thumb-btn active" data-src="assets/projects/serena/serena-aerial.jpg" data-alt="Serena Riverside — Phối cảnh tổng thể"><img src="assets/projects/serena/serena-aerial.jpg" alt="Aerial" /></button>
@@ -284,6 +285,17 @@
       <button class="modal-close" id="modalClose" aria-label="Đóng">✕</button>
       <div id="modalBody"></div>
     </div>
+  </div>
+
+  <!-- FULLSCREEN IMAGE LIGHTBOX -->
+  <div class="lightbox" id="imgLightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Đóng">✕</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Ảnh trước">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Ảnh tiếp theo">›</button>
   </div>
 
   <script src="script.js"></script>
