@@ -6,7 +6,7 @@
   <title>Nguyễn Đăng Khoa — Kiến trúc sư Cảnh quan | CV &amp; Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -17,14 +17,15 @@
         <span class="brand-text">Nguyễn Đăng Khoa</span>
       </a>
       <nav class="nav-links" id="navLinks">
-        <a href="#about">Giới thiệu</a>
-        <a href="#experience">Kinh nghiệm</a>
-        <a href="#projects">Dự án</a>
-        <a href="#skills">Học vấn &amp; Kỹ năng</a>
-        <a href="#contact">Liên hệ</a>
+        <a href="#about" data-i18n="nav.about">Giới thiệu</a>
+        <a href="#experience" data-i18n="nav.experience">Kinh nghiệm</a>
+        <a href="#projects" data-i18n="nav.projects">Dự án</a>
+        <a href="#skills" data-i18n="nav.skills">Học vấn &amp; Kỹ năng</a>
+        <a href="#contact" data-i18n="nav.contact">Liên hệ</a>
       </nav>
       <div class="nav-actions">
-        <a href="CV_Nguyen_Dang_Khoa_2026.html" target="_blank" class="btn btn-outline">Xem CV bản in A4</a>
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Chuyển ngôn ngữ">EN</button>
+        <a href="CV_Nguyen_Dang_Khoa_2026.html" target="_blank" class="btn btn-outline nav-cv-btn" data-i18n="nav.cv">Xem CV bản in A4</a>
         <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
       </div>
     </div>
@@ -45,32 +46,32 @@
       <div class="hero-video-overlay" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-content">
-          <div class="eyebrow">Kiến trúc sư Cảnh quan • TP. Hồ Chí Minh</div>
-          <h1>Kiến tạo không gian cảnh quan từ <em>Ý tưởng</em> đến <em>Hồ sơ Thi công</em></h1>
+          <div class="eyebrow" data-i18n="hero.eyebrow">Kiến trúc sư Cảnh quan • TP. Hồ Chí Minh</div>
+          <h1 data-i18n-html="hero.title">Kiến tạo không gian cảnh quan từ <em>Ý tưởng</em> đến <em>Hồ sơ Thi công</em></h1>
           <div class="hero-desc">
-            <p>
+            <p data-i18n-html="hero.p1">
               Tôi là <strong>Nguyễn Đăng Khoa</strong>, Kiến trúc sư Cảnh quan tốt nghiệp Đại học Kiến trúc TP. Hồ Chí Minh, với gần 2 năm kinh nghiệm làm việc trong lĩnh vực thiết kế cảnh quan. Có cơ hội tham gia nhiều giai đoạn thiết kế, từ phát triển ý tưởng đến triển khai hồ sơ thi công, tôi từng bước định hình thế mạnh của mình trong tư duy sáng tạo và giải quyết các bài toán không gian cảnh quan theo hướng bền vững, lấy người sử dụng làm trọng tâm.
             </p>
-            <p>
+            <p data-i18n="hero.p2">
               Bên cạnh thiết kế, tôi đặc biệt yêu thích công việc dựng mô hình 3D và diễn họa kiến trúc, nhằm truyền tải ý tưởng thiết kế một cách trực quan và hiệu quả. Trong công việc, tôi luôn đề cao tinh thần phối hợp nhóm, chủ động học hỏi và ứng dụng các công cụ AI để hỗ trợ phát triển ý tưởng, nâng cao hiệu quả quy trình thiết kế.
             </p>
           </div>
           <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary">Khám phá Dự án</a>
-            <a href="CV_Nguyen_Dang_Khoa_2026.html" target="_blank" class="btn btn-secondary">Tải / In CV (PDF)</a>
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">Khám phá Dự án</a>
+            <a href="CV_Nguyen_Dang_Khoa_2026.html" target="_blank" class="btn btn-secondary" data-i18n="hero.ctaCv">Tải / In CV (PDF)</a>
           </div>
           <div class="stats-row">
             <div class="stat">
-              <span class="stat-num">~2 Năm</span>
-              <span class="stat-label">Kinh nghiệm làm việc</span>
+              <span class="stat-num" data-i18n="hero.stat1Num">~2 Năm</span>
+              <span class="stat-label" data-i18n="hero.stat1Label">Kinh nghiệm làm việc</span>
             </div>
             <div class="stat">
               <span class="stat-num">20+</span>
-              <span class="stat-label">Dự án thực tế</span>
+              <span class="stat-label" data-i18n="hero.stat2Label">Dự án thực tế</span>
             </div>
             <div class="stat">
               <span class="stat-num">8.3/10</span>
-              <span class="stat-label">Đồ án Tốt nghiệp UAH</span>
+              <span class="stat-label" data-i18n="hero.stat3Label">Đồ án Tốt nghiệp UAH</span>
             </div>
           </div>
         </div>
@@ -78,7 +79,7 @@
           <div class="hero-frame">
             <div class="hero-media-wrap" id="heroMediaWrap">
               <img id="heroMainImg" src="assets/projects/serena/serena-aerial.jpg" alt="Serena Riverside — Phối cảnh tổng thể" />
-              <span class="hero-status-pill">Đã ra mắt</span>
+              <span class="hero-status-pill" data-i18n="hero.status">Đã ra mắt</span>
             </div>
             <div class="hero-thumbs" id="heroThumbs">
               <button class="hero-thumb-btn active" data-src="assets/projects/serena/serena-aerial.jpg" data-alt="Serena Riverside — Phối cảnh tổng thể"><img src="assets/projects/serena/serena-aerial.jpg" alt="Aerial" /></button>
@@ -100,14 +101,14 @@
             </div>
             <div class="hero-caption">
               <div class="hero-caption-top">
-                <span>Dự án tiêu biểu • Thiết kế ý tưởng</span>
+                <span data-i18n="hero.capTag">Dự án tiêu biểu • Thiết kế ý tưởng</span>
                 <div style="display:flex;gap:12px;align-items:center">
-                  <a href="https://www.youtube.com/watch?v=i2JkqZXMmds" target="_blank" rel="noopener noreferrer" class="hero-project-link">Video dự án ↗</a>
-                  <a href="https://hunterland.com.vn/serena-riverside/" target="_blank" rel="noopener noreferrer" class="hero-project-link">Website dự án ↗</a>
+                  <a href="https://www.youtube.com/watch?v=i2JkqZXMmds" target="_blank" rel="noopener noreferrer" class="hero-project-link" data-i18n="hero.capVideo">Video dự án ↗</a>
+                  <a href="https://hunterland.com.vn/serena-riverside/" target="_blank" rel="noopener noreferrer" class="hero-project-link" data-i18n="hero.capWeb">Website dự án ↗</a>
                 </div>
               </div>
-              <strong>SERENA RIVERSIDE — Vai trò: Điều phối dự án</strong>
-              <p class="hero-caption-meta">Căn hộ cao cấp ven sông Sài Gòn (Đạt Phước – HKK, ~5.692 m², 2 block 25–30 tầng) • Định hướng khu nghỉ dưỡng 5 sao tại gia.</p>
+              <strong data-i18n="hero.capTitle">SERENA RIVERSIDE — Vai trò: Điều phối dự án</strong>
+              <p class="hero-caption-meta" data-i18n="hero.capMeta">Căn hộ cao cấp ven sông Sài Gòn (Đạt Phước – HKK, ~5.692 m², 2 block 25–30 tầng) • Định hướng khu nghỉ dưỡng 5 sao tại gia.</p>
             </div>
           </div>
         </div>
@@ -118,21 +119,21 @@
     <section class="section section-alt" id="experience">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">Quá trình công tác</span>
-          <h2>Kinh nghiệm làm việc</h2>
+          <span class="section-tag" data-i18n="exp.tag">Quá trình công tác</span>
+          <h2 data-i18n="exp.heading">Kinh nghiệm làm việc</h2>
         </div>
 
         <div class="timeline">
           <article class="timeline-item featured">
             <div class="timeline-meta">
               <span class="timeline-date">10/2025 – 12/2026</span>
-              <span class="badge">Chính thức • Bộ phận Thiết kế kiến trúc cảnh quan</span>
+              <span class="badge" data-i18n="exp.badge1">Chính thức • Bộ phận Thiết kế kiến trúc cảnh quan</span>
             </div>
             <div class="timeline-body">
               <h3>ONG &amp; ONG Co., LTD.</h3>
-              <p class="role">Kiến trúc sư Cảnh quan</p>
+              <p class="role" data-i18n="exp.role1">Kiến trúc sư Cảnh quan</p>
               <ul>
-                <li>
+                <li data-i18n-html="exp.li1">
                   <strong>Thiết kế ý tưởng &amp; Trình bày dự án:</strong> Đảm nhận vai trò Kiến trúc sư Cảnh quan, trực tiếp tham gia phát triển ý tưởng thiết kế cho đa dạng loại hình dự án:
                   <ul class="sub-bullets">
                     <li>Thiết kế Kiến trúc Cảnh quan khu đô thị</li>
@@ -142,15 +143,15 @@
                   </ul>
                   <em>Dự án tiêu biểu:</em> <strong>Serena Riverside</strong> (dự án đã ra mắt) — đảm nhận vai trò <strong>Project Coordinator</strong>.
                 </li>
-                <li>
+                <li data-i18n-html="exp.li2">
                   <strong>Dựng mô hình 3D &amp; Diễn họa công trình:</strong> Thực hiện dựng mô hình 3D, thiết lập ánh sáng/vật liệu, xuất ảnh và video diễn họa chất lượng cao phục vụ thuyết minh phương án; đồng thời ứng dụng AI để hỗ trợ phát triển ý tưởng thiết kế.<br />
                   <em>Dự án tiêu biểu:</em> <strong>48 Phan Chu Trinh</strong> (dự án độc lập — <em>Phần mềm: SketchUp, D5 Render, Photoshop</em>).
                 </li>
-                <li>
+                <li data-i18n-html="exp.li3">
                   <strong>Khai triển hồ sơ thiết kế:</strong> Phối hợp triển khai bản vẽ kỹ thuật 2D và hoàn thiện hồ sơ thiết kế thi công.<br />
                   <em>Dự án tiêu biểu:</em> <strong>Senturia Nam Sài Gòn</strong> (phối hợp khai triển bộ hồ sơ thiết kế thi công Khu tiện ích cộng đồng, Nhà ở xã hội, Trung tâm thương mại — <em>Phần mềm: AutoCAD</em>).
                 </li>
-                <li><strong>Phối hợp liên bộ môn:</strong> Làm việc chặt chẽ với quản lý thiết kế và trưởng nhóm triển khai kỹ thuật nhằm đảm bảo tính đồng bộ từ bản vẽ ý tưởng đến hồ sơ thi công và chuẩn hóa dữ liệu bàn giao.</li>
+                <li data-i18n-html="exp.li4"><strong>Phối hợp liên bộ môn:</strong> Làm việc chặt chẽ với quản lý thiết kế và trưởng nhóm triển khai kỹ thuật nhằm đảm bảo tính đồng bộ từ bản vẽ ý tưởng đến hồ sơ thi công và chuẩn hóa dữ liệu bàn giao.</li>
               </ul>
             </div>
           </article>
@@ -158,14 +159,14 @@
           <article class="timeline-item">
             <div class="timeline-meta">
               <span class="timeline-date">2022 – 2025</span>
-              <span class="badge">Thực tập &amp; Hỗ trợ</span>
+              <span class="badge" data-i18n="exp.badge2">Thực tập &amp; Hỗ trợ</span>
             </div>
             <div class="timeline-body">
-              <h3>Các công ty Kiến trúc – Xây dựng<br /><span class="company-sub">(Kiến trúc Hà Thành, TECO Architecture &amp; Interior, Đất Mộc Arch &amp; Build)</span></h3>
-              <p class="role">Thực tập sinh &amp; Nhân viên Hỗ trợ Thiết kế Kiến trúc</p>
+              <h3 data-i18n-html="exp.company2">Các công ty Kiến trúc – Xây dựng<br /><span class="company-sub">(Kiến trúc Hà Thành, TECO Architecture &amp; Interior, Đất Mộc Arch &amp; Build)</span></h3>
+              <p class="role" data-i18n="exp.role2">Thực tập sinh &amp; Nhân viên Hỗ trợ Thiết kế Kiến trúc</p>
               <ul>
-                <li><strong>Hỗ trợ thiết kế &amp; Khai triển bản vẽ 2D:</strong> Tham gia thiết kế và triển khai hồ sơ bản vẽ kỹ thuật 2D cho các công trình dân dụng và nội thất.</li>
-                <li><strong>Dựng mô hình 3D &amp; Diễn họa:</strong> Thực hiện mô hình kiến trúc, dựng mô hình 3D và diễn họa phối cảnh công trình phục vụ trình bày phương án.</li>
+                <li data-i18n-html="exp.li5"><strong>Hỗ trợ thiết kế &amp; Khai triển bản vẽ 2D:</strong> Tham gia thiết kế và triển khai hồ sơ bản vẽ kỹ thuật 2D cho các công trình dân dụng và nội thất.</li>
+                <li data-i18n-html="exp.li6"><strong>Dựng mô hình 3D &amp; Diễn họa:</strong> Thực hiện mô hình kiến trúc, dựng mô hình 3D và diễn họa phối cảnh công trình phục vụ trình bày phương án.</li>
               </ul>
             </div>
           </article>
@@ -178,14 +179,14 @@
       <div class="container">
         <div class="section-head head-row">
           <div>
-            <span class="section-tag">Portfolio chọn lọc</span>
-            <h2>Dự án tiêu biểu</h2>
+            <span class="section-tag" data-i18n="proj.tag">Portfolio chọn lọc</span>
+            <h2 data-i18n="proj.heading">Dự án tiêu biểu</h2>
           </div>
           <div class="filter-bar" id="filterBar">
-            <button class="filter-btn active" data-filter="all">Tất cả (10)</button>
-            <button class="filter-btn" data-filter="concept">Thiết kế ý tưởng &amp; 3D</button>
-            <button class="filter-btn" data-filter="construction">Hồ sơ thi công</button>
-            <button class="filter-btn" data-filter="masterplan">Quy hoạch &amp; Đồ án</button>
+            <button class="filter-btn active" data-filter="all" data-i18n="proj.fAll">Tất cả (10)</button>
+            <button class="filter-btn" data-filter="concept" data-i18n="proj.fConcept">Thiết kế ý tưởng &amp; 3D</button>
+            <button class="filter-btn" data-filter="construction" data-i18n="proj.fConst">Hồ sơ thi công</button>
+            <button class="filter-btn" data-filter="masterplan" data-i18n="proj.fMaster">Quy hoạch &amp; Đồ án</button>
           </div>
         </div>
 
@@ -197,37 +198,37 @@
     <section class="section section-alt" id="skills">
       <div class="container two-col">
         <div>
-          <span class="section-tag">Nền tảng đào tạo</span>
-          <h2>Học vấn &amp; Hoạt động</h2>
+          <span class="section-tag" data-i18n="edu.tag">Nền tảng đào tạo</span>
+          <h2 data-i18n="edu.heading">Học vấn &amp; Hoạt động</h2>
           <div class="card edu-card">
             <div class="edu-top">
-              <h3>Trường Đại học Kiến trúc TP. Hồ Chí Minh</h3>
+              <h3 data-i18n="edu.school">Trường Đại học Kiến trúc TP. Hồ Chí Minh</h3>
               <span class="edu-years">2020 – 2025</span>
             </div>
-            <p class="edu-degree">Kiến trúc sư — Chuyên ngành Kiến trúc Cảnh quan (Hệ chính quy)</p>
-            <p class="edu-thesis">
+            <p class="edu-degree" data-i18n="edu.degree">Kiến trúc sư — Chuyên ngành Kiến trúc Cảnh quan (Hệ chính quy)</p>
+            <p class="edu-thesis" data-i18n-html="edu.thesis">
               <strong>Đồ án tốt nghiệp (03/2025):</strong> Đạt <strong>8.3/10</strong> — <em>Quy hoạch kiến trúc cảnh quan khu du lịch sinh thái nghỉ dưỡng Cồn Quạ tại xã Định Yên, huyện Lấp Vò, tỉnh Đồng Tháp</em>.
             </p>
             <div class="edu-badges">
-              <span>Học tập: Loại B (Khá)</span>
-              <span>Rèn luyện: Loại A</span>
+              <span data-i18n="edu.b1">Học tập: Loại B (Khá)</span>
+              <span data-i18n="edu.b2">Rèn luyện: Loại A</span>
             </div>
           </div>
 
           <div class="card activity-card">
-            <h3>Hoạt động &amp; Vai trò khác</h3>
+            <h3 data-i18n="edu.actHeading">Hoạt động &amp; Vai trò khác</h3>
             <ul>
-              <li><strong>Trưởng nhóm thiết kế</strong> — Startup nước hoa không cồn <strong>NAROMA</strong>.</li>
-              <li><strong>Hỗ trợ đồ án sinh viên</strong> chuyên ngành Kiến trúc – Cảnh quan.</li>
+              <li data-i18n-html="edu.act1"><strong>Trưởng nhóm thiết kế</strong> — Startup nước hoa không cồn <strong>NAROMA</strong>.</li>
+              <li data-i18n-html="edu.act2"><strong>Hỗ trợ đồ án sinh viên</strong> chuyên ngành Kiến trúc – Cảnh quan.</li>
             </ul>
           </div>
         </div>
 
         <div>
-          <span class="section-tag">Công cụ &amp; Năng lực</span>
-          <h2>Phần mềm &amp; Kỹ năng</h2>
+          <span class="section-tag" data-i18n="sk.tag">Công cụ &amp; Năng lực</span>
+          <h2 data-i18n="sk.heading">Phần mềm &amp; Kỹ năng</h2>
           <div class="card">
-            <h3>Phần mềm chuyên ngành</h3>
+            <h3 data-i18n="sk.swTitle">Phần mềm chuyên ngành</h3>
             <div class="chip-grid">
               <span class="chip">AutoCAD</span>
               <span class="chip">SketchUp</span>
@@ -239,20 +240,20 @@
               <span class="chip">AI Agent</span>
             </div>
 
-            <h3 class="mt-20">Kỹ năng chuyên môn &amp; Kỹ năng mềm</h3>
+            <h3 class="mt-20" data-i18n="sk.skillTitle">Kỹ năng chuyên môn &amp; Kỹ năng mềm</h3>
             <div class="chip-grid">
-              <span class="chip chip-soft">Quản lý hồ sơ Thiết kế ý tưởng</span>
-              <span class="chip chip-soft">Khai triển chi tiết &amp; Phối hợp khai triển hồ sơ thiết kế thi công</span>
-              <span class="chip chip-soft">Làm việc theo quy trình</span>
-              <span class="chip chip-soft">Diễn họa 3D &amp; Post-production</span>
-              <span class="chip chip-soft">Ứng dụng AI trong thiết kế</span>
-              <span class="chip chip-soft">Làm việc nhóm</span>
-              <span class="chip chip-soft">Quản lý thời gian</span>
-              <span class="chip chip-soft">Thuyết trình</span>
+              <span class="chip chip-soft" data-i18n="sk.s1">Quản lý hồ sơ Thiết kế ý tưởng</span>
+              <span class="chip chip-soft" data-i18n="sk.s2">Khai triển chi tiết &amp; Phối hợp khai triển hồ sơ thiết kế thi công</span>
+              <span class="chip chip-soft" data-i18n="sk.s3">Làm việc theo quy trình</span>
+              <span class="chip chip-soft" data-i18n="sk.s4">Diễn họa 3D &amp; Post-production</span>
+              <span class="chip chip-soft" data-i18n="sk.s5">Ứng dụng AI trong thiết kế</span>
+              <span class="chip chip-soft" data-i18n="sk.s6">Làm việc nhóm</span>
+              <span class="chip chip-soft" data-i18n="sk.s7">Quản lý thời gian</span>
+              <span class="chip chip-soft" data-i18n="sk.s8">Thuyết trình</span>
             </div>
 
-            <h3 class="mt-20">Ngôn ngữ</h3>
-            <p class="lang-note"><strong>Tiếng Anh: 525+ TOEIC (Listening &amp; Reading)</strong><br />Giao tiếp cơ bản, đọc hiểu tài liệu kỹ thuật &amp; hồ sơ chuyên ngành.</p>
+            <h3 class="mt-20" data-i18n="sk.langTitle">Ngôn ngữ</h3>
+            <p class="lang-note" data-i18n-html="sk.langBody"><strong>Tiếng Anh: 525+ TOEIC (Listening &amp; Reading)</strong><br />Giao tiếp cơ bản, đọc hiểu tài liệu kỹ thuật &amp; hồ sơ chuyên ngành.</p>
           </div>
         </div>
       </div>
@@ -262,20 +263,20 @@
     <section class="section contact-section" id="contact">
       <div class="container contact-box">
         <div>
-          <span class="section-tag">Kết nối</span>
-          <h2>Sẵn sàng cho cơ hội hợp tác mới</h2>
-          <p class="contact-sub">Liên hệ trực tiếp qua email hoặc điện thoại để trao đổi về cơ hội hợp tác,<br />vị trí Kiến trúc sư Cảnh quan.</p>
+          <span class="section-tag" data-i18n="ct.tag">Kết nối</span>
+          <h2 data-i18n="ct.heading">Sẵn sàng cho cơ hội hợp tác mới</h2>
+          <p class="contact-sub" data-i18n-html="ct.sub">Liên hệ trực tiếp qua email hoặc điện thoại để trao đổi về cơ hội hợp tác,<br />vị trí Kiến trúc sư Cảnh quan.</p>
         </div>
         <div class="contact-actions">
           <div class="contact-row">
             <a href="mailto:khoanguyenkts1102@gmail.com" class="contact-link">khoanguyenkts1102@gmail.com</a>
-            <button class="copy-btn" data-copy="khoanguyenkts1102@gmail.com">Sao chép</button>
+            <button class="copy-btn" data-copy="khoanguyenkts1102@gmail.com" data-i18n="ct.copy">Sao chép</button>
           </div>
           <div class="contact-row">
             <a href="tel:0334011130" class="contact-link">0334 011 130</a>
-            <button class="copy-btn" data-copy="0334011130">Sao chép</button>
+            <button class="copy-btn" data-copy="0334011130" data-i18n="ct.copy">Sao chép</button>
           </div>
-          <div class="contact-meta">Phường Nhiêu Lộc, TP. Hồ Chí Minh</div>
+          <div class="contact-meta" data-i18n="ct.loc">Phường Nhiêu Lộc, TP. Hồ Chí Minh</div>
         </div>
       </div>
     </section>
@@ -283,8 +284,8 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>© 2026 Nguyễn Đăng Khoa — Kiến trúc sư Cảnh quan</span>
-      <a href="CV_Nguyen_Dang_Khoa_2026.html" target="_blank">Mở bản CV in A4</a>
+      <span data-i18n="ft.copy">© 2026 Nguyễn Đăng Khoa — Kiến trúc sư Cảnh quan</span>
+      <a href="CV_Nguyen_Dang_Khoa_2026.html" target="_blank" data-i18n="ft.cv">Mở bản CV in A4</a>
     </div>
   </footer>
 
@@ -302,7 +303,7 @@
       <button type="button" class="lightbox-tool-btn" id="zoomOutBtn" title="Thu nhỏ (-)">−</button>
       <span class="lightbox-zoom-label" id="zoomLevelLabel">100%</span>
       <button type="button" class="lightbox-tool-btn" id="zoomInBtn" title="Phóng to (+)">+</button>
-      <button type="button" class="lightbox-tool-btn lightbox-tool-reset" id="zoomResetBtn" title="Vừa màn hình (0)">Đặt lại</button>
+      <button type="button" class="lightbox-tool-btn lightbox-tool-reset" id="zoomResetBtn" title="Vừa màn hình (0)" data-i18n="lb.reset">Đặt lại</button>
     </div>
     <button class="lightbox-close" id="lightboxClose" aria-label="Đóng">✕</button>
     <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Ảnh trước">‹</button>
@@ -318,6 +319,6 @@
     <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Ảnh tiếp theo">›</button>
   </div>
 
-  <script src="script.js?v=20261215f"></script>
+  <script src="script.js?v=20261215g"></script>
 </body>
 </html>

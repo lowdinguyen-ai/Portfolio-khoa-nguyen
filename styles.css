@@ -20,14 +20,20 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
-  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
   font-size: 16px;
+  overflow-x: hidden;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
 }
 
 p, li {
@@ -35,9 +41,10 @@ p, li {
 }
 
 h1, h2, h3 {
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
   color: var(--primary);
   line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 .container {
@@ -292,8 +299,8 @@ h1, h2, h3 {
 
 .stat-num {
   display: block;
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 28px;
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  font-size: 26px;
   font-weight: 700;
   color: #ffffff;
   line-height: 1.1;
@@ -875,9 +882,9 @@ h1, h2, h3 {
 }
 
 .placeholder-title {
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 22px;
-  font-weight: 600;
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
   line-height: 1.2;
 }
 
@@ -1165,6 +1172,35 @@ h1, h2, h3 {
   cursor: zoom-in;
 }
 
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s;
+  white-space: nowrap;
+}
+
+.lang-toggle:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+.hero-content,
+.hero-visual,
+.timeline-body,
+.two-col > div {
+  min-width: 0;
+}
+
 /* Responsive */
 @media (max-width: 960px) {
   .hero-grid,
@@ -1183,17 +1219,31 @@ h1, h2, h3 {
 }
 
 @media (max-width: 680px) {
+  .container {
+    padding: 0 16px;
+  }
+  .nav-inner {
+    height: 62px;
+    gap: 8px;
+  }
+  .brand-text {
+    font-size: 14.5px;
+  }
+  .nav-cv-btn {
+    display: none;
+  }
   .nav-links {
     display: none;
     position: absolute;
-    top: 70px;
+    top: 62px;
     left: 0;
     right: 0;
     background: var(--bg);
     border-bottom: 1px solid var(--border);
     flex-direction: column;
-    padding: 16px 24px;
+    padding: 16px 20px;
     gap: 14px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
   }
   .nav-links.open {
     display: flex;
@@ -1201,10 +1251,104 @@ h1, h2, h3 {
   .menu-toggle {
     display: inline-block;
   }
+  .hero {
+    padding: 36px 0 42px;
+  }
+  .hero h1 {
+    font-size: 30px;
+  }
+  .hero-cta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .hero-cta .btn {
+    text-align: center;
+  }
+  .stats-row {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .hero-caption-top {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .section {
+    padding: 52px 0;
+  }
+  .head-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .filter-bar {
+    width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 4px;
+  }
+  .filter-btn {
+    white-space: nowrap;
+    flex: 0 0 auto;
+  }
   .projects-grid {
     grid-template-columns: 1fr;
   }
   .contact-box {
-    padding: 26px;
+    padding: 22px 18px;
   }
+  .contact-row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .contact-link {
+    word-break: break-all;
+    font-size: 14px;
+  }
+  .modal-backdrop {
+    padding: 10px;
+  }
+  .modal-dialog {
+    max-width: 100%;
+    max-height: 94vh;
+    padding: 18px 16px;
+  }
+  .modal-img {
+    max-height: 280px;
+  }
+  .lightbox {
+    padding: 14px 8px;
+  }
+  .lightbox-stage,
+  .lightbox-stage img {
+    max-width: 96vw;
+    max-height: 70vh;
+  }
+  .lightbox-toolbar {
+    top: 10px;
+    padding: 4px 8px;
+    gap: 4px;
+  }
+  .lightbox-tool-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 15px;
+  }
+  .lightbox-tool-reset {
+    padding: 0 9px;
+    font-size: 11px;
+  }
+  .lightbox-close {
+    top: 10px;
+    right: 10px;
+    width: 34px;
+    height: 34px;
+    font-size: 15px;
+  }
+  .lightbox-nav {
+    width: 34px;
+    height: 34px;
+    font-size: 22px;
+  }
+  .lightbox-prev { left: 6px; }
+  .lightbox-next { right: 6px; }
 }

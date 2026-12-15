@@ -273,12 +273,92 @@ const filterBar = document.getElementById("filterBar");
 const modal = document.getElementById("projectModal");
 const modalBody = document.getElementById("modalBody");
 const modalClose = document.getElementById("modalClose");
+const langToggle = document.getElementById("langToggle");
 
-function renderProjects(filter = "all") {
+let currentLang = localStorage.getItem("portfolio_lang") === "en" ? "en" : "vi";
+let currentFilter = "all";
+
+const enProjectOverrides = [
+  {
+    phase: "Project Coordinator - Concept Design - 3D Modeling & Visualization - Launched",
+    company: "ONG & ONG Co., LTD. • Client: Dat Phuoc (HKK)",
+    summary: "Role: Project Coordinator — Concept Design Phase.\nLuxury riverside residential development along the Saigon River (Vinh Phu 29, Lai Thieu; ~5,692 m², 2 towers 25–30 floors, ~622 units) designed as a 5-star home resort. Officially launched to market.",
+    deliverables: [
+      "Landscape Concept Design Package",
+      "Multi-level Landscape Concept Plans",
+      "3D Model",
+      "Rendered Image Set",
+      "Landscape Visualization Video (supporting Marketing team in project promotion & communications)"
+    ]
+  },
+  {
+    phase: "Solo Project - Landscape Concept Design - 3D Modeling & Visualization",
+    summary: "Solo project: directly handled landscape concept design, 2D drafting, SketchUp 3D modeling, D5 rendering for entrance gate, drop-off lobby, and swimming pool areas, Photoshop post-production, and Material Board preparation.",
+    deliverables: ["Landscape Concept Design Package", "Multi-level Landscape Concept Plans", "3D Model", "Rendered Image Set", "Material Board"]
+  },
+  {
+    phase: "Landscape Concept Design - 3D Modeling & Visualization",
+    summary: "Collaborated on landscape concept design for amenity levels (3F, 29F), SketchUp 3D modeling, D5 rendering, and post-production visuals.",
+    deliverables: [
+      "Landscape Concept Design Package",
+      "Multi-level Landscape Concept Plans",
+      "3D Model",
+      "Rendered Image Set",
+      "Landscape Visualization Video (supporting Marketing team in project promotion & communications)"
+    ]
+  },
+  {
+    phase: "Landscape Concept Design - 3D Modeling & Visualization",
+    summary: "• Collaborated on landscape concept design, SketchUp 3D modeling, and D5 Render visualization.\n• Rolled out and trained the team on D5 Render, establishing it as the primary rendering software for the workflow.",
+    deliverables: ["Landscape Concept Design Package", "3D Model", "Rendered Image Set"]
+  },
+  {
+    phase: "Landscape Concept Design - 3D Modeling & Visualization",
+    summary: "Collaborated on concept design, SketchUp 3D modeling, and visualization for Compound, Streetscape, Showunit, Linear Park, and Sale Gallery zones.",
+    deliverables: ["Landscape Concept Design Package", "3D Model", "Rendered Image Set"]
+  },
+  {
+    phase: "Landscape Concept Design - 3D Modeling - AI Visualization",
+    summary: "Landscape concept design, 3D modeling, and AI-assisted concept visualization.",
+    deliverables: ["Concept Design Package", "3D Model", "AI Concept Render Set"]
+  },
+  {
+    phase: "Landscape Concept Design - 3D Modeling & Visualization",
+    summary: "Collaborated on landscape concept design for residential zones and central park, resolved large-scale masterplan challenges, built SketchUp 3D models, and produced D5 Render visuals.",
+    deliverables: ["Landscape Concept Design Package", "3D Model", "Rendered Image Set"]
+  },
+  {
+    phase: "Landscape Concept Design - 3D Modeling & Visualization",
+    summary: "Landscape concept design, SketchUp 3D modeling, and D5 Render visualization for the Clubhouse zone.",
+    deliverables: ["Landscape Concept Design Package", "Clubhouse Landscape Plan", "3D Model", "Rendered Image Set"]
+  },
+  {
+    phase: "Construction Documentation (CD)",
+    summary: "Coordinated 2D technical construction documentation (Clubhouse, Social Housing, Commercial Center).",
+    deliverables: ["Construction Documentation Package"]
+  },
+  {
+    title: "GRADUATION PROJECT: LANDSCAPE ARCHITECTURE MASTERPLAN FOR CON QUA ECO-TOURISM RESORT, DINH YEN COMMUNE, LAP VO DISTRICT, DONG THAP PROVINCE",
+    phase: "Graduation Project • 8.3/10",
+    company: "Ho Chi Minh City University of Architecture (UAH)",
+    summary: "Landscape architecture masterplan for Con Qua Eco-Tourism Resort in Dinh Yen Commune, Lap Vo District, Dong Thap Province — Graduation thesis graded 8.3/10.",
+    deliverables: ["Landscape Architecture Masterplan Thesis", "Grade: 8.3/10"]
+  }
+];
+
+function getProjectData(p, index) {
+  if (currentLang !== "en") return p;
+  const ov = enProjectOverrides[index];
+  return ov ? { ...p, ...ov } : p;
+}
+
+function renderProjects(filter = currentFilter) {
+  currentFilter = filter;
   const list = filter === "all" ? projects : projects.filter((p) => p.category === filter);
   grid.innerHTML = list
-    .map((p, idx) => {
-      const realIndex = projects.indexOf(p);
+    .map((raw) => {
+      const realIndex = projects.indexOf(raw);
+      const p = getProjectData(raw, realIndex);
       const thumb = p.image
         ? `<img src="${p.image}" alt="${p.title}" loading="lazy" />`
         : `<div class="project-placeholder">
@@ -315,7 +395,11 @@ filterBar.addEventListener("click", (e) => {
 grid.addEventListener("click", (e) => {
   const card = e.target.closest(".project-card");
   if (!card) return;
-  const p = projects[Number(card.dataset.index)];
+  const idx = Number(card.dataset.index);
+  const p = getProjectData(projects[idx], idx);
+  const webLabel = currentLang === "en" ? "Project Website ↗" : "Website dự án ↗";
+  const vidLabel = currentLang === "en" ? "Project Video ↗" : "Video dự án ↗";
+  const delivHeading = currentLang === "en" ? "Deliverables:" : "Sản phẩm bàn giao:";
   const galleryHtml = p.gallery
     ? `<div class="modal-gallery" id="modalGallery">
         ${p.gallery
@@ -335,11 +419,11 @@ grid.addEventListener("click", (e) => {
     <h2 style="margin-bottom:6px">${p.title}</h2>
     <p style="font-size:14px;color:var(--accent);font-weight:600;margin-bottom:12px">
       ${p.company}
-      ${p.url ? ` • <a href="${p.url}" target="_blank" rel="noopener noreferrer" style="color:var(--primary);text-decoration:underline">Website dự án ↗</a>` : ""}
-      ${p.videoUrl ? ` • <a href="${p.videoUrl}" target="_blank" rel="noopener noreferrer" style="color:var(--primary);text-decoration:underline">Video dự án ↗</a>` : ""}
+      ${p.url ? ` • <a href="${p.url}" target="_blank" rel="noopener noreferrer" style="color:var(--primary);text-decoration:underline">${webLabel}</a>` : ""}
+      ${p.videoUrl ? ` • <a href="${p.videoUrl}" target="_blank" rel="noopener noreferrer" style="color:var(--primary);text-decoration:underline">${vidLabel}</a>` : ""}
     </p>
     <p style="margin-bottom:16px;color:var(--text)">${p.summary.replace(/\n/g, "<br />")}</p>
-    <p style="font-size:13.5px;font-weight:700;margin-bottom:6px">Sản phẩm bàn giao:</p>
+    <p style="font-size:13.5px;font-weight:700;margin-bottom:6px">${delivHeading}</p>
     <ul style="padding-left:18px;margin-bottom:16px;color:var(--muted);font-size:14px">
       ${p.deliverables.map((d) => `<li>${d}</li>`).join("")}
     </ul>
@@ -693,7 +777,7 @@ document.querySelectorAll(".copy-btn").forEach((btn) => {
     try {
       await navigator.clipboard.writeText(btn.dataset.copy);
       const old = btn.textContent;
-      btn.textContent = "Đã chép";
+      btn.textContent = currentLang === "en" ? "Copied" : "Đã chép";
       setTimeout(() => (btn.textContent = old), 1500);
     } catch (_) {}
   });
@@ -707,4 +791,145 @@ navLinks.querySelectorAll("a").forEach((a) =>
   a.addEventListener("click", () => navLinks.classList.remove("open"))
 );
 
-renderProjects("all");
+// Bilingual i18n (VI / EN)
+const viTextSnapshot = {};
+const viHtmlSnapshot = {};
+document.querySelectorAll("[data-i18n]").forEach((el) => {
+  viTextSnapshot[el.dataset.i18n] = el.textContent;
+});
+document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+  viHtmlSnapshot[el.dataset.i18nHtml] = el.innerHTML;
+});
+
+const enTexts = {
+  "nav.about": "About",
+  "nav.experience": "Experience",
+  "nav.projects": "Projects",
+  "nav.skills": "Education & Skills",
+  "nav.contact": "Contact",
+  "nav.cv": "View A4 Print CV",
+  "hero.eyebrow": "Landscape Architect • Ho Chi Minh City",
+  "hero.p2": "Beyond design, I am especially passionate about 3D modeling and architectural visualization to communicate design concepts clearly and effectively. In every project, I value teamwork, proactive learning, and applying AI tools to support concept development and enhance design workflow efficiency.",
+  "hero.ctaProjects": "Explore Projects",
+  "hero.ctaCv": "Download / Print CV (PDF)",
+  "hero.stat1Num": "~2 Years",
+  "hero.stat1Label": "Work Experience",
+  "hero.stat2Label": "Real-world Projects",
+  "hero.stat3Label": "UAH Graduation Thesis",
+  "hero.status": "Launched",
+  "hero.capTag": "Featured Project • Concept Design",
+  "hero.capVideo": "Project Video ↗",
+  "hero.capWeb": "Project Website ↗",
+  "hero.capTitle": "SERENA RIVERSIDE — Role: Project Coordinator",
+  "hero.capMeta": "Luxury riverside apartment along Saigon River (Dat Phuoc – HKK, ~5,692 m², 2 towers 25–30 floors) • 5-star home resort concept.",
+  "exp.tag": "Career History",
+  "exp.heading": "Work Experience",
+  "exp.badge1": "Full-time • Landscape Architecture Design Department",
+  "exp.role1": "Landscape Architect",
+  "exp.badge2": "Internship & Support",
+  "exp.role2": "Architectural Design Intern & Junior Assistant",
+  "proj.tag": "Selected Portfolio",
+  "proj.heading": "Featured Projects",
+  "proj.fAll": "All (10)",
+  "proj.fConcept": "Concept Design & 3D",
+  "proj.fConst": "Construction Docs",
+  "proj.fMaster": "Masterplan & Thesis",
+  "edu.tag": "Academic Background",
+  "edu.heading": "Education & Activities",
+  "edu.school": "Ho Chi Minh City University of Architecture (UAH)",
+  "edu.degree": "Bachelor of Landscape Architecture (Full-time Program)",
+  "edu.b1": "Academic: Good (Grade B)",
+  "edu.b2": "Conduct: Excellent (Grade A)",
+  "edu.actHeading": "Activities & Other Roles",
+  "sk.tag": "Tools & Capabilities",
+  "sk.heading": "Software & Skills",
+  "sk.swTitle": "Specialized Software",
+  "sk.skillTitle": "Professional & Soft Skills",
+  "sk.s1": "Concept Design Package Management",
+  "sk.s2": "Detail Drafting & Construction Documentation Coordination",
+  "sk.s3": "Workflow-driven Execution",
+  "sk.s4": "3D Visualization & Post-production",
+  "sk.s5": "AI Application in Design",
+  "sk.s6": "Teamwork",
+  "sk.s7": "Time Management",
+  "sk.s8": "Presentation",
+  "sk.langTitle": "Languages",
+  "ct.tag": "Get in Touch",
+  "ct.heading": "Open to New Collaboration Opportunities",
+  "ct.copy": "Copy",
+  "ct.loc": "Nhieu Loc Ward, Ho Chi Minh City",
+  "ft.copy": "© 2026 Nguyen Dang Khoa — Landscape Architect",
+  "ft.cv": "Open A4 Print CV",
+  "lb.reset": "Reset"
+};
+
+const enHtmlTexts = {
+  "hero.title": "Crafting landscape spaces from <em>Concept</em> to <em>Construction Docs</em>",
+  "hero.p1": "I am <strong>Nguyen Dang Khoa</strong>, a Landscape Architect graduated from Ho Chi Minh City University of Architecture with nearly 2 years of hands-on experience in landscape design. Having worked across multiple phases—from concept development to construction documentation—I have honed my strengths in creative problem-solving and user-centric, sustainable landscape design.",
+  "exp.li1": `<strong>Concept Design &amp; Project Presentation:</strong> Served as Landscape Architect, directly developing landscape design concepts across diverse project typologies:
+    <ul class="sub-bullets">
+      <li>Urban Township Landscape Architecture</li>
+      <li>High-rise Residential Landscape Architecture</li>
+      <li>Commercial Housing Landscape Architecture</li>
+      <li>Community Amenity (Clubhouse) Landscape Architecture.</li>
+    </ul>
+    <em>Featured Project:</em> <strong>Serena Riverside</strong> (launched) — served as <strong>Project Coordinator</strong>.`,
+  "exp.li2": `<strong>3D Modeling &amp; Architectural Visualization:</strong> Built 3D models, set up lighting/materials, and produced high-quality rendered images and videos for design presentations while applying AI tools to support concept development.<br />
+    <em>Featured Project:</em> <strong>48 Phan Chu Trinh</strong> (solo project — <em>Software: SketchUp, D5 Render, Photoshop</em>).`,
+  "exp.li3": `<strong>Construction Documentation:</strong> Coordinated 2D technical drawings and completed construction documentation packages.<br />
+    <em>Featured Project:</em> <strong>Senturia Nam Sai Gon</strong> (coordinated construction documentation for Clubhouse, Social Housing, and Commercial Center — <em>Software: AutoCAD</em>).`,
+  "exp.li4": `<strong>Interdisciplinary Coordination:</strong> Worked closely with design managers and technical leads to ensure consistency from concept drawings to construction documents and standardized deliverable data.`,
+  "exp.company2": `Architecture &amp; Construction Firms<br /><span class="company-sub">(Kien Truc Ha Thanh, TECO Architecture &amp; Interior, Dat Moc Arch &amp; Build)</span>`,
+  "exp.li5": `<strong>Design Support &amp; 2D Drafting:</strong> Assisted in architectural design and 2D technical drawing packages for residential and interior projects.`,
+  "exp.li6": `<strong>3D Modeling &amp; Visualization:</strong> Built architectural 3D models and rendered perspectives for design presentations.`,
+  "edu.thesis": `<strong>Graduation Thesis (03/2025):</strong> Graded <strong>8.3/10</strong> — <em>Landscape Architecture Masterplan for Con Qua Eco-Tourism Resort, Dinh Yen Commune, Lap Vo District, Dong Thap Province</em>.`,
+  "edu.act1": `<strong>Design Team Lead</strong> — Alcohol-free perfume startup <strong>NAROMA</strong>.`,
+  "edu.act2": `<strong>Student Thesis Mentor</strong> in Architecture &amp; Landscape Architecture.`,
+  "sk.langBody": `<strong>English: 525+ TOEIC (Listening &amp; Reading)</strong><br />Basic communication; able to read and understand technical documents and industry specifications.`,
+  "ct.sub": `Reach out directly via email or phone to discuss collaboration opportunities,<br />or a Landscape Architect position.`
+};
+
+function applyLanguage(lang) {
+  currentLang = lang === "en" ? "en" : "vi";
+  localStorage.setItem("portfolio_lang", currentLang);
+  document.documentElement.lang = currentLang;
+  document.title =
+    currentLang === "en"
+      ? "Nguyen Dang Khoa — Landscape Architect | CV & Portfolio"
+      : "Nguyễn Đăng Khoa — Kiến trúc sư Cảnh quan | CV & Portfolio";
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const k = el.dataset.i18n;
+    if (currentLang === "en" && enTexts[k] !== undefined) {
+      el.textContent = enTexts[k];
+    } else if (viTextSnapshot[k] !== undefined) {
+      el.textContent = viTextSnapshot[k];
+    }
+  });
+
+  document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+    const k = el.dataset.i18nHtml;
+    if (currentLang === "en" && enHtmlTexts[k] !== undefined) {
+      el.innerHTML = enHtmlTexts[k];
+    } else if (viHtmlSnapshot[k] !== undefined) {
+      el.innerHTML = viHtmlSnapshot[k];
+    }
+  });
+
+  if (langToggle) {
+    langToggle.textContent = currentLang === "en" ? "VI" : "EN";
+    langToggle.setAttribute(
+      "aria-label",
+      currentLang === "en" ? "Chuyển sang tiếng Việt" : "Switch to English"
+    );
+  }
+  renderProjects(currentFilter);
+}
+
+if (langToggle) {
+  langToggle.addEventListener("click", () => {
+    applyLanguage(currentLang === "vi" ? "en" : "vi");
+  });
+}
+
+applyLanguage(currentLang);
