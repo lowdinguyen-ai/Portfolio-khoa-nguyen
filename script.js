@@ -105,11 +105,9 @@ const projects = [
       { src: "assets/projects/lavida/lavida-v2-3.jpg", label: "Không gian cảnh quan (View 2-3)" },
       { src: "assets/projects/lavida/lavida-v2-4.jpg", label: "Không gian cảnh quan (View 2-4)" },
       { src: "assets/projects/lavida/lavida-v3-1.jpg", label: "Phối cảnh phân khu (View 3-1)" },
-      { src: "assets/projects/lavida/lavida-v3-2.jpg", label: "Phối cảnh phân khu (View 3-2)" },
-      { src: "assets/projects/lavida/lavida-v4-1.jpg", label: "Phối cảnh tiện ích (View 4-1)" },
-      { src: "assets/projects/lavida/lavida-v4-2.jpg", label: "Phối cảnh tiện ích (View 4-2)" }
+      { src: "assets/projects/lavida/lavida-v4-1.jpg", label: "Phối cảnh tiện ích (View 4-1)" }
     ],
-    summary: "Phối hợp thiết kế ý tưởng cảnh quan, dựng mô hình 3D SketchUp và xuất ảnh diễn họa bằng D5 Render.\nGhi chú: Triển khai cho team sử dụng phần mềm D5 Render.",
+    summary: "• Phối hợp thiết kế ý tưởng cảnh quan, dựng mô hình 3D SketchUp và xuất ảnh diễn họa bằng D5 Render.\n• Triển khai, hướng dẫn đội ngũ sử dụng phần mềm D5 Render và đưa team dùng D5 Render làm phần mềm render chính trong công việc.",
     tools: ["SketchUp", "D5 Render"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
   },
