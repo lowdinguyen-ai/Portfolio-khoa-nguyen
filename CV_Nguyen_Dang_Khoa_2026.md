@@ -15,41 +15,21 @@ Tôi là Nguyễn Đăng Khoa, Kiến trúc sư Cảnh quan tốt nghiệp Đạ
 
 ## KINH NGHIỆM LÀM VIỆC
 
-### **ONG&ONG (Studio LS005)**
-**Landscape Architect (Kiến trúc sư Cảnh quan)** | *02/2025 – 11/2026*
-- **Thiết kế ý tưởng & Diễn họa 3D (Concept Design):** Phối hợp thiết kế ý tưởng, dựng mô hình 3D bằng SketchUp, thiết lập ánh sáng/vật liệu và xuất ảnh, video diễn họa bằng D5 Render cho hơn 10 dự án quy mô lớn:
-  - *La Vida Landscape* (Concept Design, SketchUp, D5 Render)
-  - *CIT – Happy Home – Cà Mau* (Concept Design, SketchUp, D5 Render)
-  - *Serena Riverside (HKK)* (**Role: Project Coordinator** — Giai đoạn Thiết kế ý tưởng / Concept Design, Release; Landscape Base, SketchUp, D5 Render ảnh & video)
-  - *Ocean Link – Hải Phòng (Frasers)* (Concept Design, SketchUp, D5 Render)
-  - *Senturia Nam Sài Gòn – Clubhouse* (Concept Design, SketchUp, D5 Render)
-  - *Vạn Xuân Elite Center – Sentury Hải Dương* (Concept Design, SketchUp, D5 Render)
-  - *ROX Living – 411 Tam Trinh* (Concept Design, Landscape Base 2D, SketchUp, PDF)
-  - *Opal CityView* (Concept Design, SketchUp, D5 Render)
-  - *HPO City Masterplan* (Phối hợp dựng 3D quy hoạch tổng thể, D5 Render)
-  - *KOG ZenSignature – Bình Dương Ruby* (Concept Design, CAD/PDF, SketchUp, D5 Render)
-  - *AR1 – 48 Phan Chu Trinh* (CAD, SketchUp, D5 Render, PDF & bảng thống kê khối lượng/record)
-- **Khai triển hồ sơ thi công (Construction Design):** Phối hợp triển khai bản vẽ kỹ thuật 2D AutoCAD và bộ hồ sơ thi công hoàn chỉnh (Full Construction Document) cho các dự án *Senturia Nam Sài Gòn* (phân khu Clubhouse, NOXH, TTTM), *Park View* và *Kim Sơn 2*.
-- **Phối hợp liên bộ môn:** Làm việc chặt chẽ cùng quản lý thiết kế ý tưởng và trưởng nhóm triển khai kỹ thuật để đảm bảo tính đồng bộ từ bản vẽ concept đến hồ sơ thi công và bàn giao dữ liệu chuẩn hóa.
+### **ONG&ONG (Bộ phận Cảnh quan)**
+**Kiến trúc sư Cảnh quan** | *02/2025 – 11/2026*
+- **Thiết kế ý tưởng & Điều phối dự án:** Đảm nhận vai trò **Project Coordinator** (*Serena Riverside* — dự án đã ra mắt / Release) và trực tiếp phát triển ý tưởng thiết kế cảnh quan cho các dự án khu đô thị, chung cư cao tầng, clubhouse và quy hoạch tổng thể:
+  - *Serena Riverside* (Project Coordinator — Thiết kế ý tưởng, Release)
+  - *La Vida Landscape*, *CIT Happy Home Cà Mau*, *Ocean Link Hải Phòng*, *Vạn Xuân Elite Center*
+  - *ROX Living – 411 Tam Trinh*, *Opal CityView*, *HPO City Masterplan*, *KOG ZenSignature*, *AR1 – 48 Phan Chu Trinh*
+- **Dựng mô hình 3D & Diễn họa công trình:** Thực hiện mô hình 3D, thiết lập ánh sáng/vật liệu, xuất ảnh và video diễn họa phục vụ thuyết minh phương án, kết hợp ứng dụng AI để hỗ trợ phát triển ý tưởng.
+- **Khai triển hồ sơ thiết kế thi công:** Phối hợp triển khai bản vẽ kỹ thuật 2D và hoàn thiện hồ sơ thi công cho các dự án *Senturia Nam Sài Gòn* (Clubhouse, Nhà ở xã hội, Trung tâm thương mại), *Park View* và *Kim Sơn 2*.
+- **Phối hợp liên bộ môn:** Làm việc trực tiếp với quản lý thiết kế ý tưởng và trưởng nhóm kỹ thuật để đảm bảo tính đồng bộ từ bản vẽ ý tưởng đến hồ sơ thi công.
 
-### **CÔNG TY CỔ PHẦN KIẾN TRÚC XÂY DỰNG ĐẤT MỘC**
-**Nhân viên Thiết kế Kiến trúc** | *07/2025 – 09/2025* *(Kiểm tra lại mốc thời gian nếu có sự giao thoa với ONG&ONG)*
-- Thiết kế và triển khai bản vẽ kiến trúc 2D bằng AutoCAD.
-- Dựng mô hình 3D (SketchUp) và diễn họa phối cảnh công trình.
-
-### **CÔNG TY CỔ PHẦN KIẾN TRÚC VÀ XÂY DỰNG TECO**
-**Thực tập sinh / Nhân viên Thiết kế Kiến trúc** | *09/2024 – 01/2025*
-- Hỗ trợ thiết kế và triển khai hồ sơ bản vẽ kỹ thuật 2D.
-- Tham gia dựng mô hình 3D và diễn họa phối cảnh công trình.
-
-### **CÔNG TY TNHH KIẾN TRÚC VÀ NỘI THẤT SINGHOME**
-**Nhân viên Kinh doanh & Hỗ trợ Thiết kế** | *09/2023 – 12/2023*
-- Tìm kiếm, tiếp cận và tư vấn giải pháp thiết kế kiến trúc – nội thất cho khách hàng.
-- Hỗ trợ triển khai bản vẽ 2D phục vụ công tác tư vấn.
-
-### **CÔNG TY CỔ PHẦN KIẾN TRÚC HÀ THÀNH**
-**Thực tập sinh Thiết kế Kiến trúc** | *08/2022 – 01/2023*
-- Hỗ trợ thiết kế, triển khai bản vẽ 2D và thực hiện mô hình kiến trúc.
+### **CÁC CÔNG TY KIẾN TRÚC & XÂY DỰNG (Đất Mộc, TECO, Singhome, Hà Thành)**
+**Thực tập sinh & Nhân viên Thiết kế Kiến trúc** | *08/2022 – 09/2025*
+- **Thiết kế & Khai triển bản vẽ 2D:** Tham gia thiết kế và triển khai hồ sơ bản vẽ kỹ thuật 2D cho các công trình dân dụng và nội thất.
+- **Dựng mô hình 3D & Diễn họa:** Thực hiện mô hình kiến trúc, dựng mô hình 3D và diễn họa phối cảnh công trình phục vụ trình bày phương án.
+- **Tư vấn khách hàng & Phối hợp thực tế:** Tìm kiếm, tư vấn giải pháp thiết kế cho khách hàng, rèn luyện kỹ năng giao tiếp và làm việc nhóm trong môi trường thiết kế – thi công.
 
 ---
 
