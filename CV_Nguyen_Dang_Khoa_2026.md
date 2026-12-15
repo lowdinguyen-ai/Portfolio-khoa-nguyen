@@ -29,7 +29,8 @@ Tôi là Nguyễn Đăng Khoa, Kiến trúc sư Cảnh quan tốt nghiệp Đạ
   - *Dự án tiêu biểu:* **Senturia Nam Sài Gòn** (phối hợp khai triển bộ hồ sơ thiết kế thi công Clubhouse, Nhà ở xã hội, Trung tâm thương mại — *Phần mềm: AutoCAD*).
 - **Phối hợp liên bộ môn:** Làm việc chặt chẽ với quản lý thiết kế và trưởng nhóm triển khai kỹ thuật nhằm đảm bảo tính đồng bộ từ bản vẽ ý tưởng đến hồ sơ thi công và chuẩn hóa dữ liệu bàn giao.
 
-### **CÁC CÔNG TY KIẾN TRÚC – XÂY DỰNG (Kiến trúc Hà Thành, TECO Architecture & Interior, Đất Mộc Arch & Build)**
+### **CÁC CÔNG TY KIẾN TRÚC – XÂY DỰNG**  
+*(Kiến trúc Hà Thành, TECO Architecture & Interior, Đất Mộc Arch & Build)*
 **Thực tập sinh & Nhân viên Hỗ trợ Thiết kế Kiến trúc** | *2022 – 2025*
 - **Hỗ trợ thiết kế & Khai triển bản vẽ 2D:** Tham gia thiết kế và triển khai hồ sơ bản vẽ kỹ thuật 2D cho các công trình dân dụng và nội thất.
 - **Dựng mô hình 3D & Diễn họa:** Thực hiện mô hình kiến trúc, dựng mô hình 3D và diễn họa phối cảnh công trình phục vụ trình bày phương án.
