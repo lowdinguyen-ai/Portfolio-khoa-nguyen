@@ -20,7 +20,9 @@ const projects = [
       { src: "assets/projects/serena/serena-gf-lobby.jpg", label: "Sảnh đón tầng trệt" },
       { src: "assets/projects/serena/serena-gf-view01.jpg", label: "Cảnh quan tầng trệt (View 01)" },
       { src: "assets/projects/serena/serena-gf-view02.jpg", label: "Cảnh quan tầng trệt (View 02)" },
-      { src: "assets/projects/serena/serena-gf-v5.jpg", label: "Phối cảnh tầng trệt (V5)" }
+      { src: "assets/projects/serena/serena-gf-v5.jpg", label: "Phối cảnh tầng trệt (V5)" },
+      { src: "assets/projects/serena/OO-01_2026-SERENA.png", label: "Phối cảnh tổng quan 2026 (01)" },
+      { src: "assets/projects/serena/OO-01_2026-SERENA%20(1).png", label: "Phối cảnh tổng quan 2026 (02)" }
     ],
     summary: "Vai trò: Project Coordinator — Giai đoạn Thiết kế ý tưởng. Dự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng khu nghỉ dưỡng 5 sao tại gia. Dự án đã chính thức ra mắt thị trường.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
