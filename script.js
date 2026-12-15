@@ -2,7 +2,7 @@ const projects = [
   {
     title: "Serena Riverside",
     category: "concept",
-    phase: "Project Manager • Concept • Đã ra mắt",
+    phase: "Project Coordinator • Concept • Release",
     date: "12/2025 – 03/2026",
     company: "ONG&ONG (LS005) • CĐT: Đạt Phước (HKK)",
     image: "assets/projects/serena/serena-aerial.jpg",
@@ -23,7 +23,7 @@ const projects = [
       { src: "assets/projects/serena/serena-gf-view02.jpg", label: "Cảnh quan tầng trệt (View 02)" },
       { src: "assets/projects/serena/serena-gf-v5.jpg", label: "Phối cảnh tầng trệt (V5)" }
     ],
-    summary: "Role: Project Manager — Giai đoạn Thiết kế ý tưởng (Concept Design). Dự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng 'Home Resort 5 sao ven sông'. Dự án đã chính thức ra mắt thị trường.",
+    summary: "Role: Project Coordinator — Giai đoạn Thiết kế ý tưởng (Concept Design). Dự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng 'Home Resort 5 sao ven sông'. Dự án đã chính thức ra mắt thị trường (Release).",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
     deliverables: ["Quản lý thiết kế ý tưởng cảnh quan", "Landscape Base (1F, 5F)", "Mô hình 3D SketchUp", "Bộ ảnh Render & Video D5"]
   },

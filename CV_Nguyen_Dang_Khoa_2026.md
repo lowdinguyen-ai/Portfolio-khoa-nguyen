@@ -9,7 +9,7 @@
 ---
 
 ## GIỚI THIỆU BẢN THÂN
-Kiến trúc sư Cảnh quan tốt nghiệp Đại học Kiến trúc TP. Hồ Chí Minh với gần 2 năm kinh nghiệm thực chiến từ thiết kế ý tưởng đến triển khai hồ sơ thiết kế thi công. Thế mạnh cốt lõi nằm ở **Concept Design, dựng model 3D (SketchUp) và diễn họa công trình (D5 Render, Photoshop)**, kết hợp ứng dụng AI để phát triển ý tưởng và tối ưu quy trình kỹ thuật.
+Tôi là Nguyễn Đăng Khoa, Kiến trúc sư Cảnh quan tốt nghiệp Đại học Kiến trúc TP. Hồ Chí Minh, với gần 2 năm kinh nghiệm làm việc trong lĩnh vực thiết kế cảnh quan. Có cơ hội tham gia nhiều giai đoạn thiết kế, từ phát triển ý tưởng đến triển khai hồ sơ thi công, tôi từng bước định hình thế mạnh của mình trong tư duy sáng tạo và giải quyết các bài toán không gian cảnh quan theo hướng bền vững, lấy người sử dụng làm trọng tâm. Bên cạnh thiết kế, tôi đặc biệt yêu thích công việc dựng mô hình 3D và diễn họa kiến trúc, nhằm truyền tải ý tưởng thiết kế một cách trực quan và hiệu quả; luôn đề cao phối hợp nhóm và ứng dụng AI để nâng cao hiệu quả quy trình thiết kế.
 
 ---
 
@@ -20,7 +20,7 @@ Kiến trúc sư Cảnh quan tốt nghiệp Đại học Kiến trúc TP. Hồ C
 - **Thiết kế ý tưởng & Diễn họa 3D (Concept Design):** Phối hợp thiết kế ý tưởng, dựng mô hình 3D bằng SketchUp, thiết lập ánh sáng/vật liệu và xuất ảnh, video diễn họa bằng D5 Render cho hơn 10 dự án quy mô lớn:
   - *La Vida Landscape* (Concept Design, SketchUp, D5 Render)
   - *CIT – Happy Home – Cà Mau* (Concept Design, SketchUp, D5 Render)
-  - *Serena Riverside (HKK)* (**Role: Project Manager** — Giai đoạn Thiết kế ý tưởng / Concept Design, dự án đã chính thức ra mắt; Landscape Base, SketchUp, D5 Render ảnh & video)
+  - *Serena Riverside (HKK)* (**Role: Project Coordinator** — Giai đoạn Thiết kế ý tưởng / Concept Design, Release; Landscape Base, SketchUp, D5 Render ảnh & video)
   - *Ocean Link – Hải Phòng (Frasers)* (Concept Design, SketchUp, D5 Render)
   - *Senturia Nam Sài Gòn – Clubhouse* (Concept Design, SketchUp, D5 Render)
   - *Vạn Xuân Elite Center – Sentury Hải Dương* (Concept Design, SketchUp, D5 Render)
