@@ -157,7 +157,7 @@ const projects = [
     category: "concept",
     phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D - Diễn họa AI",
     company: "ONG & ONG Co., LTD.",
-    image: "assets/projects/rox/rox-01-thumb.png",
+    image: "assets/projects/rox/rox-01-thumb.png?v=2",
     gallery: [
       { src: "assets/projects/rox/rox-01-op1-masterplan-1.png", label: "Option 1 — Master Plan Concept (01)" },
       { src: "assets/projects/rox/rox-02-op1-masterplan-2.png", label: "Option 1 — Master Plan Concept (02)" },
