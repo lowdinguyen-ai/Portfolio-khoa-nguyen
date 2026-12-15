@@ -201,7 +201,7 @@ const projects = [
       { src: "assets/projects/cit/cit-17-linearpark-03.png", label: "Công viên tuyến tính — Linear Park (View 03)" },
       { src: "assets/projects/cit/cit-18-linearpark-04.png", label: "Công viên tuyến tính — Linear Park (View 04)" }
     ],
-    summary: "Phối hợp thiết kế ý tưởng cảnh quan khu dân cư, dựng 3D SketchUp và xuất ảnh diễn họa D5 Render.",
+    summary: "Phối hợp thiết kế ý tưởng cảnh quan khu dân cư và công viên trung tâm, tham gia xử lí các vấn đề đối với dự án có quy mô lớn, dựng 3D SketchUp và xuất ảnh diễn họa D5 Render.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
   },
