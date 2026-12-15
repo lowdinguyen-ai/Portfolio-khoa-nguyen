@@ -66,6 +66,17 @@ const projects = [
     phase: "Thiết kế ý tưởng & 3D",
     company: "ONG & ONG Co., LTD.",
     image: "assets/projects/kog-ruby.jpg",
+    gallery: [
+      { src: "assets/projects/kog-ruby.jpg", label: "Mặt bằng cảnh quan tầng 3F" },
+      { src: "assets/projects/kog/kog-gf-gate.jpg", label: "Cổng đón tầng trệt" },
+      { src: "assets/projects/kog/kog-gf-playground.jpg", label: "Sân chơi trẻ em tầng trệt" },
+      { src: "assets/projects/kog/kog-gf-bbq.jpg", label: "Khu BBQ tầng trệt" },
+      { src: "assets/projects/kog/kog-gf-canalside.jpg", label: "Cảnh quan ven kênh" },
+      { src: "assets/projects/kog/kog-pool.jpg", label: "Hồ bơi tiện ích" },
+      { src: "assets/projects/kog/kog-3f-garden.jpg", label: "Vườn cảnh quan tầng 3F" },
+      { src: "assets/projects/kog/kog-29f-garden.jpg", label: "Vườn trên cao tầng 29F" },
+      { src: "assets/projects/kog/kog-29f-yoga.jpg", label: "Sân Yoga tầng 29F" }
+    ],
     summary: "Phối hợp thiết kế ý tưởng cảnh quan các tầng tiện ích (3F, 29F), dựng 3D SketchUp, render và hoàn thiện ảnh diễn họa.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mặt bằng ý tưởng thiết kế cảnh quan các tầng", "Mô hình 3D", "Bộ ảnh Render"]
@@ -76,6 +87,17 @@ const projects = [
     phase: "Thiết kế ý tưởng & 3D",
     company: "ONG & ONG Co., LTD.",
     image: "assets/projects/lavida.jpg",
+    gallery: [
+      { src: "assets/projects/lavida/lavida-v1.jpg", label: "Phối cảnh tổng thể (View 1)" },
+      { src: "assets/projects/lavida/lavida-v2-1.jpg", label: "Không gian cảnh quan (View 2-1)" },
+      { src: "assets/projects/lavida/lavida-v2-2.jpg", label: "Không gian cảnh quan (View 2-2)" },
+      { src: "assets/projects/lavida/lavida-v2-3.jpg", label: "Không gian cảnh quan (View 2-3)" },
+      { src: "assets/projects/lavida/lavida-v2-4.jpg", label: "Không gian cảnh quan (View 2-4)" },
+      { src: "assets/projects/lavida/lavida-v3-1.jpg", label: "Phối cảnh phân khu (View 3-1)" },
+      { src: "assets/projects/lavida/lavida-v3-2.jpg", label: "Phối cảnh phân khu (View 3-2)" },
+      { src: "assets/projects/lavida/lavida-v4-1.jpg", label: "Phối cảnh tiện ích (View 4-1)" },
+      { src: "assets/projects/lavida/lavida-v4-2.jpg", label: "Phối cảnh tiện ích (View 4-2)" }
+    ],
     summary: "Phối hợp thiết kế ý tưởng cảnh quan, dựng mô hình 3D SketchUp và xuất ảnh diễn họa bằng D5 Render.",
     tools: ["SketchUp", "D5 Render"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
@@ -85,7 +107,15 @@ const projects = [
     category: "concept",
     phase: "Thiết kế ý tưởng & 3D",
     company: "ONG & ONG Co., LTD.",
-    image: null,
+    image: "assets/projects/frasers/frasers-area-a.jpg",
+    gallery: [
+      { src: "assets/projects/frasers/frasers-area-a.jpg", label: "Phân khu Compound — Area A" },
+      { src: "assets/projects/frasers/frasers-area-b.jpg", label: "Phân khu Compound — Area B" },
+      { src: "assets/projects/frasers/frasers-area-c.jpg", label: "Phân khu Compound — Area C" },
+      { src: "assets/projects/frasers/frasers-compound-s1.jpg", label: "Cảnh quan Compound (Scene 1)" },
+      { src: "assets/projects/frasers/frasers-showunit.jpg", label: "Lối vào khu nhà mẫu (Showunit)" },
+      { src: "assets/projects/frasers/frasers-linear-park.jpg", label: "Công viên tuyến tính (Linear Park)" }
+    ],
     summary: "Phối hợp thiết kế ý tưởng, dựng 3D SketchUp và render các phân khu Compound, Streetscape, Showunit, Linear Park, Sale Gallery.",
     tools: ["SketchUp", "D5 Render"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
@@ -95,7 +125,17 @@ const projects = [
     category: "construction",
     phase: "Thiết kế ý tưởng & Hồ sơ thi công",
     company: "ONG & ONG Co., LTD.",
-    image: null,
+    image: "assets/projects/senturia/senturia-v1.jpg",
+    gallery: [
+      { src: "assets/projects/senturia/senturia-v1.jpg", label: "Phối cảnh Clubhouse (View 01)" },
+      { src: "assets/projects/senturia/senturia-v2.jpg", label: "Phối cảnh Clubhouse (View 02)" },
+      { src: "assets/projects/senturia/senturia-v3.jpg", label: "Phối cảnh Clubhouse (View 03)" },
+      { src: "assets/projects/senturia/senturia-v4.jpg", label: "Phối cảnh Clubhouse (View 04)" },
+      { src: "assets/projects/senturia/senturia-v5.jpg", label: "Phối cảnh Clubhouse (View 05)" },
+      { src: "assets/projects/senturia/senturia-v6.jpg", label: "Phối cảnh Clubhouse (View 06)" },
+      { src: "assets/projects/senturia/senturia-v7.jpg", label: "Phối cảnh Clubhouse (View 07)" },
+      { src: "assets/projects/senturia/senturia-base.jpg", label: "Mặt bằng cảnh quan Clubhouse" }
+    ],
     summary: "Tham gia cả 2 giai đoạn: thiết kế ý tưởng/3D/D5 Render khu Clubhouse và phối hợp khai triển bộ hồ sơ thiết kế thi công (Clubhouse, Nhà ở xã hội, Trung tâm thương mại).",
     tools: ["AutoCAD", "SketchUp", "D5 Render"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render", "Bộ hồ sơ thiết kế thi công"]
@@ -106,6 +146,15 @@ const projects = [
     phase: "Thiết kế ý tưởng & 3D",
     company: "ONG & ONG Co., LTD.",
     image: "assets/projects/opal-cityview.jpg",
+    gallery: [
+      { src: "assets/projects/opal-cityview.jpg", label: "Phối cảnh cảnh quan chính" },
+      { src: "assets/projects/opal/opal-gf-4.jpg", label: "Cảnh quan tầng trệt (View 4)" },
+      { src: "assets/projects/opal/opal-gf-5.jpg", label: "Cảnh quan tầng trệt (View 5)" },
+      { src: "assets/projects/opal/opal-l3-3.jpg", label: "Tiện ích tầng 3 (View 3)" },
+      { src: "assets/projects/opal/opal-l3-5b.jpg", label: "Tiện ích tầng 3 (View 5B)" },
+      { src: "assets/projects/opal/opal-scene-1.jpg", label: "Không gian cảnh quan (Scene 1)" },
+      { src: "assets/projects/opal/opal-2-3.jpg", label: "Góc nhìn cảnh quan (2.3)" }
+    ],
     summary: "Dựng mô hình 3D cảnh quan bằng SketchUp, thiết lập vật liệu/ánh sáng và xuất ảnh diễn họa D5 Render.",
     tools: ["SketchUp", "D5 Render"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
@@ -116,6 +165,14 @@ const projects = [
     phase: "Thiết kế ý tưởng & 3D",
     company: "ONG & ONG Co., LTD.",
     image: "assets/projects/sentury-hai-duong.jpg",
+    gallery: [
+      { src: "assets/projects/sentury-hai-duong.jpg", label: "Phối cảnh tầng 1 (F1-V1)" },
+      { src: "assets/projects/sentury/sentury-f1-v4.jpg", label: "Phối cảnh tầng 1 (F1-V4)" },
+      { src: "assets/projects/sentury/sentury-f5-v1.jpg", label: "Cảnh quan tầng 5 (F5-V1)" },
+      { src: "assets/projects/sentury/sentury-f5-v3.jpg", label: "Cảnh quan tầng 5 (F5-V3)" },
+      { src: "assets/projects/sentury/sentury-topview.jpg", label: "Tổng thể từ trên cao (Top View)" },
+      { src: "assets/projects/sentury/sentury-v1.jpg", label: "Phối cảnh tổng quan (V1)" }
+    ],
     summary: "Phối hợp thiết kế ý tưởng cảnh quan, dựng 3D SketchUp và diễn họa phối cảnh D5 Render.",
     tools: ["SketchUp", "D5 Render"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
@@ -125,7 +182,15 @@ const projects = [
     category: "concept",
     phase: "Thiết kế ý tưởng & 3D",
     company: "ONG & ONG Co., LTD.",
-    image: null,
+    image: "assets/projects/cit/cit-overall.jpg",
+    gallery: [
+      { src: "assets/projects/cit/cit-overall.jpg", label: "Tổng thể dự án (Overall)" },
+      { src: "assets/projects/cit/cit-doibongbong.jpg", label: "Khu Đồi Bông Bông" },
+      { src: "assets/projects/cit/cit-khu02.jpg", label: "Cảnh quan Khu 02" },
+      { src: "assets/projects/cit/cit-khu03.jpg", label: "Cảnh quan Khu 03" },
+      { src: "assets/projects/cit/cit-centralpark.jpg", label: "Công viên trung tâm (Central Park)" },
+      { src: "assets/projects/cit/cit-linearpark.jpg", label: "Công viên tuyến tính (Linear Park)" }
+    ],
     summary: "Phối hợp thiết kế ý tưởng cảnh quan khu dân cư, dựng 3D SketchUp và xuất ảnh diễn họa D5 Render.",
     tools: ["SketchUp", "D5 Render"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
@@ -136,7 +201,13 @@ const projects = [
     phase: "Đồ án Tốt nghiệp • 8.3/10",
     company: "ĐH Kiến trúc TP. Hồ Chí Minh",
     fullRow: true,
-    image: null,
+    image: "assets/projects/doan/doan-1.jpg",
+    gallery: [
+      { src: "assets/projects/doan/doan-1.jpg", label: "Đồ án tốt nghiệp KTCQ (Bảng 1)" },
+      { src: "assets/projects/doan/doan-3.jpg", label: "Đồ án tốt nghiệp KTCQ (Bảng 3)" },
+      { src: "assets/projects/doan/doan-4.jpg", label: "Đồ án KTCQ 7: Quy hoạch KTCQ Chợ nổi Cái Răng (Cần Thơ)" },
+      { src: "assets/projects/doan/doan-6.jpg", label: "Đồ án KTCQ 3: Đồ án vẽ tay quy hoạch đơn vị ở" }
+    ],
     summary: "Quy hoạch kiến trúc cảnh quan khu du lịch sinh thái nghỉ dưỡng Cồn Quạ tại xã Định Yên, huyện Lấp Vò, tỉnh Đồng Tháp — đề tài tốt nghiệp đạt 8.3/10.",
     tools: ["AutoCAD", "SketchUp", "Lumion", "Photoshop"],
     deliverables: ["Đồ án quy hoạch kiến trúc cảnh quan", "Điểm đánh giá: 8.3/10"]
