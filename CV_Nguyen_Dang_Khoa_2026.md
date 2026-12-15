@@ -17,15 +17,19 @@ Tôi là Nguyễn Đăng Khoa, Kiến trúc sư Cảnh quan tốt nghiệp Đạ
 
 ### **ONG & ONG Co., LTD.**
 **Kiến trúc sư Cảnh quan** | *10/2025 – 12/2026*
-- **Thiết kế ý tưởng & Trình bày dự án:** Phát triển ý tưởng thiết kế Kiến trúc Cảnh quan cho các loại hình khu đô thị, chung cư cao tầng, nhà ở thương mại và khu tiện ích cộng đồng (clubhouse).
-  - *Dự án tiêu biểu:* **Serena Riverside** (dự án đã ra mắt) — vai trò **Điều phối dự án**.
+- **Thiết kế ý tưởng & Trình bày dự án:** Đảm nhận vai trò Kiến trúc sư Cảnh quan, trực tiếp tham gia phát triển ý tưởng thiết kế cho đa dạng loại hình dự án:
+  - Thiết kế Kiến trúc Cảnh quan khu đô thị
+  - Thiết kế Kiến trúc Cảnh quan chung cư cao tầng
+  - Thiết kế Kiến trúc Cảnh quan nhà ở thương mại
+  - Thiết kế Kiến trúc Cảnh quan khu tiện ích cộng đồng (Clubhouse).
+  - *Dự án tiêu biểu:* **Serena Riverside** (dự án đã ra mắt) — đảm nhận vai trò **Project Coordinator**.
 - **Dựng mô hình 3D & Diễn họa công trình:** Dựng mô hình 3D, thiết lập ánh sáng/vật liệu, xuất ảnh và video diễn họa chất lượng cao phục vụ thuyết minh phương án; ứng dụng AI hỗ trợ phát triển ý tưởng thiết kế.
   - *Dự án tiêu biểu:* **48 Phan Chu Trinh** (dự án độc lập — *Phần mềm: SketchUp, D5 Render, Photoshop*).
 - **Khai triển hồ sơ thiết kế:** Phối hợp triển khai bản vẽ kỹ thuật 2D và hoàn thiện hồ sơ thiết kế thi công.
   - *Dự án tiêu biểu:* **Senturia Nam Sài Gòn** (phối hợp khai triển bộ hồ sơ thiết kế thi công Clubhouse, Nhà ở xã hội, Trung tâm thương mại — *Phần mềm: AutoCAD*).
 - **Phối hợp liên bộ môn:** Làm việc chặt chẽ với quản lý thiết kế và trưởng nhóm triển khai kỹ thuật nhằm đảm bảo tính đồng bộ từ bản vẽ ý tưởng đến hồ sơ thi công và chuẩn hóa dữ liệu bàn giao.
 
-### **CÁC CÔNG TY KIẾN TRÚC – XÂY DỰNG (Kiến trúc Hà Thành, TECO, Đất Mộc)**
+### **CÁC CÔNG TY KIẾN TRÚC – XÂY DỰNG (Kiến trúc Hà Thành, TECO Architecture & Interior, Đất Mộc Arch & Build)**
 **Thực tập sinh & Nhân viên Hỗ trợ Thiết kế Kiến trúc** | *2022 – 2025*
 - **Hỗ trợ thiết kế & Khai triển bản vẽ 2D:** Tham gia thiết kế và triển khai hồ sơ bản vẽ kỹ thuật 2D cho các công trình dân dụng và nội thất.
 - **Dựng mô hình 3D & Diễn họa:** Thực hiện mô hình kiến trúc, dựng mô hình 3D và diễn họa phối cảnh công trình phục vụ trình bày phương án.
