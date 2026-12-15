@@ -295,11 +295,19 @@
 
   <!-- FULLSCREEN IMAGE LIGHTBOX -->
   <div class="lightbox" id="imgLightbox" aria-hidden="true">
+    <div class="lightbox-toolbar" id="lightboxToolbar">
+      <button type="button" class="lightbox-tool-btn" id="zoomOutBtn" title="Thu nhỏ (-)">−</button>
+      <span class="lightbox-zoom-label" id="zoomLevelLabel">100%</span>
+      <button type="button" class="lightbox-tool-btn" id="zoomInBtn" title="Phóng to (+)">+</button>
+      <button type="button" class="lightbox-tool-btn lightbox-tool-reset" id="zoomResetBtn" title="Vừa màn hình (0)">Đặt lại</button>
+    </div>
     <button class="lightbox-close" id="lightboxClose" aria-label="Đóng">✕</button>
     <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Ảnh trước">‹</button>
     <div class="lightbox-content">
       <figure class="lightbox-figure">
-        <img id="lightboxImg" src="" alt="" />
+        <div class="lightbox-stage" id="lightboxStage">
+          <img id="lightboxImg" src="" alt="" draggable="false" />
+        </div>
         <figcaption id="lightboxCaption"></figcaption>
       </figure>
       <div class="lightbox-thumbs" id="lightboxThumbs"></div>
@@ -307,6 +315,6 @@
     <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Ảnh tiếp theo">›</button>
   </div>
 
-  <script src="script.js?v=20261215e"></script>
+  <script src="script.js?v=20261215f"></script>
 </body>
 </html>
