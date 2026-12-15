@@ -108,7 +108,7 @@ const projects = [
       { src: "assets/projects/lavida/lavida-v4-1.jpg", label: "Phối cảnh tiện ích (View 4-1)" }
     ],
     summary: "• Phối hợp thiết kế ý tưởng cảnh quan, dựng mô hình 3D SketchUp và xuất ảnh diễn họa bằng D5 Render.\n• Triển khai, hướng dẫn đội ngũ và đưa D5 Render trở thành phần mềm render chính của team.",
-    tools: ["SketchUp", "D5 Render"],
+    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
   },
   {
@@ -126,7 +126,7 @@ const projects = [
       { src: "assets/projects/frasers/frasers-linear-park.jpg", label: "Công viên tuyến tính (Linear Park)" }
     ],
     summary: "Phối hợp thiết kế ý tưởng, dựng 3D SketchUp và render các phân khu Compound, Streetscape, Showunit, Linear Park, Sale Gallery.",
-    tools: ["SketchUp", "D5 Render"],
+    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
   },
   {
@@ -146,7 +146,7 @@ const projects = [
       { src: "assets/projects/senturia/senturia-base.jpg", label: "Mặt bằng cảnh quan Clubhouse" }
     ],
     summary: "Tham gia cả 2 giai đoạn: thiết kế ý tưởng/3D/D5 Render khu Clubhouse và phối hợp khai triển bộ hồ sơ thiết kế thi công (Clubhouse, Nhà ở xã hội, Trung tâm thương mại).",
-    tools: ["AutoCAD", "SketchUp", "D5 Render"],
+    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render", "Bộ hồ sơ thiết kế thi công"]
   },
   {
@@ -165,7 +165,7 @@ const projects = [
       { src: "assets/projects/opal/opal-2-3.jpg", label: "Góc nhìn cảnh quan (2.3)" }
     ],
     summary: "Dựng mô hình 3D cảnh quan bằng SketchUp, thiết lập vật liệu/ánh sáng và xuất ảnh diễn họa D5 Render.",
-    tools: ["SketchUp", "D5 Render"],
+    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
   },
   {
@@ -183,7 +183,7 @@ const projects = [
       { src: "assets/projects/sentury/sentury-v1.jpg", label: "Phối cảnh tổng quan (V1)" }
     ],
     summary: "Phối hợp thiết kế ý tưởng cảnh quan, dựng 3D SketchUp và diễn họa phối cảnh D5 Render.",
-    tools: ["SketchUp", "D5 Render"],
+    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
   },
   {
@@ -201,7 +201,7 @@ const projects = [
       { src: "assets/projects/cit/cit-linearpark.jpg", label: "Công viên tuyến tính (Linear Park)" }
     ],
     summary: "Phối hợp thiết kế ý tưởng cảnh quan khu dân cư, dựng 3D SketchUp và xuất ảnh diễn họa D5 Render.",
-    tools: ["SketchUp", "D5 Render"],
+    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
   },
   {
