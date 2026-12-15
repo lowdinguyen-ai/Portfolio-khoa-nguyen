@@ -2,7 +2,7 @@ const projects = [
   {
     title: "SERENA RIVERSIDE",
     category: "concept",
-    phase: "Project Coordinator - Thiết kế ý tưởng cảnh quan - 3D Model & Diễn họa - Đã ra mắt",
+    phase: "Project Coordinator - Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa - Đã ra mắt",
     company: "ONG & ONG Co., LTD. • CĐT: Đạt Phước (HKK)",
     image: "assets/projects/serena/serena-aerial.jpg",
     url: "https://hunterland.com.vn/serena-riverside/",
@@ -31,7 +31,7 @@ const projects = [
   {
     title: "48 PHAN CHU TRINH",
     category: "concept",
-    phase: "Dự án độc lập - Thiết kế ý tưởng cảnh quan - 3D Model & Diễn họa",
+    phase: "Dự án độc lập - Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
     company: "ONG & ONG Co., LTD.",
     image: "assets/projects/pct/pct-entrance-1.jpg",
     gallery: [
@@ -63,7 +63,7 @@ const projects = [
   {
     title: "KOG ZENSIGNATURE",
     category: "concept",
-    phase: "Thiết kế ý tưởng cảnh quan - 3D Model & Diễn họa",
+    phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
     company: "ONG & ONG Co., LTD.",
     image: "assets/projects/kog/kog-gf-gate.jpg",
     gallery: [
@@ -95,7 +95,7 @@ const projects = [
   {
     title: "LA VIDA LANDSCAPE",
     category: "concept",
-    phase: "Thiết kế ý tưởng cảnh quan - 3D Model & Diễn họa",
+    phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
     company: "ONG & ONG Co., LTD.",
     image: "assets/projects/lavida/lavida-v1.jpg",
     gallery: [
@@ -114,7 +114,7 @@ const projects = [
   {
     title: "OCEAN LINK - HẢI PHÒNG (FRASERS)",
     category: "concept",
-    phase: "Thiết kế ý tưởng cảnh quan - 3D Model & Diễn họa",
+    phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
     company: "ONG & ONG Co., LTD.",
     image: "assets/projects/frasers/frasers-area-a.jpg",
     gallery: [
@@ -132,7 +132,7 @@ const projects = [
   {
     title: "SENTURIA NAM SÀI GÒN",
     category: "construction",
-    phase: "Thiết kế ý tưởng cảnh quan - 3D Model & Diễn họa - Hồ sơ thi công",
+    phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa - Hồ sơ thi công",
     company: "ONG & ONG Co., LTD.",
     image: "assets/projects/senturia/senturia-v1.jpg",
     gallery: [
@@ -152,7 +152,7 @@ const projects = [
   {
     title: "OPAL CITYVIEW",
     category: "concept",
-    phase: "Thiết kế ý tưởng cảnh quan - 3D Model & Diễn họa",
+    phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
     company: "ONG & ONG Co., LTD.",
     image: "assets/projects/opal-cityview.jpg",
     gallery: [
@@ -171,7 +171,7 @@ const projects = [
   {
     title: "VẠN XUÂN ELITE CENTER (SENTURY HẢI DƯƠNG)",
     category: "concept",
-    phase: "Thiết kế ý tưởng cảnh quan - 3D Model & Diễn họa",
+    phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
     company: "ONG & ONG Co., LTD.",
     image: "assets/projects/sentury-hai-duong.jpg",
     gallery: [
@@ -189,7 +189,7 @@ const projects = [
   {
     title: "CIT - HAPPY HOME - CÀ MAU",
     category: "concept",
-    phase: "Thiết kế ý tưởng cảnh quan - 3D Model & Diễn họa",
+    phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
     company: "ONG & ONG Co., LTD.",
     image: "assets/projects/cit/cit-overall.jpg",
     gallery: [
