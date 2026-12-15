@@ -26,7 +26,7 @@ const projects = [
     ],
     summary: "Vai trò: Project Coordinator — Giai đoạn Thiết kế ý tưởng. Dự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng khu nghỉ dưỡng 5 sao tại gia. Dự án đã chính thức ra mắt thị trường.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Mặt bằng cảnh quan (1F, 5F)", "Mô hình 3D SketchUp", "Bộ ảnh Render"]
+    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mặt bằng cảnh quan (1F, 5F)", "Mô hình 3D SketchUp", "Bộ ảnh Render"]
   },
   {
     title: "48 PHAN CHU TRINH",
