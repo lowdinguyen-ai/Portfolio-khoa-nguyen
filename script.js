@@ -2,7 +2,7 @@ const projects = [
   {
     title: "SERENA RIVERSIDE",
     category: "concept",
-    phase: "Project Coordinator • Thiết kế ý tưởng • Đã ra mắt",
+    phase: "Project Coordinator - Thiết kế ý tưởng cảnh quan - 3D Model & Diễn họa - Đã ra mắt",
     company: "ONG & ONG Co., LTD. • CĐT: Đạt Phước (HKK)",
     image: "assets/projects/serena/serena-aerial.jpg",
     url: "https://hunterland.com.vn/serena-riverside/",
