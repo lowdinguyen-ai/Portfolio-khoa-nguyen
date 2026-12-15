@@ -680,6 +680,17 @@ h1, h2, h3 {
   box-shadow: var(--shadow);
 }
 
+.project-card.full-row {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 340px 1fr;
+}
+
+.project-card.full-row .project-thumb {
+  height: 100%;
+  min-height: 210px;
+}
+
 .project-thumb {
   height: 195px;
   background: linear-gradient(135deg, #1b3022 0%, #34523f 100%);
@@ -1004,7 +1015,8 @@ h1, h2, h3 {
 @media (max-width: 960px) {
   .hero-grid,
   .two-col,
-  .contact-box {
+  .contact-box,
+  .project-card.full-row {
     grid-template-columns: 1fr;
   }
   .projects-grid {

@@ -1,9 +1,8 @@
 const projects = [
   {
-    title: "Serena Riverside",
+    title: "SERENA RIVERSIDE",
     category: "concept",
-    phase: "Điều phối dự án • Thiết kế ý tưởng • Đã ra mắt",
-    date: "12/2025 – 03/2026",
+    phase: "Project Coordinator • Thiết kế ý tưởng • Đã ra mắt",
     company: "ONG & ONG Co., LTD. • CĐT: Đạt Phước (HKK)",
     image: "assets/projects/serena/serena-aerial.jpg",
     url: "https://hunterland.com.vn/serena-riverside/",
@@ -23,152 +22,100 @@ const projects = [
       { src: "assets/projects/serena/serena-gf-view02.jpg", label: "Cảnh quan tầng trệt (View 02)" },
       { src: "assets/projects/serena/serena-gf-v5.jpg", label: "Phối cảnh tầng trệt (V5)" }
     ],
-    summary: "Vai trò: Điều phối dự án — Giai đoạn Thiết kế ý tưởng. Dự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng khu nghỉ dưỡng 5 sao tại gia. Dự án đã chính thức ra mắt thị trường.",
+    summary: "Vai trò: Project Coordinator — Giai đoạn Thiết kế ý tưởng. Dự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng khu nghỉ dưỡng 5 sao tại gia. Dự án đã chính thức ra mắt thị trường.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Quản lý thiết kế ý tưởng cảnh quan", "Landscape Base (1F, 5F)", "Mô hình 3D SketchUp", "Bộ ảnh Render & Video D5"]
+    deliverables: ["Quản lý thiết kế ý tưởng cảnh quan", "Mặt bằng cảnh quan (1F, 5F)", "Mô hình 3D SketchUp", "Bộ ảnh Render & Video D5"]
   },
   {
-    title: "HPO City Masterplan",
-    category: "masterplan",
-    phase: "Concept Design • Masterplan",
-    date: "10/2026",
-    company: "ONG&ONG (LS005)",
-    image: "assets/projects/hpo-masterplan.jpg",
-    summary: "Phối hợp dựng mô hình 3D quy hoạch tổng thể cảnh quan, thiết lập ánh sáng và xuất ảnh diễn họa bằng D5 Render.",
-    tools: ["SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Mô hình 3D Masterplan", "Ảnh phối cảnh tổng thể", "Hồ sơ PDF trình bày"]
-  },
-  {
-    title: "KOG ZenSignature (Bình Dương Ruby)",
+    title: "48 PHAN CHU TRINH",
     category: "concept",
-    phase: "Concept Design",
-    date: "11/2026",
-    company: "ONG&ONG (LS005)",
+    phase: "Dự án độc lập • 3D & Diễn họa",
+    company: "ONG & ONG Co., LTD.",
+    image: null,
+    summary: "Dự án độc lập: triển khai bản vẽ 2D, dựng mô hình 3D SketchUp, render D5 các khu vực sảnh đón, hậu kỳ Photoshop và lập bảng thống kê dự án.",
+    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
+    deliverables: ["Bản vẽ CAD & PDF", "Ảnh Render D5", "Bảng thống kê khối lượng"]
+  },
+  {
+    title: "KOG ZENSIGNATURE",
+    category: "concept",
+    phase: "Thiết kế ý tưởng & 3D",
+    company: "ONG & ONG Co., LTD.",
     image: "assets/projects/kog-ruby.jpg",
     summary: "Phối hợp thiết kế ý tưởng cảnh quan các tầng tiện ích (3F, 29F), dựng 3D SketchUp, render và hoàn thiện ảnh diễn họa.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Landscape Base 2D", "Mô hình 3D SketchUp", "Bộ ảnh Render & Diagram"]
+    deliverables: ["Mặt bằng cảnh quan 2D", "Mô hình 3D SketchUp", "Bộ ảnh Render & Diagram"]
   },
   {
-    title: "Vạn Xuân Elite Center (Sentury Hải Dương)",
+    title: "LA VIDA LANDSCAPE",
     category: "concept",
-    phase: "Concept Design",
-    date: "05/2026",
-    company: "ONG&ONG (LS005)",
-    image: "assets/projects/sentury-hai-duong.jpg",
-    summary: "Phối hợp thiết kế ý tưởng cảnh quan, dựng 3D SketchUp và diễn họa phối cảnh D5 Render.",
-    tools: ["SketchUp", "D5 Render"],
-    deliverables: ["Mô hình 3D", "Bộ ảnh diễn họa D5"]
-  },
-  {
-    title: "Opal CityView",
-    category: "concept",
-    phase: "Concept Design",
-    date: "08/2026",
-    company: "ONG&ONG (LS005)",
-    image: "assets/projects/opal-cityview.jpg",
-    summary: "Dựng mô hình 3D cảnh quan bằng SketchUp, thiết lập vật liệu/ánh sáng và xuất ảnh diễn họa D5 Render.",
-    tools: ["SketchUp", "D5 Render"],
-    deliverables: ["Mô hình 3D", "Ảnh diễn họa D5"]
-  },
-  {
-    title: "La Vida Landscape",
-    category: "concept",
-    phase: "Concept Design",
-    date: "11/2025",
-    company: "ONG&ONG (LS005)",
+    phase: "Thiết kế ý tưởng & 3D",
+    company: "ONG & ONG Co., LTD.",
     image: "assets/projects/lavida.jpg",
     summary: "Phối hợp thiết kế ý tưởng cảnh quan, dựng mô hình 3D SketchUp và xuất ảnh diễn họa bằng D5 Render.",
     tools: ["SketchUp", "D5 Render"],
     deliverables: ["Mô hình 3D SketchUp", "Bộ ảnh phối cảnh"]
   },
   {
-    title: "Senturia Nam Sài Gòn",
-    category: "construction",
-    phase: "Concept & Construction Design",
-    date: "04/2026 – 08/2026",
-    company: "ONG&ONG (LS005)",
-    image: null,
-    summary: "Tham gia cả 2 giai đoạn: thiết kế ý tưởng/3D/D5 Render khu Clubhouse và phối hợp khai triển bộ hồ sơ thi công hoàn chỉnh (Clubhouse, NOXH, TTTM).",
-    tools: ["AutoCAD", "SketchUp", "D5 Render"],
-    deliverables: ["Concept Clubhouse", "Full Construction Document"]
-  },
-  {
-    title: "ROX Living – 411 Tam Trinh",
+    title: "OCEAN LINK - HẢI PHÒNG (FRASERS)",
     category: "concept",
-    phase: "Concept Design",
-    date: "06/2026",
-    company: "ONG&ONG (LS005)",
-    image: null,
-    summary: "Phối hợp thiết kế ý tưởng, thực hiện mặt bằng Landscape Base 2D, dựng mô hình 3D SketchUp và xuất hồ sơ PDF.",
-    tools: ["AutoCAD", "SketchUp", "Photoshop"],
-    deliverables: ["Landscape Base", "Mô hình 3D", "Hồ sơ PDF"]
-  },
-  {
-    title: "Ocean Link – Hải Phòng (Frasers)",
-    category: "concept",
-    phase: "Concept Design",
-    date: "03/2026",
-    company: "ONG&ONG (LS005)",
+    phase: "Thiết kế ý tưởng & 3D",
+    company: "ONG & ONG Co., LTD.",
     image: null,
     summary: "Phối hợp thiết kế ý tưởng, dựng 3D SketchUp và render các phân khu Compound, Streetscape, Showunit, Linear Park, Sale Gallery.",
     tools: ["SketchUp", "D5 Render"],
     deliverables: ["Mô hình 3D", "Bộ ảnh phân khu"]
   },
   {
-    title: "CIT – Happy Home – Cà Mau",
+    title: "SENTURIA NAM SÀI GÒN",
+    category: "construction",
+    phase: "Thiết kế ý tưởng & Hồ sơ thi công",
+    company: "ONG & ONG Co., LTD.",
+    image: null,
+    summary: "Tham gia cả 2 giai đoạn: thiết kế ý tưởng/3D/D5 Render khu Clubhouse và phối hợp khai triển bộ hồ sơ thiết kế thi công (Clubhouse, Nhà ở xã hội, Trung tâm thương mại).",
+    tools: ["AutoCAD", "SketchUp", "D5 Render"],
+    deliverables: ["Thiết kế ý tưởng Clubhouse", "Bộ hồ sơ thiết kế thi công"]
+  },
+  {
+    title: "OPAL CITYVIEW",
     category: "concept",
-    phase: "Concept Design",
-    date: "11/2025",
-    company: "ONG&ONG (LS005)",
+    phase: "Thiết kế ý tưởng & 3D",
+    company: "ONG & ONG Co., LTD.",
+    image: "assets/projects/opal-cityview.jpg",
+    summary: "Dựng mô hình 3D cảnh quan bằng SketchUp, thiết lập vật liệu/ánh sáng và xuất ảnh diễn họa D5 Render.",
+    tools: ["SketchUp", "D5 Render"],
+    deliverables: ["Mô hình 3D", "Ảnh diễn họa D5"]
+  },
+  {
+    title: "VẠN XUÂN ELITE CENTER (SENTURY HẢI DƯƠNG)",
+    category: "concept",
+    phase: "Thiết kế ý tưởng & 3D",
+    company: "ONG & ONG Co., LTD.",
+    image: "assets/projects/sentury-hai-duong.jpg",
+    summary: "Phối hợp thiết kế ý tưởng cảnh quan, dựng 3D SketchUp và diễn họa phối cảnh D5 Render.",
+    tools: ["SketchUp", "D5 Render"],
+    deliverables: ["Mô hình 3D", "Bộ ảnh diễn họa D5"]
+  },
+  {
+    title: "CIT - HAPPY HOME - CÀ MAU",
+    category: "concept",
+    phase: "Thiết kế ý tưởng & 3D",
+    company: "ONG & ONG Co., LTD.",
     image: null,
     summary: "Phối hợp thiết kế ý tưởng cảnh quan khu dân cư, dựng 3D SketchUp và xuất ảnh diễn họa D5 Render.",
     tools: ["SketchUp", "D5 Render"],
     deliverables: ["Mô hình 3D", "Ảnh diễn họa"]
   },
   {
-    title: "48 Phan Chu Trinh",
-    category: "concept",
-    phase: "Dự án độc lập • 3D & Diễn họa",
-    date: "08/2026 – 10/2026",
-    company: "ONG & ONG Co., LTD.",
-    image: null,
-    summary: "Dự án độc lập: triển khai bản vẽ 2D, dựng mô hình 3D SketchUp, render D5 các khu vực sảnh đón, xuất hồ sơ PDF và lập bảng thống kê dự án.",
-    tools: ["AutoCAD", "SketchUp", "D5 Render", "Excel"],
-    deliverables: ["Bản vẽ CAD & PDF", "Ảnh Render D5", "Bảng Record"]
-  },
-  {
-    title: "Park View",
-    category: "construction",
-    phase: "Construction Design",
-    date: "10/2026",
-    company: "ONG&ONG (LS005)",
-    image: null,
-    summary: "Phối hợp khai triển hồ sơ bản vẽ kỹ thuật thi công cảnh quan (Construction Design).",
-    tools: ["AutoCAD"],
-    deliverables: ["Hồ sơ bản vẽ thi công"]
-  },
-  {
-    title: "Kim Sơn 2",
-    category: "construction",
-    phase: "Construction Design",
-    date: "2026",
-    company: "ONG&ONG (LS005)",
-    image: null,
-    summary: "Triển khai bản vẽ kỹ thuật 2D AutoCAD và xuất bộ hồ sơ PDF.",
-    tools: ["AutoCAD"],
-    deliverables: ["Bản vẽ CAD", "Hồ sơ PDF"]
-  },
-  {
-    title: "KDL Sinh thái Nghỉ dưỡng Cồn Quạ",
+    title: "ĐỒ ÁN TỐT NGHIỆP KTCQ: QUY HOẠCH KTCQ KHU DU LỊCH SINH THÁI NGHỈ DƯỠNG CỒN QUẠ TẠI XÃ ĐỊNH YÊN, HUYỆN LẤP VÒ, TỈNH ĐỒNG THÁP",
     category: "masterplan",
     phase: "Đồ án Tốt nghiệp • 8.3/10",
-    date: "03/2025",
-    company: "ĐH Kiến trúc TP. HCM",
+    company: "ĐH Kiến trúc TP. Hồ Chí Minh",
+    fullRow: true,
     image: null,
-    summary: "Quy hoạch kiến trúc cảnh quan khu du lịch sinh thái nghỉ dưỡng Cồn Quạ tại xã Định Yên, huyện Lấp Vò, tỉnh Đồng Tháp.",
+    summary: "Quy hoạch kiến trúc cảnh quan khu du lịch sinh thái nghỉ dưỡng Cồn Quạ tại xã Định Yên, huyện Lấp Vò, tỉnh Đồng Tháp — đề tài tốt nghiệp đạt 8.3/10.",
     tools: ["AutoCAD", "SketchUp", "Lumion", "Photoshop"],
-    deliverables: ["Đồ án quy hoạch cảnh quan", "Điểm đánh giá: 8.3/10"]
+    deliverables: ["Đồ án quy hoạch kiến trúc cảnh quan", "Điểm đánh giá: 8.3/10"]
   }
 ];
 
@@ -190,13 +137,12 @@ function renderProjects(filter = "all") {
              <div class="placeholder-title">${p.title}</div>
            </div>`;
       return `
-        <article class="project-card" data-index="${realIndex}">
+        <article class="project-card ${p.fullRow ? "full-row" : ""}" data-index="${realIndex}">
           <div class="project-thumb">
             ${thumb}
             <span class="project-phase">${p.phase}</span>
           </div>
           <div class="project-body">
-            <span class="project-date">${p.date}</span>
             <h3>${p.title}</h3>
             <p>${p.summary}</p>
             <div class="project-tools">
@@ -236,7 +182,7 @@ grid.addEventListener("click", (e) => {
   modalBody.innerHTML = `
     ${p.image ? `<img id="modalMainImg" class="modal-img" src="${p.image}" alt="${p.title}" />` : ""}
     ${galleryHtml}
-    <span class="section-tag">${p.phase} • ${p.date}</span>
+    <span class="section-tag">${p.phase}</span>
     <h2 style="margin-bottom:6px">${p.title}</h2>
     <p style="font-size:14px;color:var(--accent);font-weight:600;margin-bottom:12px">
       ${p.company}
