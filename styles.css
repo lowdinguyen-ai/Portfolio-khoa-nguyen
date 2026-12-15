@@ -30,6 +30,10 @@ body {
   font-size: 16px;
 }
 
+p, li {
+  text-wrap: pretty;
+}
+
 h1, h2, h3 {
   font-family: "Cormorant Garamond", Georgia, serif;
   color: var(--primary);
