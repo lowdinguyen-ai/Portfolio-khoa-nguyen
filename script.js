@@ -116,10 +116,9 @@ const projects = [
     category: "concept",
     phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
     company: "ONG & ONG Co., LTD.",
-    image: "assets/projects/frasers/frasers-welcomegate-1.jpg",
+    image: "assets/projects/frasers/frasers-area-a.jpg",
     gallery: [
-      { src: "assets/projects/frasers/frasers-welcomegate-1.jpg", label: "Cổng chào dự án (Welcome Gate 01)" },
-      { src: "assets/projects/frasers/frasers-welcomegate-2.jpg", label: "Cổng chào dự án (Welcome Gate 02)" },
+      { src: "assets/projects/frasers/frasers-area-a.jpg", label: "Phân khu Compound — Area A" },
       { src: "assets/projects/frasers/frasers-showunit.jpg", label: "Lối vào khu nhà mẫu (Showunit)" },
       { src: "assets/projects/frasers/frasers-showunit-corner.jpg", label: "Nhà mẫu căn góc (Corner Unit)" },
       { src: "assets/projects/frasers/frasers-showunit-op2.jpg", label: "Sân vườn lối vào nhà mẫu (Option 2)" },
@@ -129,11 +128,12 @@ const projects = [
       { src: "assets/projects/frasers/frasers-street-osaka.jpg", label: "Cảnh quan trục đường (Osaka Hoa Đỏ)" },
       { src: "assets/projects/frasers/frasers-salegallery-2.jpg", label: "Khu nhà điều hành (Sale Gallery 02)" },
       { src: "assets/projects/frasers/frasers-salegallery-3.jpg", label: "Khu nhà điều hành (Sale Gallery 03)" },
-      { src: "assets/projects/frasers/frasers-area-a.jpg", label: "Phân khu Compound — Area A" },
       { src: "assets/projects/frasers/frasers-area-b.jpg", label: "Phân khu Compound — Area B" },
       { src: "assets/projects/frasers/frasers-area-c.jpg", label: "Phân khu Compound — Area C" },
       { src: "assets/projects/frasers/frasers-compound-s1.jpg", label: "Cảnh quan Compound (Scene 1)" },
-      { src: "assets/projects/frasers/frasers-linear-park.jpg", label: "Công viên tuyến tính (Linear Park)" }
+      { src: "assets/projects/frasers/frasers-linear-park.jpg", label: "Công viên tuyến tính (Linear Park)" },
+      { src: "assets/projects/frasers/frasers-welcomegate-1.jpg", label: "Cổng chào dự án (Welcome Gate 01)" },
+      { src: "assets/projects/frasers/frasers-welcomegate-2.jpg", label: "Cổng chào dự án (Welcome Gate 02)" }
     ],
     summary: "Phối hợp thiết kế ý tưởng, dựng 3D SketchUp và render các phân khu Compound, Streetscape, Showunit, Linear Park, Sale Gallery.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
