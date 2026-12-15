@@ -153,9 +153,62 @@ const projects = [
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
   },
   {
+    title: "ROX LIVING - 411 TAM TRINH",
+    category: "concept",
+    phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D - Diễn họa AI",
+    company: "ONG & ONG Co., LTD.",
+    image: "assets/projects/rox/rox-01-op1-masterplan-1.png",
+    gallery: [
+      { src: "assets/projects/rox/rox-01-op1-masterplan-1.png", label: "Option 1 — Master Plan Concept (01)" },
+      { src: "assets/projects/rox/rox-02-op1-masterplan-2.png", label: "Option 1 — Master Plan Concept (02)" },
+      { src: "assets/projects/rox/rox-03-op1-masterplan-3.png", label: "Option 1 — Master Plan Concept (03)" },
+      { src: "assets/projects/rox/rox-04-op1-view01.png", label: "Option 1 — Phối cảnh (View 01)" },
+      { src: "assets/projects/rox/rox-05-op1-view02.png", label: "Option 1 — Phối cảnh (View 02)" },
+      { src: "assets/projects/rox/rox-06-op1-view03.png", label: "Option 1 — Phối cảnh (View 03)" },
+      { src: "assets/projects/rox/rox-07-op1-view04.png", label: "Option 1 — Phối cảnh (View 04)" },
+      { src: "assets/projects/rox/rox-08-op2-view01.jpg", label: "Option 2 — Phối cảnh (View 01)" },
+      { src: "assets/projects/rox/rox-09-op2-view02.jpg", label: "Option 2 — Phối cảnh (View 02)" },
+      { src: "assets/projects/rox/rox-10-op2-view03.jpg", label: "Option 2 — Phối cảnh (View 03)" },
+      { src: "assets/projects/rox/rox-11-op2-view04.jpg", label: "Option 2 — Phối cảnh (View 04)" }
+    ],
+    summary: "Thiết kế ý tưởng cảnh quan, dựng mô hình 3D và diễn họa concept bằng AI.",
+    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop", "AI"],
+    deliverables: ["Bộ hồ sơ thiết kế ý tưởng", "Mô hình 3D", "Bộ ảnh concept AI render"]
+  },
+  {
+    title: "CIT - HAPPY HOME - CÀ MAU",
+    category: "concept",
+    phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
+    company: "ONG & ONG Co., LTD.",
+    image: "assets/projects/cit/cit-01-overall.jpg",
+    gallery: [
+      { src: "assets/projects/cit/cit-01-overall.jpg", label: "Tổng thể dự án (Overall)" },
+      { src: "assets/projects/cit/cit-02-doibongbong-01.jpg", label: "Khu Đồi Bông Bông (View 01)" },
+      { src: "assets/projects/cit/cit-03-doibongbong-02.jpg", label: "Khu Đồi Bông Bông (View 02)" },
+      { src: "assets/projects/cit/cit-04-khu02-01.jpg", label: "Cảnh quan Khu 02 (View 01)" },
+      { src: "assets/projects/cit/cit-05-khu02-02.jpg", label: "Cảnh quan Khu 02 (View 02)" },
+      { src: "assets/projects/cit/cit-06-khu02-03.jpg", label: "Cảnh quan Khu 02 (View 03)" },
+      { src: "assets/projects/cit/cit-07-khu02-04.jpg", label: "Cảnh quan Khu 02 (View 04)" },
+      { src: "assets/projects/cit/cit-08-khu03-01.jpg", label: "Cảnh quan Khu 03 (View 01)" },
+      { src: "assets/projects/cit/cit-09-khu03-02.jpg", label: "Cảnh quan Khu 03 (View 02)" },
+      { src: "assets/projects/cit/cit-10-khu03-03.jpg", label: "Cảnh quan Khu 03 (View 03)" },
+      { src: "assets/projects/cit/cit-11-centralpark-01.jpg", label: "Công viên trung tâm — Central Park (View 01)" },
+      { src: "assets/projects/cit/cit-12-centralpark-02.jpg", label: "Công viên trung tâm — Central Park (View 02)" },
+      { src: "assets/projects/cit/cit-13-phase15-dailocay-01.png", label: "Phase 1.5 — Đại lộ cây (View 01)" },
+      { src: "assets/projects/cit/cit-14-phase15-dailocay-02.png", label: "Phase 1.5 — Đại lộ cây (View 02)" },
+      { src: "assets/projects/cit/cit-15-linearpark-01.png", label: "Công viên tuyến tính — Linear Park (View 01)" },
+      { src: "assets/projects/cit/cit-16-linearpark-02.png", label: "Công viên tuyến tính — Linear Park (View 02)" },
+      { src: "assets/projects/cit/cit-17-linearpark-03.png", label: "Công viên tuyến tính — Linear Park (View 03)" },
+      { src: "assets/projects/cit/cit-18-linearpark-04.png", label: "Công viên tuyến tính — Linear Park (View 04)" }
+    ],
+    summary: "Phối hợp thiết kế ý tưởng cảnh quan khu dân cư, dựng 3D SketchUp và xuất ảnh diễn họa D5 Render.",
+    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
+    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
+  },
+  {
     title: "SENTURIA NAM SÀI GÒN",
-    category: "construction",
-    phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa - Hồ sơ thi công",
+    category: "concept",
+    phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
     company: "ONG & ONG Co., LTD.",
     image: "assets/projects/senturia/senturia-v1.jpg",
     gallery: [
@@ -166,7 +219,19 @@ const projects = [
       { src: "assets/projects/senturia/senturia-v5.jpg", label: "Phối cảnh Clubhouse (View 05)" },
       { src: "assets/projects/senturia/senturia-v6.jpg", label: "Phối cảnh Clubhouse (View 06)" },
       { src: "assets/projects/senturia/senturia-v7.jpg", label: "Phối cảnh Clubhouse (View 07)" },
-      { src: "assets/projects/senturia/senturia-base.jpg", label: "Mặt bằng cảnh quan Clubhouse" },
+      { src: "assets/projects/senturia/senturia-base.jpg", label: "Mặt bằng cảnh quan Clubhouse" }
+    ],
+    summary: "Thiết kế ý tưởng cảnh quan, dựng mô hình 3D SketchUp và diễn họa D5 Render khu Clubhouse.",
+    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
+    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mặt bằng cảnh quan Clubhouse", "Mô hình 3D", "Bộ ảnh Render"]
+  },
+  {
+    title: "SENTURIA NAM SÀI GÒN",
+    category: "construction",
+    phase: "Khai triển hồ sơ Thiết kế thi công",
+    company: "ONG & ONG Co., LTD.",
+    image: "assets/projects/senturia/senturia-clubhouse-01.png",
+    gallery: [
       { src: "assets/projects/senturia/senturia-clubhouse-01.png", label: "Hồ sơ thiết kế thi công Clubhouse (Trang 01)" },
       { src: "assets/projects/senturia/senturia-clubhouse-02.png", label: "Hồ sơ thiết kế thi công Clubhouse (Trang 02)" },
       { src: "assets/projects/senturia/senturia-clubhouse-03.png", label: "Hồ sơ thiết kế thi công Clubhouse (Trang 03)" },
@@ -180,64 +245,9 @@ const projects = [
       { src: "assets/projects/senturia/senturia-clubhouse-11.png", label: "Hồ sơ thiết kế thi công Clubhouse (Trang 11)" },
       { src: "assets/projects/senturia/senturia-clubhouse-12.png", label: "Hồ sơ thiết kế thi công Clubhouse (Trang 12)" }
     ],
-    summary: "Tham gia cả 2 giai đoạn: thiết kế ý tưởng/3D/D5 Render khu Clubhouse và phối hợp khai triển bộ hồ sơ thiết kế thi công (Clubhouse, Nhà ở xã hội, Trung tâm thương mại).",
-    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render", "Bộ hồ sơ thiết kế thi công"]
-  },
-  {
-    title: "OPAL CITYVIEW",
-    category: "concept",
-    phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
-    company: "ONG & ONG Co., LTD.",
-    image: "assets/projects/opal-cityview.jpg",
-    gallery: [
-      { src: "assets/projects/opal-cityview.jpg", label: "Phối cảnh cảnh quan chính" },
-      { src: "assets/projects/opal/opal-gf-4.jpg", label: "Cảnh quan tầng trệt (View 4)" },
-      { src: "assets/projects/opal/opal-gf-5.jpg", label: "Cảnh quan tầng trệt (View 5)" },
-      { src: "assets/projects/opal/opal-l3-3.jpg", label: "Tiện ích tầng 3 (View 3)" },
-      { src: "assets/projects/opal/opal-l3-5b.jpg", label: "Tiện ích tầng 3 (View 5B)" },
-      { src: "assets/projects/opal/opal-scene-1.jpg", label: "Không gian cảnh quan (Scene 1)" },
-      { src: "assets/projects/opal/opal-2-3.jpg", label: "Góc nhìn cảnh quan (2.3)" }
-    ],
-    summary: "Dựng mô hình 3D cảnh quan bằng SketchUp, thiết lập vật liệu/ánh sáng và xuất ảnh diễn họa D5 Render.",
-    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
-  },
-  {
-    title: "VẠN XUÂN ELITE CENTER (SENTURY HẢI DƯƠNG)",
-    category: "concept",
-    phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
-    company: "ONG & ONG Co., LTD.",
-    image: "assets/projects/sentury-hai-duong.jpg",
-    gallery: [
-      { src: "assets/projects/sentury-hai-duong.jpg", label: "Phối cảnh tầng 1 (F1-V1)" },
-      { src: "assets/projects/sentury/sentury-f1-v4.jpg", label: "Phối cảnh tầng 1 (F1-V4)" },
-      { src: "assets/projects/sentury/sentury-f5-v1.jpg", label: "Cảnh quan tầng 5 (F5-V1)" },
-      { src: "assets/projects/sentury/sentury-f5-v3.jpg", label: "Cảnh quan tầng 5 (F5-V3)" },
-      { src: "assets/projects/sentury/sentury-topview.jpg", label: "Tổng thể từ trên cao (Top View)" },
-      { src: "assets/projects/sentury/sentury-v1.jpg", label: "Phối cảnh tổng quan (V1)" }
-    ],
-    summary: "Phối hợp thiết kế ý tưởng cảnh quan, dựng 3D SketchUp và diễn họa phối cảnh D5 Render.",
-    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
-  },
-  {
-    title: "CIT - HAPPY HOME - CÀ MAU",
-    category: "concept",
-    phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
-    company: "ONG & ONG Co., LTD.",
-    image: "assets/projects/cit/cit-overall.jpg",
-    gallery: [
-      { src: "assets/projects/cit/cit-overall.jpg", label: "Tổng thể dự án (Overall)" },
-      { src: "assets/projects/cit/cit-doibongbong.jpg", label: "Khu Đồi Bông Bông" },
-      { src: "assets/projects/cit/cit-khu02.jpg", label: "Cảnh quan Khu 02" },
-      { src: "assets/projects/cit/cit-khu03.jpg", label: "Cảnh quan Khu 03" },
-      { src: "assets/projects/cit/cit-centralpark.jpg", label: "Công viên trung tâm (Central Park)" },
-      { src: "assets/projects/cit/cit-linearpark.jpg", label: "Công viên tuyến tính (Linear Park)" }
-    ],
-    summary: "Phối hợp thiết kế ý tưởng cảnh quan khu dân cư, dựng 3D SketchUp và xuất ảnh diễn họa D5 Render.",
-    tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
+    summary: "Phối hợp khai triển bộ hồ sơ bản vẽ kỹ thuật thiết kế thi công (Clubhouse, Nhà ở xã hội, Trung tâm thương mại).",
+    tools: ["AutoCAD"],
+    deliverables: ["Bộ hồ sơ thiết kế thi công"]
   },
   {
     title: "ĐỒ ÁN TỐT NGHIỆP KTCQ: QUY HOẠCH KTCQ KHU DU LỊCH SINH THÁI NGHỈ DƯỠNG CỒN QUẠ TẠI XÃ ĐỊNH YÊN, HUYỆN LẤP VÒ, TỈNH ĐỒNG THÁP",
