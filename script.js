@@ -31,7 +31,7 @@ const projects = [
   {
     title: "48 PHAN CHU TRINH",
     category: "concept",
-    phase: "Dự án độc lập • 3D & Diễn họa",
+    phase: "Dự án độc lập • Thiết kế ý tưởng cảnh quan • 3D Model & Diễn họa",
     company: "ONG & ONG Co., LTD.",
     image: "assets/projects/pct/pct-entrance-1.jpg",
     gallery: [
@@ -56,9 +56,9 @@ const projects = [
       { src: "assets/projects/pct/pct-pool-7-3.jpg", label: "Khu vực hồ bơi (View 7.3)" },
       { src: "assets/projects/pct/pct-pool-7-4.jpg", label: "Khu vực hồ bơi (View 7.4)" }
     ],
-    summary: "Dự án độc lập (Solo project): trực tiếp triển khai bản vẽ 2D, dựng mô hình 3D SketchUp, render D5 các khu vực cổng đón, sảnh đón và hồ bơi, hậu kỳ Photoshop và lập bảng thống kê dự án.",
+    summary: "Dự án độc lập: trực tiếp thiết kế ý tưởng cảnh quan, triển khai bản vẽ 2D, dựng mô hình 3D SketchUp, render D5 các khu vực cổng đón, sảnh đón và hồ bơi, hậu kỳ Photoshop và lập Material board.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mặt bằng ý tưởng thiết kế cảnh quan các tầng", "Mô hình 3D", "Bộ ảnh Render", "Bảng thống kê khối lượng"]
+    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mặt bằng ý tưởng thiết kế cảnh quan các tầng", "Mô hình 3D", "Bộ ảnh Render", "Material board"]
   },
   {
     title: "KOG ZENSIGNATURE",
