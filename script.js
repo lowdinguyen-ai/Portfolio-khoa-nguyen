@@ -6,6 +6,7 @@ const projects = [
     company: "ONG & ONG Co., LTD. • CĐT: Đạt Phước (HKK)",
     image: "assets/projects/serena/serena-aerial.jpg",
     url: "https://hunterland.com.vn/serena-riverside/",
+    videoUrl: "https://www.youtube.com/watch?v=i2JkqZXMmds",
     gallery: [
       { src: "assets/projects/serena/serena-aerial.jpg", label: "Phối cảnh tổng thể ban ngày" },
       { src: "assets/projects/serena/serena-aerial-v1.jpg", label: "Toàn cảnh kết nối Metro & Sông Sài Gòn" },
@@ -26,7 +27,13 @@ const projects = [
     ],
     summary: "Vai trò: Project Coordinator — Giai đoạn Thiết kế ý tưởng.\nDự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng khu nghỉ dưỡng 5 sao tại gia. Dự án đã chính thức ra mắt thị trường.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mặt bằng ý tưởng thiết kế cảnh quan các tầng", "Mô hình 3D", "Bộ ảnh Render"]
+    deliverables: [
+      "Bộ hồ sơ thiết kế ý tưởng cảnh quan",
+      "Mặt bằng ý tưởng thiết kế cảnh quan các tầng",
+      "Mô hình 3D",
+      "Bộ ảnh Render",
+      "Video diễn họa cảnh quan (hỗ trợ đội ngũ Marketing triển khai truyền thông & quảng bá dự án)"
+    ]
   },
   {
     title: "48 PHAN CHU TRINH",
@@ -90,7 +97,13 @@ const projects = [
     ],
     summary: "Phối hợp thiết kế ý tưởng cảnh quan các tầng tiện ích (3F, 29F), dựng 3D SketchUp, render và hoàn thiện ảnh diễn họa.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mặt bằng ý tưởng thiết kế cảnh quan các tầng", "Mô hình 3D", "Bộ ảnh Render"]
+    deliverables: [
+      "Bộ hồ sơ thiết kế ý tưởng cảnh quan",
+      "Mặt bằng ý tưởng thiết kế cảnh quan các tầng",
+      "Mô hình 3D",
+      "Bộ ảnh Render",
+      "Video diễn họa cảnh quan (hỗ trợ đội ngũ Marketing triển khai truyền thông & quảng bá dự án)"
+    ]
   },
   {
     title: "LA VIDA LANDSCAPE",
@@ -301,6 +314,7 @@ grid.addEventListener("click", (e) => {
     <p style="font-size:14px;color:var(--accent);font-weight:600;margin-bottom:12px">
       ${p.company}
       ${p.url ? ` • <a href="${p.url}" target="_blank" rel="noopener noreferrer" style="color:var(--primary);text-decoration:underline">Website dự án ↗</a>` : ""}
+      ${p.videoUrl ? ` • <a href="${p.videoUrl}" target="_blank" rel="noopener noreferrer" style="color:var(--primary);text-decoration:underline">Video dự án ↗</a>` : ""}
     </p>
     <p style="margin-bottom:16px;color:var(--text)">${p.summary.replace(/\n/g, "<br />")}</p>
     <p style="font-size:13.5px;font-weight:700;margin-bottom:6px">Sản phẩm bàn giao:</p>
