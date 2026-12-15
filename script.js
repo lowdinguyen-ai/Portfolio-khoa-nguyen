@@ -31,10 +31,20 @@ const projects = [
     category: "concept",
     phase: "Dự án độc lập • 3D & Diễn họa",
     company: "ONG & ONG Co., LTD.",
-    image: null,
-    summary: "Dự án độc lập: triển khai bản vẽ 2D, dựng mô hình 3D SketchUp, render D5 các khu vực sảnh đón, hậu kỳ Photoshop và lập bảng thống kê dự án.",
+    image: "assets/projects/pct/pct-entrance-1.jpg",
+    gallery: [
+      { src: "assets/projects/pct/pct-entrance-1.jpg", label: "Cổng đón tầng trệt (View 1.1)" },
+      { src: "assets/projects/pct/pct-entrance-2.jpg", label: "Cổng đón tầng trệt (View 1.2)" },
+      { src: "assets/projects/pct/pct-foyer-1.jpg", label: "Sảnh đón tầng trệt (View 2.1)" },
+      { src: "assets/projects/pct/pct-foyer-2.jpg", label: "Sảnh đón tầng trệt (View 2.3)" },
+      { src: "assets/projects/pct/pct-foyer-3.jpg", label: "Không gian sảnh tầng trệt (View 3.1)" },
+      { src: "assets/projects/pct/pct-foyer-4.jpg", label: "Không gian sảnh tầng trệt (View 5.1)" },
+      { src: "assets/projects/pct/pct-pool-1.jpg", label: "Khu vực hồ bơi (View 6)" },
+      { src: "assets/projects/pct/pct-pool-2.jpg", label: "Khu vực hồ bơi (View 7.1)" }
+    ],
+    summary: "Dự án độc lập (Solo project): trực tiếp triển khai bản vẽ 2D, dựng mô hình 3D SketchUp, render D5 các khu vực cổng đón, sảnh đón và hồ bơi, hậu kỳ Photoshop và lập bảng thống kê dự án.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Bản vẽ CAD & PDF", "Ảnh Render D5", "Bảng thống kê khối lượng"]
+    deliverables: ["Mô hình 3D SketchUp", "Bộ ảnh Render D5 & Hậu kỳ Photoshop", "Bản vẽ CAD & PDF", "Bảng thống kê khối lượng"]
   },
   {
     title: "KOG ZENSIGNATURE",
