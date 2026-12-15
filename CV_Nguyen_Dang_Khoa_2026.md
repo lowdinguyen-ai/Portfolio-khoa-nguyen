@@ -15,21 +15,20 @@ Tôi là Nguyễn Đăng Khoa, Kiến trúc sư Cảnh quan tốt nghiệp Đạ
 
 ## KINH NGHIỆM LÀM VIỆC
 
-### **ONG&ONG (Bộ phận Cảnh quan)**
-**Kiến trúc sư Cảnh quan** | *02/2025 – 11/2026*
-- **Thiết kế ý tưởng & Điều phối dự án:** Đảm nhận vai trò **Project Coordinator** (*Serena Riverside* — dự án đã ra mắt / Release) và trực tiếp phát triển ý tưởng thiết kế cảnh quan cho các dự án khu đô thị, chung cư cao tầng, clubhouse và quy hoạch tổng thể:
-  - *Serena Riverside* (Project Coordinator — Thiết kế ý tưởng, Release)
-  - *La Vida Landscape*, *CIT Happy Home Cà Mau*, *Ocean Link Hải Phòng*, *Vạn Xuân Elite Center*
-  - *ROX Living – 411 Tam Trinh*, *Opal CityView*, *HPO City Masterplan*, *KOG ZenSignature*, *AR1 – 48 Phan Chu Trinh*
-- **Dựng mô hình 3D & Diễn họa công trình:** Thực hiện mô hình 3D, thiết lập ánh sáng/vật liệu, xuất ảnh và video diễn họa phục vụ thuyết minh phương án, kết hợp ứng dụng AI để hỗ trợ phát triển ý tưởng.
-- **Khai triển hồ sơ thiết kế thi công:** Phối hợp triển khai bản vẽ kỹ thuật 2D và hoàn thiện hồ sơ thi công cho các dự án *Senturia Nam Sài Gòn* (Clubhouse, Nhà ở xã hội, Trung tâm thương mại), *Park View* và *Kim Sơn 2*.
-- **Phối hợp liên bộ môn:** Làm việc trực tiếp với quản lý thiết kế ý tưởng và trưởng nhóm kỹ thuật để đảm bảo tính đồng bộ từ bản vẽ ý tưởng đến hồ sơ thi công.
+### **ONG & ONG Co., LTD.**
+**Kiến trúc sư Cảnh quan** | *10/2025 – 12/2026*
+- **Thiết kế ý tưởng & Trình bày dự án:** Phát triển ý tưởng thiết kế Kiến trúc Cảnh quan cho các loại hình khu đô thị, chung cư cao tầng, nhà ở thương mại và khu tiện ích cộng đồng (clubhouse).
+  - *Dự án tiêu biểu:* **Serena Riverside** (dự án đã ra mắt) — vai trò **Điều phối dự án**.
+- **Dựng mô hình 3D & Diễn họa công trình:** Dựng mô hình 3D, thiết lập ánh sáng/vật liệu, xuất ảnh và video diễn họa chất lượng cao phục vụ thuyết minh phương án; ứng dụng AI hỗ trợ phát triển ý tưởng thiết kế.
+  - *Dự án tiêu biểu:* **48 Phan Chu Trinh** (dự án độc lập — *Phần mềm: SketchUp, D5 Render, Photoshop*).
+- **Khai triển hồ sơ thiết kế:** Phối hợp triển khai bản vẽ kỹ thuật 2D và hoàn thiện hồ sơ thiết kế thi công.
+  - *Dự án tiêu biểu:* **Senturia Nam Sài Gòn** (phối hợp khai triển bộ hồ sơ thiết kế thi công Clubhouse, Nhà ở xã hội, Trung tâm thương mại — *Phần mềm: AutoCAD*).
+- **Phối hợp liên bộ môn:** Làm việc chặt chẽ với quản lý thiết kế và trưởng nhóm triển khai kỹ thuật nhằm đảm bảo tính đồng bộ từ bản vẽ ý tưởng đến hồ sơ thi công và chuẩn hóa dữ liệu bàn giao.
 
-### **CÁC CÔNG TY KIẾN TRÚC & XÂY DỰNG (Đất Mộc, TECO, Singhome, Hà Thành)**
-**Thực tập sinh & Nhân viên Thiết kế Kiến trúc** | *08/2022 – 09/2025*
-- **Thiết kế & Khai triển bản vẽ 2D:** Tham gia thiết kế và triển khai hồ sơ bản vẽ kỹ thuật 2D cho các công trình dân dụng và nội thất.
+### **CÁC CÔNG TY KIẾN TRÚC – XÂY DỰNG (Kiến trúc Hà Thành, TECO, Đất Mộc)**
+**Thực tập sinh & Nhân viên Hỗ trợ Thiết kế Kiến trúc** | *2022 – 2025*
+- **Hỗ trợ thiết kế & Khai triển bản vẽ 2D:** Tham gia thiết kế và triển khai hồ sơ bản vẽ kỹ thuật 2D cho các công trình dân dụng và nội thất.
 - **Dựng mô hình 3D & Diễn họa:** Thực hiện mô hình kiến trúc, dựng mô hình 3D và diễn họa phối cảnh công trình phục vụ trình bày phương án.
-- **Tư vấn khách hàng & Phối hợp thực tế:** Tìm kiếm, tư vấn giải pháp thiết kế cho khách hàng, rèn luyện kỹ năng giao tiếp và làm việc nhóm trong môi trường thiết kế – thi công.
 
 ---
 

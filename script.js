@@ -2,9 +2,9 @@ const projects = [
   {
     title: "Serena Riverside",
     category: "concept",
-    phase: "Project Coordinator • Concept • Release",
+    phase: "Điều phối dự án • Thiết kế ý tưởng • Đã ra mắt",
     date: "12/2025 – 03/2026",
-    company: "ONG&ONG (LS005) • CĐT: Đạt Phước (HKK)",
+    company: "ONG & ONG Co., LTD. • CĐT: Đạt Phước (HKK)",
     image: "assets/projects/serena/serena-aerial.jpg",
     url: "https://hunterland.com.vn/serena-riverside/",
     gallery: [
@@ -23,7 +23,7 @@ const projects = [
       { src: "assets/projects/serena/serena-gf-view02.jpg", label: "Cảnh quan tầng trệt (View 02)" },
       { src: "assets/projects/serena/serena-gf-v5.jpg", label: "Phối cảnh tầng trệt (V5)" }
     ],
-    summary: "Role: Project Coordinator — Giai đoạn Thiết kế ý tưởng (Concept Design). Dự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng 'Home Resort 5 sao ven sông'. Dự án đã chính thức ra mắt thị trường (Release).",
+    summary: "Vai trò: Điều phối dự án — Giai đoạn Thiết kế ý tưởng. Dự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng khu nghỉ dưỡng 5 sao tại gia. Dự án đã chính thức ra mắt thị trường.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
     deliverables: ["Quản lý thiết kế ý tưởng cảnh quan", "Landscape Base (1F, 5F)", "Mô hình 3D SketchUp", "Bộ ảnh Render & Video D5"]
   },
@@ -127,13 +127,13 @@ const projects = [
     deliverables: ["Mô hình 3D", "Ảnh diễn họa"]
   },
   {
-    title: "AR1 – 48 Phan Chu Trinh",
+    title: "48 Phan Chu Trinh",
     category: "concept",
-    phase: "Concept & Record",
+    phase: "Dự án độc lập • 3D & Diễn họa",
     date: "08/2026 – 10/2026",
-    company: "ONG&ONG (LS005)",
+    company: "ONG & ONG Co., LTD.",
     image: null,
-    summary: "Triển khai bản vẽ CAD, dựng 3D SketchUp, render D5 các khu vực sảnh đón/foyer, xuất PDF và lập bảng record dự án.",
+    summary: "Dự án độc lập: triển khai bản vẽ 2D, dựng mô hình 3D SketchUp, render D5 các khu vực sảnh đón, xuất hồ sơ PDF và lập bảng thống kê dự án.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Excel"],
     deliverables: ["Bản vẽ CAD & PDF", "Ảnh Render D5", "Bảng Record"]
   },
