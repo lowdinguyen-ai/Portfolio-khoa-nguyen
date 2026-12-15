@@ -26,7 +26,7 @@ const projects = [
     ],
     summary: "Vai trò: Project Coordinator — Giai đoạn Thiết kế ý tưởng. Dự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng khu nghỉ dưỡng 5 sao tại gia. Dự án đã chính thức ra mắt thị trường.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mặt bằng cảnh quan (1F, 5F)", "Mô hình 3D SketchUp", "Bộ ảnh Render"]
+    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mặt bằng ý tưởng thiết kế cảnh quan các tầng", "Mô hình 3D", "Bộ ảnh Render"]
   },
   {
     title: "48 PHAN CHU TRINH",
@@ -58,7 +58,7 @@ const projects = [
     ],
     summary: "Dự án độc lập (Solo project): trực tiếp triển khai bản vẽ 2D, dựng mô hình 3D SketchUp, render D5 các khu vực cổng đón, sảnh đón và hồ bơi, hậu kỳ Photoshop và lập bảng thống kê dự án.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Mô hình 3D SketchUp", "Bộ ảnh Render D5 & Hậu kỳ Photoshop", "Bản vẽ CAD & PDF", "Bảng thống kê khối lượng"]
+    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mặt bằng ý tưởng thiết kế cảnh quan các tầng", "Mô hình 3D", "Bộ ảnh Render", "Bảng thống kê khối lượng"]
   },
   {
     title: "KOG ZENSIGNATURE",
@@ -68,7 +68,7 @@ const projects = [
     image: "assets/projects/kog-ruby.jpg",
     summary: "Phối hợp thiết kế ý tưởng cảnh quan các tầng tiện ích (3F, 29F), dựng 3D SketchUp, render và hoàn thiện ảnh diễn họa.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
-    deliverables: ["Mặt bằng cảnh quan 2D", "Mô hình 3D SketchUp", "Bộ ảnh Render & Diagram"]
+    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mặt bằng ý tưởng thiết kế cảnh quan các tầng", "Mô hình 3D", "Bộ ảnh Render"]
   },
   {
     title: "LA VIDA LANDSCAPE",
@@ -78,7 +78,7 @@ const projects = [
     image: "assets/projects/lavida.jpg",
     summary: "Phối hợp thiết kế ý tưởng cảnh quan, dựng mô hình 3D SketchUp và xuất ảnh diễn họa bằng D5 Render.",
     tools: ["SketchUp", "D5 Render"],
-    deliverables: ["Mô hình 3D SketchUp", "Bộ ảnh phối cảnh"]
+    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
   },
   {
     title: "OCEAN LINK - HẢI PHÒNG (FRASERS)",
@@ -88,7 +88,7 @@ const projects = [
     image: null,
     summary: "Phối hợp thiết kế ý tưởng, dựng 3D SketchUp và render các phân khu Compound, Streetscape, Showunit, Linear Park, Sale Gallery.",
     tools: ["SketchUp", "D5 Render"],
-    deliverables: ["Mô hình 3D", "Bộ ảnh phân khu"]
+    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
   },
   {
     title: "SENTURIA NAM SÀI GÒN",
@@ -98,7 +98,7 @@ const projects = [
     image: null,
     summary: "Tham gia cả 2 giai đoạn: thiết kế ý tưởng/3D/D5 Render khu Clubhouse và phối hợp khai triển bộ hồ sơ thiết kế thi công (Clubhouse, Nhà ở xã hội, Trung tâm thương mại).",
     tools: ["AutoCAD", "SketchUp", "D5 Render"],
-    deliverables: ["Thiết kế ý tưởng Clubhouse", "Bộ hồ sơ thiết kế thi công"]
+    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render", "Bộ hồ sơ thiết kế thi công"]
   },
   {
     title: "OPAL CITYVIEW",
@@ -108,7 +108,7 @@ const projects = [
     image: "assets/projects/opal-cityview.jpg",
     summary: "Dựng mô hình 3D cảnh quan bằng SketchUp, thiết lập vật liệu/ánh sáng và xuất ảnh diễn họa D5 Render.",
     tools: ["SketchUp", "D5 Render"],
-    deliverables: ["Mô hình 3D", "Ảnh diễn họa D5"]
+    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
   },
   {
     title: "VẠN XUÂN ELITE CENTER (SENTURY HẢI DƯƠNG)",
@@ -118,7 +118,7 @@ const projects = [
     image: "assets/projects/sentury-hai-duong.jpg",
     summary: "Phối hợp thiết kế ý tưởng cảnh quan, dựng 3D SketchUp và diễn họa phối cảnh D5 Render.",
     tools: ["SketchUp", "D5 Render"],
-    deliverables: ["Mô hình 3D", "Bộ ảnh diễn họa D5"]
+    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
   },
   {
     title: "CIT - HAPPY HOME - CÀ MAU",
@@ -128,7 +128,7 @@ const projects = [
     image: null,
     summary: "Phối hợp thiết kế ý tưởng cảnh quan khu dân cư, dựng 3D SketchUp và xuất ảnh diễn họa D5 Render.",
     tools: ["SketchUp", "D5 Render"],
-    deliverables: ["Mô hình 3D", "Ảnh diễn họa"]
+    deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mô hình 3D", "Bộ ảnh Render"]
   },
   {
     title: "ĐỒ ÁN TỐT NGHIỆP KTCQ: QUY HOẠCH KTCQ KHU DU LỊCH SINH THÁI NGHỈ DƯỠNG CỒN QUẠ TẠI XÃ ĐỊNH YÊN, HUYỆN LẤP VÒ, TỈNH ĐỒNG THÁP",
