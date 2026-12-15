@@ -24,7 +24,7 @@ const projects = [
       { src: "assets/projects/serena/OO-01_2026-SERENA.png", label: "Phối cảnh tổng quan 2026 (01)" },
       { src: "assets/projects/serena/OO-01_2026-SERENA%20(1).png", label: "Phối cảnh tổng quan 2026 (02)" }
     ],
-    summary: "Vai trò: Project Coordinator — Giai đoạn Thiết kế ý tưởng. Dự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng khu nghỉ dưỡng 5 sao tại gia. Dự án đã chính thức ra mắt thị trường.",
+    summary: "Vai trò: Project Coordinator — Giai đoạn Thiết kế ý tưởng.\nDự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng khu nghỉ dưỡng 5 sao tại gia. Dự án đã chính thức ra mắt thị trường.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
     deliverables: ["Bộ hồ sơ thiết kế ý tưởng cảnh quan", "Mặt bằng ý tưởng thiết kế cảnh quan các tầng", "Mô hình 3D", "Bộ ảnh Render"]
   },
@@ -212,7 +212,7 @@ grid.addEventListener("click", (e) => {
       ${p.company}
       ${p.url ? ` • <a href="${p.url}" target="_blank" rel="noopener noreferrer" style="color:var(--primary);text-decoration:underline">Website dự án ↗</a>` : ""}
     </p>
-    <p style="margin-bottom:16px;color:var(--text)">${p.summary}</p>
+    <p style="margin-bottom:16px;color:var(--text)">${p.summary.replace(/\n/g, "<br />")}</p>
     <p style="font-size:13.5px;font-weight:700;margin-bottom:6px">Sản phẩm bàn giao:</p>
     <ul style="padding-left:18px;margin-bottom:16px;color:var(--muted);font-size:14px">
       ${p.deliverables.map((d) => `<li>${d}</li>`).join("")}
