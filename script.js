@@ -346,8 +346,98 @@ const enProjectOverrides = [
   }
 ];
 
+const VI_COMPOUND_PAIRS = [
+  "TP. Hồ Chí Minh",
+  "TP. HCM",
+  "Nguyễn Đăng Khoa",
+  "Đại học Kiến trúc",
+  "Kiến trúc sư",
+  "Cảnh quan",
+  "cảnh quan",
+  "thiết kế",
+  "Thiết kế",
+  "ý tưởng",
+  "Ý tưởng",
+  "thi công",
+  "Thi công",
+  "hồ sơ",
+  "Hồ sơ",
+  "mô hình 3D",
+  "Mô hình 3D",
+  "mô hình",
+  "diễn họa",
+  "Diễn họa",
+  "kiến trúc",
+  "Kiến trúc",
+  "sáng tạo",
+  "bền vững",
+  "trọng tâm",
+  "trực quan",
+  "hiệu quả",
+  "quy trình",
+  "phối hợp",
+  "Phối hợp",
+  "tiêu biểu",
+  "khu đô thị",
+  "cao tầng",
+  "thương mại",
+  "cộng đồng",
+  "độc lập",
+  "kỹ thuật",
+  "dân dụng",
+  "nội thất",
+  "tốt nghiệp",
+  "Tốt nghiệp",
+  "sinh thái",
+  "nghỉ dưỡng",
+  "công viên",
+  "trung tâm",
+  "tuyến tính",
+  "chuyên ngành",
+  "chính quy",
+  "kinh nghiệm",
+  "lĩnh vực",
+  "giai đoạn",
+  "phát triển",
+  "triển khai",
+  "thế mạnh",
+  "tư duy",
+  "giải quyết",
+  "bài toán",
+  "không gian",
+  "người sử dụng",
+  "yêu thích",
+  "công việc",
+  "tinh thần",
+  "chủ động",
+  "học hỏi",
+  "ứng dụng",
+  "công cụ",
+  "hỗ trợ",
+  "nâng cao"
+];
+
+function bindViPairs(str) {
+  if (!str || currentLang !== "vi") return str;
+  let out = str;
+  for (const phrase of VI_COMPOUND_PAIRS) {
+    if (out.includes(phrase)) {
+      const nbspPhrase = phrase.replace(/ /g, "\u00A0");
+      out = out.split(phrase).join(nbspPhrase);
+    }
+  }
+  return out;
+}
+
 function getProjectData(p, index) {
-  if (currentLang !== "en") return p;
+  if (currentLang !== "en") {
+    return {
+      ...p,
+      phase: bindViPairs(p.phase),
+      summary: bindViPairs(p.summary),
+      deliverables: (p.deliverables || []).map(bindViPairs)
+    };
+  }
   const ov = enProjectOverrides[index];
   return ov ? { ...p, ...ov } : p;
 }
@@ -847,7 +937,7 @@ const enTexts = {
   "nav.cv": "CV",
   "nav.portfolio": "Portfolio",
   "hero.eyebrow": "Landscape Architect • Ho Chi Minh City",
-  "hero.p2": "Beyond design, I am especially passionate about 3D modeling and architectural visualization to communicate design concepts clearly and effectively. In every project, I value teamwork, proactive learning, and applying AI tools to support concept development and enhance design workflow efficiency.",
+  "hero.p2": "Beyond design, I am especially passionate about 3D modeling and visualization to communicate design concepts clearly and effectively. In every project, I value teamwork, proactive learning, and applying AI tools to support concept development and enhance design workflow efficiency.",
   "hero.ctaProjects": "Explore Projects",
   "hero.ctaCv": "Download / Print CV (PDF)",
   "hero.stat1Num": "~2 Years",
@@ -907,7 +997,7 @@ const enTexts = {
 
 const enHtmlTexts = {
   "hero.title": "Crafting landscape spaces from <em>Concept</em> to <em>Construction Docs</em>",
-  "hero.p1": "I am <strong>Nguyen Dang Khoa</strong>, a Landscape Architect graduated from Ho Chi Minh City University of Architecture with nearly 2 years of hands-on experience in landscape design. Having worked across multiple phases—from concept development to construction documentation—I have honed my strengths in creative problem-solving and user-centric, sustainable landscape design.",
+  "hero.p1": "I am <strong>Nguyen Dang Khoa</strong>, born in 2002, a Landscape Architect graduated from Ho Chi Minh City University of Architecture. With nearly 2 years of experience in landscape design, I have worked across multiple design phases—from concept development to construction documentation—honing my strengths in creative thinking and user-centric, sustainable spatial problem-solving.",
   "exp.li1": `<strong>Concept Design &amp; Project Presentation:</strong> Served as Landscape Architect, directly developing landscape design concepts across diverse project typologies:
     <ul class="sub-bullets">
       <li>Urban Township Landscape Architecture</li>
@@ -945,7 +1035,7 @@ function applyLanguage(lang) {
     if (currentLang === "en" && enTexts[k] !== undefined) {
       el.textContent = enTexts[k];
     } else if (viTextSnapshot[k] !== undefined) {
-      el.textContent = viTextSnapshot[k];
+      el.textContent = bindViPairs(viTextSnapshot[k]);
     }
   });
 
@@ -955,6 +1045,11 @@ function applyLanguage(lang) {
       el.innerHTML = enHtmlTexts[k];
     } else if (viHtmlSnapshot[k] !== undefined) {
       el.innerHTML = viHtmlSnapshot[k];
+      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+      let node;
+      while ((node = walker.nextNode())) {
+        node.nodeValue = bindViPairs(node.nodeValue);
+      }
     }
   });
 
