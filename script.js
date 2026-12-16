@@ -894,6 +894,8 @@ const enTexts = {
   "ct.tag": "Get in Touch",
   "ct.heading": "Open to New Collaboration Opportunities",
   "ct.copy": "Copy",
+  "ct.sendMail": "Send Email",
+  "ct.callNow": "Call Now",
   "ct.phoneLabel": "Phone",
   "ct.loc": "Nhieu Loc Ward, Ho Chi Minh City",
   "ft.copy": "© 2026 Nguyen Dang Khoa — Landscape Architect",
