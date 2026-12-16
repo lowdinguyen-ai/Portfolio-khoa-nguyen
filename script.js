@@ -476,6 +476,8 @@ let lightboxIndex = 0;
 let zoomScale = 1;
 let zoomTx = 0;
 let zoomTy = 0;
+let zoomBaseW = 0;
+let zoomBaseH = 0;
 let isDraggingImg = false;
 let dragMoved = false;
 let dragStartX = 0;
@@ -485,25 +487,46 @@ let dragOriginTy = 0;
 let pinchStartDist = 0;
 let pinchStartScale = 1;
 
-function clampZoomPan() {
+function clampZoomPan(targetW, targetH) {
   if (zoomScale <= 1) {
     zoomTx = 0;
     zoomTy = 0;
     return;
   }
-  const rect = lightboxImg.getBoundingClientRect();
-  const baseW = rect.width / zoomScale;
-  const baseH = rect.height / zoomScale;
-  const maxTx = Math.max(0, (baseW * zoomScale - baseW) / 2);
-  const maxTy = Math.max(0, (baseH * zoomScale - baseH) / 2);
+  const stageW = lightboxStage ? lightboxStage.clientWidth : targetW;
+  const stageH = lightboxStage ? lightboxStage.clientHeight : targetH;
+  const maxTx = Math.max(0, (targetW - stageW) / 2);
+  const maxTy = Math.max(0, (targetH - stageH) / 2);
   zoomTx = Math.min(maxTx, Math.max(-maxTx, zoomTx));
   zoomTy = Math.min(maxTy, Math.max(-maxTy, zoomTy));
 }
 
 function applyLightboxZoom() {
-  clampZoomPan();
-  lightboxImg.style.transform = `translate(${zoomTx}px, ${zoomTy}px) scale(${zoomScale})`;
-  if (lightboxStage) lightboxStage.classList.toggle("is-zoomed", zoomScale > 1);
+  if (zoomScale <= 1) {
+    zoomBaseW = 0;
+    zoomBaseH = 0;
+    lightboxImg.style.width = "";
+    lightboxImg.style.height = "";
+    lightboxImg.style.maxWidth = "";
+    lightboxImg.style.maxHeight = "";
+    lightboxImg.style.transform = "";
+    if (lightboxStage) lightboxStage.classList.remove("is-zoomed");
+    if (zoomLevelLabel) zoomLevelLabel.textContent = "100%";
+    return;
+  }
+  if (!zoomBaseW || !zoomBaseH) {
+    zoomBaseW = lightboxImg.clientWidth;
+    zoomBaseH = lightboxImg.clientHeight;
+  }
+  if (lightboxStage) lightboxStage.classList.add("is-zoomed");
+  const targetW = Math.round(zoomBaseW * zoomScale);
+  const targetH = Math.round(zoomBaseH * zoomScale);
+  lightboxImg.style.maxWidth = "none";
+  lightboxImg.style.maxHeight = "none";
+  lightboxImg.style.width = `${targetW}px`;
+  lightboxImg.style.height = `${targetH}px`;
+  clampZoomPan(targetW, targetH);
+  lightboxImg.style.transform = `translate(${zoomTx}px, ${zoomTy}px)`;
   if (zoomLevelLabel) zoomLevelLabel.textContent = `${Math.round(zoomScale * 100)}%`;
 }
 
@@ -515,6 +538,10 @@ function setLightboxZoom(nextScale, clientX, clientY) {
     zoomTy = 0;
     applyLightboxZoom();
     return;
+  }
+  if (zoomScale === 1 && (!zoomBaseW || !zoomBaseH)) {
+    zoomBaseW = lightboxImg.clientWidth;
+    zoomBaseH = lightboxImg.clientHeight;
   }
   if (typeof clientX === "number" && typeof clientY === "number" && lightboxStage) {
     const stageRect = lightboxStage.getBoundingClientRect();
@@ -532,6 +559,8 @@ function resetLightboxZoom() {
   zoomScale = 1;
   zoomTx = 0;
   zoomTy = 0;
+  zoomBaseW = 0;
+  zoomBaseH = 0;
   applyLightboxZoom();
 }
 
