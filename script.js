@@ -997,7 +997,7 @@ const enTexts = {
 
 const enHtmlTexts = {
   "hero.title": "Crafting landscape spaces from <em>Concept</em> to <em>Construction Docs</em>",
-  "hero.p1": "I am <strong>Nguyen Dang Khoa</strong>, born in 2002, a Landscape Architect graduated from Ho Chi Minh City University of Architecture. With nearly 2 years of experience in landscape design, I have worked across multiple design phases—from concept development to construction documentation—honing my strengths in creative thinking and user-centric, sustainable spatial problem-solving.",
+  "hero.p1": "I am <strong>Nguyen Dang Khoa</strong>, born in 2002, a Landscape Architect graduated from Ho Chi Minh City University of Architecture. Starting internships and real-world project collaborations from my first year at university alongside nearly 2 years of specialized experience in landscape design, I have worked across multiple design phases—from concept development to construction documentation—honing my strengths in creative thinking and user-centric, sustainable spatial problem-solving.",
   "exp.li1": `<strong>Concept Design &amp; Project Presentation:</strong> Served as Landscape Architect, directly developing landscape design concepts across diverse project typologies:
     <ul class="sub-bullets">
       <li>Urban Township Landscape Architecture</li>
