@@ -20,7 +20,7 @@
 
 html {
   scroll-behavior: smooth;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {
@@ -29,7 +29,7 @@ body {
   color: var(--text);
   line-height: 1.6;
   font-size: 16px;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 button, input, select, textarea {
@@ -191,6 +191,7 @@ h1, h2, h3 {
   overflow: hidden;
   pointer-events: none;
   z-index: 0;
+  background: #0f1c14 url("assets/projects/serena/serena-aerial.jpg") center / cover no-repeat;
 }
 
 .hero-video-bg iframe {
@@ -411,7 +412,7 @@ h1, h2, h3 {
   align-items: center;
   justify-content: center;
   z-index: 200;
-  padding: 18px 64px;
+  padding: 64px 64px 20px;
 }
 
 .lightbox.open {
@@ -438,7 +439,7 @@ h1, h2, h3 {
 .lightbox-stage {
   position: relative;
   max-width: 92vw;
-  max-height: 76vh;
+  max-height: 70vh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -451,7 +452,7 @@ h1, h2, h3 {
 
 .lightbox-stage img {
   max-width: 92vw;
-  max-height: 76vh;
+  max-height: 70vh;
   object-fit: contain;
   display: block;
   transform-origin: center center;
@@ -533,6 +534,12 @@ h1, h2, h3 {
   overflow-x: auto;
   max-width: 90vw;
   padding: 6px 4px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.lightbox-thumbs::-webkit-scrollbar {
+  display: none;
 }
 
 .lightbox-thumb-btn {
@@ -892,6 +899,10 @@ h1, h2, h3 {
   position: absolute;
   top: 12px;
   left: 12px;
+  max-width: calc(100% - 24px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   background: rgba(27, 48, 34, 0.88);
   color: #fff;
   font-size: 11px;
@@ -1316,12 +1327,12 @@ h1, h2, h3 {
     max-height: 280px;
   }
   .lightbox {
-    padding: 14px 8px;
+    padding: 56px 8px 14px;
   }
   .lightbox-stage,
   .lightbox-stage img {
     max-width: 96vw;
-    max-height: 70vh;
+    max-height: 64vh;
   }
   .lightbox-toolbar {
     top: 10px;
