@@ -1521,7 +1521,8 @@ h1, h2, h3 {
   .brand-text {
     font-size: 14.5px;
   }
-  .nav-cv-btn {
+  .nav-cv-btn,
+  .nav-portfolio-btn {
     display: none;
   }
   .nav-links {
