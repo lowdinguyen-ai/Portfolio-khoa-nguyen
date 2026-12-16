@@ -937,7 +937,7 @@ const enTexts = {
   "nav.cv": "CV",
   "nav.portfolio": "Portfolio",
   "hero.eyebrow": "Landscape Architect • Ho Chi Minh City",
-  "hero.p2": "Beyond design, I am especially passionate about 3D modeling and visualization to communicate design concepts clearly and effectively. In every project, I value teamwork, proactive learning, and applying AI tools to support concept development and enhance design workflow efficiency.",
+  "hero.p2": "Beyond design, I am especially passionate about 3D modeling and visualization to communicate design concepts clearly and effectively. In every project, I value structured workflows, teamwork, proactive learning, and applying AI tools to support concept development and enhance design workflow efficiency.",
   "hero.ctaProjects": "Explore Projects",
   "hero.ctaCv": "Download / Print CV (PDF)",
   "hero.stat1Num": "~2 Years",
