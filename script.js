@@ -466,7 +466,7 @@ function renderProjects(filter = currentFilter) {
           </div>
           <div class="project-body">
             <h3>${p.title}</h3>
-            <div class="project-index-line">${numLabel} / ${p.phase}</div>
+            <div class="project-index-line">${p.phase}</div>
             <p class="project-summary">${p.summary}</p>
             <ul class="project-scope">${scopeBullets}</ul>
             <div class="project-footer-row">
