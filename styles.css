@@ -369,7 +369,7 @@ h1, h2, h3 {
 .featured-band {
   position: relative;
   overflow: hidden;
-  padding: 58px 0;
+  padding: 96px 0;
   background: #141414;
   color: #ffffff;
 }
@@ -398,7 +398,7 @@ h1, h2, h3 {
 .hero-video-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(20, 20, 20, 0.82);
+  background: rgba(20, 20, 20, 0.52);
   z-index: 1;
   pointer-events: none;
 }
@@ -418,7 +418,7 @@ h1, h2, h3 {
   width: 100%;
   max-width: 100%;
   display: grid;
-  grid-template-columns: 1.35fr 0.65fr;
+  grid-template-columns: 1.6fr 0.4fr;
   align-items: stretch;
 }
 
@@ -433,7 +433,7 @@ h1, h2, h3 {
 
 .hero-frame #heroMainImg {
   width: 100%;
-  height: 360px;
+  height: 410px;
   object-fit: cover;
   display: block;
   transition: opacity 0.25s ease;
@@ -483,9 +483,9 @@ h1, h2, h3 {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 24px 26px;
+  padding: 20px 22px;
   border-left: 1px solid var(--border);
-  gap: 8px;
+  gap: 10px;
 }
 
 .hero-caption-top {
@@ -495,12 +495,21 @@ h1, h2, h3 {
   gap: 8px;
 }
 
+.hero-caption-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  margin-top: 4px;
+}
+
 .hero-project-link {
-  font-size: 12px;
+  font-size: 12.5px;
   font-weight: 600;
   color: var(--primary);
   text-decoration: none;
   border-bottom: 1px solid var(--accent);
+  white-space: nowrap;
 }
 
 .hero-project-link:hover {
