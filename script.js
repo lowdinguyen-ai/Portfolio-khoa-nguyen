@@ -901,6 +901,7 @@ const enTexts = {
   "ct.loc": "Nhieu Loc Ward, Ho Chi Minh City",
   "ft.copy": "© 2026 Nguyen Dang Khoa — Landscape Architect",
   "ft.cv": "Open A4 Print CV",
+  "ft.portfolio": "Open Print Portfolio (Canva A4)",
   "lb.reset": "Reset"
 };
 
