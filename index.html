@@ -11,29 +11,94 @@
 </head>
 <body>
   <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <span class="brand-mark">NK</span>
-        <span class="brand-text">Nguyễn Đăng Khoa</span>
-      </a>
-      <nav class="nav-links" id="navLinks">
-        <a href="#about" data-i18n="nav.about">Giới thiệu</a>
-        <a href="#experience" data-i18n="nav.experience">Kinh nghiệm</a>
-        <a href="#projects" data-i18n="nav.projects">Dự án</a>
-        <a href="#skills" data-i18n="nav.skills">Học vấn &amp; Kỹ năng</a>
-        <a href="#contact" data-i18n="nav.contact">Liên hệ</a>
-      </nav>
-      <div class="nav-actions">
-        <button class="lang-toggle" id="langToggle" type="button" aria-label="Chuyển ngôn ngữ">EN</button>
-        <a href="CV_Nguyen_Dang_Khoa_2026.html" target="_blank" class="btn btn-outline nav-cv-btn" data-i18n="nav.cv">Xem CV bản in A4</a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+    <div class="container">
+      <div class="nav-utility">
+        <a href="#top" class="brand">
+          <span class="brand-mark">NK</span>
+          <span class="brand-stack">
+            <span class="brand-text">Nguyễn Đăng Khoa</span>
+            <span class="brand-sub" data-i18n="hero.eyebrow">Kiến trúc sư Cảnh quan • TP. Hồ Chí Minh</span>
+          </span>
+        </a>
+        <div class="nav-utility-contacts">
+          <div class="nav-util-item">
+            <span class="nav-util-label">Email</span>
+            <a href="mailto:khoanguyenkts1102@gmail.com">khoanguyenkts1102@gmail.com</a>
+          </div>
+          <div class="nav-util-item">
+            <span class="nav-util-label" data-i18n="ct.phoneLabel">Điện thoại</span>
+            <a href="tel:0334011130">0334 011 130</a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-inner">
+        <nav class="nav-links" id="navLinks">
+          <a href="#about" data-i18n="nav.about">Giới thiệu</a>
+          <a href="#experience" data-i18n="nav.experience">Kinh nghiệm</a>
+          <a href="#projects" data-i18n="nav.projects">Dự án</a>
+          <a href="#skills" data-i18n="nav.skills">Học vấn &amp; Kỹ năng</a>
+          <a href="#contact" data-i18n="nav.contact">Liên hệ</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="lang-toggle" id="langToggle" type="button" aria-label="Chuyển ngôn ngữ">EN</button>
+          <a href="CV_Nguyen_Dang_Khoa_2026.html" target="_blank" class="btn btn-outline nav-cv-btn" data-i18n="nav.cv">Xem CV bản in A4</a>
+          <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+        </div>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- HERO -->
+    <!-- HERO (Inset Architectural Box) -->
     <section class="hero" id="about">
+      <div class="container">
+        <div class="hero-box">
+          <div class="hero-grid">
+            <div class="hero-content">
+              <div class="eyebrow" data-i18n="hero.eyebrow">Kiến trúc sư Cảnh quan • TP. Hồ Chí Minh</div>
+              <h1 data-i18n-html="hero.title">Kiến tạo không gian cảnh quan từ <em>Ý tưởng</em> đến <em>Hồ sơ Thi công</em></h1>
+              <div class="hero-desc">
+                <p data-i18n-html="hero.p1">
+                  Tôi là <strong>Nguyễn Đăng Khoa</strong>, Kiến trúc sư Cảnh quan tốt nghiệp Đại học Kiến trúc TP. Hồ Chí Minh, với gần 2 năm kinh nghiệm làm việc trong lĩnh vực thiết kế cảnh quan. Có cơ hội tham gia nhiều giai đoạn thiết kế, từ phát triển ý tưởng đến triển khai hồ sơ thi công, tôi từng bước định hình thế mạnh của mình trong tư duy sáng tạo và giải quyết các bài toán không gian cảnh quan theo hướng bền vững, lấy người sử dụng làm trọng tâm.
+                </p>
+                <p data-i18n="hero.p2">
+                  Bên cạnh thiết kế, tôi đặc biệt yêu thích công việc dựng mô hình 3D và diễn họa kiến trúc, nhằm truyền tải ý tưởng thiết kế một cách trực quan và hiệu quả. Trong công việc, tôi luôn đề cao tinh thần phối hợp nhóm, chủ động học hỏi và ứng dụng các công cụ AI để hỗ trợ phát triển ý tưởng, nâng cao hiệu quả quy trình thiết kế.
+                </p>
+              </div>
+              <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">Khám phá Dự án</a>
+                <a href="CV_Nguyen_Dang_Khoa_2026.html" target="_blank" class="btn btn-secondary" data-i18n="hero.ctaCv">Tải / In CV (PDF)</a>
+              </div>
+              <div class="stats-row">
+                <div class="stat">
+                  <span class="stat-num" data-i18n="hero.stat1Num">~2 Năm</span>
+                  <span class="stat-label" data-i18n="hero.stat1Label">Kinh nghiệm làm việc</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-num">20+</span>
+                  <span class="stat-label" data-i18n="hero.stat2Label">Dự án thực tế</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-num">8.3/10</span>
+                  <span class="stat-label" data-i18n="hero.stat3Label">Đồ án Tốt nghiệp UAH</span>
+                </div>
+              </div>
+            </div>
+            <div class="hero-portrait-col">
+              <div class="hero-portrait-wrap">
+                <div class="hero-portrait-accent" aria-hidden="true"></div>
+                <div class="hero-portrait-card">
+                  <img src="assets/profile-khoa.jpg" alt="Nguyễn Đăng Khoa — Kiến trúc sư Cảnh quan" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DARK FEATURED BAND (Serena Riverside Showcase) -->
+    <section class="featured-band">
       <div class="hero-video-bg" aria-hidden="true">
         <iframe
           src="https://www.youtube.com/embed/i2JkqZXMmds?autoplay=1&mute=1&loop=1&playlist=i2JkqZXMmds&start=3&controls=0&rel=0&modestbranding=1&playsinline=1"
@@ -44,43 +109,6 @@
         ></iframe>
       </div>
       <div class="hero-video-overlay" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="eyebrow" data-i18n="hero.eyebrow">Kiến trúc sư Cảnh quan • TP. Hồ Chí Minh</div>
-          <h1 data-i18n-html="hero.title">Kiến tạo không gian cảnh quan từ <em>Ý tưởng</em> đến <em>Hồ sơ Thi công</em></h1>
-          <div class="hero-desc">
-            <p data-i18n-html="hero.p1">
-              Tôi là <strong>Nguyễn Đăng Khoa</strong>, Kiến trúc sư Cảnh quan tốt nghiệp Đại học Kiến trúc TP. Hồ Chí Minh, với gần 2 năm kinh nghiệm làm việc trong lĩnh vực thiết kế cảnh quan. Có cơ hội tham gia nhiều giai đoạn thiết kế, từ phát triển ý tưởng đến triển khai hồ sơ thi công, tôi từng bước định hình thế mạnh của mình trong tư duy sáng tạo và giải quyết các bài toán không gian cảnh quan theo hướng bền vững, lấy người sử dụng làm trọng tâm.
-            </p>
-            <p data-i18n="hero.p2">
-              Bên cạnh thiết kế, tôi đặc biệt yêu thích công việc dựng mô hình 3D và diễn họa kiến trúc, nhằm truyền tải ý tưởng thiết kế một cách trực quan và hiệu quả. Trong công việc, tôi luôn đề cao tinh thần phối hợp nhóm, chủ động học hỏi và ứng dụng các công cụ AI để hỗ trợ phát triển ý tưởng, nâng cao hiệu quả quy trình thiết kế.
-            </p>
-          </div>
-          <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">Khám phá Dự án</a>
-            <a href="CV_Nguyen_Dang_Khoa_2026.html" target="_blank" class="btn btn-secondary" data-i18n="hero.ctaCv">Tải / In CV (PDF)</a>
-          </div>
-          <div class="stats-row">
-            <div class="stat">
-              <span class="stat-num" data-i18n="hero.stat1Num">~2 Năm</span>
-              <span class="stat-label" data-i18n="hero.stat1Label">Kinh nghiệm làm việc</span>
-            </div>
-            <div class="stat">
-              <span class="stat-num">20+</span>
-              <span class="stat-label" data-i18n="hero.stat2Label">Dự án thực tế</span>
-            </div>
-            <div class="stat">
-              <span class="stat-num">8.3/10</span>
-              <span class="stat-label" data-i18n="hero.stat3Label">Đồ án Tốt nghiệp UAH</span>
-            </div>
-          </div>
-        </div>
-        <div class="hero-portrait-col">
-          <div class="hero-portrait-card">
-            <img src="assets/profile-khoa.jpg" alt="Nguyễn Đăng Khoa — Kiến trúc sư Cảnh quan" />
-          </div>
-        </div>
-      </div>
       <div class="container hero-featured-row">
         <div class="hero-visual">
           <div class="hero-frame">
@@ -183,8 +211,8 @@
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section class="section" id="projects">
+    <!-- PROJECTS (Sage Green Band like Template #featured-projects) -->
+    <section class="section section-sage" id="projects">
       <div class="container">
         <div class="section-head head-row">
           <div>
@@ -268,8 +296,8 @@
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section class="section contact-section" id="contact">
+    <!-- CONTACT (Sage Green Band) -->
+    <section class="section section-sage contact-section" id="contact">
       <div class="container">
         <div class="contact-box">
           <div>
@@ -330,6 +358,6 @@
     <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Ảnh tiếp theo">›</button>
   </div>
 
-  <script src="script.js?v=20261216"></script>
+  <script src="script.js?v=20261217"></script>
 </body>
 </html>

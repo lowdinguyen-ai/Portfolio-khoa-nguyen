@@ -355,27 +355,35 @@ function getProjectData(p, index) {
 function renderProjects(filter = currentFilter) {
   currentFilter = filter;
   const list = filter === "all" ? projects : projects.filter((p) => p.category === filter);
+  const viewMoreText = currentLang === "en" ? "View Gallery & Details →" : "Xem ảnh & Chi tiết →";
   grid.innerHTML = list
-    .map((raw) => {
+    .map((raw, idx) => {
       const realIndex = projects.indexOf(raw);
       const p = getProjectData(raw, realIndex);
+      const numLabel = String(idx + 1).padStart(2, "0");
+      const isReversed = idx % 2 === 1 ? "is-reversed" : "";
       const thumb = p.image
         ? `<img src="${p.image}" alt="${p.title}" loading="lazy" />`
         : `<div class="project-placeholder">
              <span class="placeholder-code">${p.company}</span>
              <div class="placeholder-title">${p.title}</div>
            </div>`;
+      const scopeBullets = (p.deliverables || []).slice(0, 3).map((d) => `<li>${d}</li>`).join("");
       return `
-        <article class="project-card ${p.fullRow ? "full-row" : ""}" data-index="${realIndex}">
+        <article class="project-card ${isReversed}" data-index="${realIndex}">
           <div class="project-thumb">
             ${thumb}
-            <span class="project-phase">${p.phase}</span>
           </div>
           <div class="project-body">
+            <div class="project-index-line">${numLabel} / ${p.phase}</div>
             <h3>${p.title}</h3>
-            <p>${p.summary}</p>
-            <div class="project-tools">
-              ${p.tools.map((t) => `<span class="tool-pill">${t}</span>`).join("")}
+            <p class="project-summary">${p.summary}</p>
+            <ul class="project-scope">${scopeBullets}</ul>
+            <div class="project-footer-row">
+              <div class="project-tools">
+                ${p.tools.map((t) => `<span class="tool-pill">${t}</span>`).join("")}
+              </div>
+              <span class="project-more-link">${viewMoreText}</span>
             </div>
           </div>
         </article>
@@ -886,6 +894,7 @@ const enTexts = {
   "ct.tag": "Get in Touch",
   "ct.heading": "Open to New Collaboration Opportunities",
   "ct.copy": "Copy",
+  "ct.phoneLabel": "Phone",
   "ct.loc": "Nhieu Loc Ward, Ho Chi Minh City",
   "ft.copy": "© 2026 Nguyen Dang Khoa — Landscape Architect",
   "ft.cv": "Open A4 Print CV",
