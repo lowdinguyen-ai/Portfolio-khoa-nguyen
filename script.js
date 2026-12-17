@@ -259,8 +259,8 @@ const projects = [
     gallery: [
       { src: "assets/projects/doan/doan-1.jpg", label: "Đồ án tốt nghiệp KTCQ (Bảng 1)" },
       { src: "assets/projects/doan/doan-3.jpg", label: "Đồ án tốt nghiệp KTCQ (Bảng 3)" },
-      { src: "assets/projects/doan/doan-4.jpg", label: "Đồ án KTCQ 7: Quy hoạch KTCQ Chợ nổi Cái Răng (Cần Thơ)" },
-      { src: "assets/projects/doan/doan-6.jpg", label: "Đồ án KTCQ 3: Đồ án vẽ tay quy hoạch đơn vị ở" }
+      { src: "assets/projects/doan/doan-4.png", label: "Đồ án KTCQ 7: Quy hoạch KTCQ Chợ nổi Cái Răng (Cần Thơ)" },
+      { src: "assets/projects/doan/doan-6.png", label: "Đồ án KTCQ 3: Đồ án vẽ tay quy hoạch đơn vị ở" }
     ],
     summary: "Quy hoạch kiến trúc cảnh quan khu du lịch sinh thái nghỉ dưỡng Cồn Quạ tại xã Định Yên, huyện Lấp Vò, tỉnh Đồng Tháp — đề tài tốt nghiệp đạt 8.3/10.",
     tools: ["AutoCAD", "SketchUp", "Lumion", "Photoshop"],
