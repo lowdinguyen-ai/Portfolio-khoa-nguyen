@@ -41,7 +41,9 @@
       margin: 0;
       box-shadow: none;
       width: 210mm;
-      height: 297mm;
+      height: 296.5mm;
+      min-height: 0;
+      overflow: hidden;
     }
   }
 
@@ -49,14 +51,15 @@
   .sidebar {
     background: #1b3022;
     color: #f3f5f4;
-    padding: 13mm 8.5mm 11mm 9mm;
+    padding: 8.5mm 8mm 7.5mm 8.5mm;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 7.5px;
   }
   .avatar-wrap {
-    width: 112px;
-    aspect-ratio: 3 / 4;
+    width: 142px;
+    height: 162px;
+    margin: 0 auto;
     border-radius: 8px;
     overflow: hidden;
     border: 2px solid #8fb399;
@@ -66,7 +69,9 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 12%;
+    object-position: center 14%;
+    transform: scale(1.42);
+    transform-origin: 50% 18%;
     display: block;
   }
   .side-section h3 {
@@ -147,14 +152,14 @@
 
   /* Main Content */
   .main {
-    padding: 15mm 13mm 13mm 13mm;
+    padding: 11mm 12mm 9mm 12mm;
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 11px;
   }
   .header {
     border-bottom: 2px solid #1b3022;
-    padding-bottom: 11px;
+    padding-bottom: 10px;
   }
   .role-badge {
     font-size: 9pt;
@@ -175,6 +180,17 @@
     font-size: 8.8pt;
     color: #5a615c;
     margin-top: 4px;
+  }
+  .sub-portfolio {
+    font-size: 8.8pt;
+    color: #2f3632;
+    margin-top: 2px;
+  }
+  .sub-portfolio a {
+    color: #1b3022;
+    font-weight: 600;
+    text-decoration: underline;
+    white-space: nowrap;
   }
 
   .section-title {
@@ -289,10 +305,10 @@
 
     <div class="side-section">
       <h3>Học vấn</h3>
-      <div class="edu-school">ĐH Kiến trúc TP. Hồ Chí Minh</div>
-      <div class="edu-meta"><strong>Kiến trúc sư</strong> • Hệ chính quy (2020 – 2025)<br>Chuyên ngành: Kiến trúc Cảnh quan</div>
-      <div class="edu-meta"><strong>Đồ án tốt nghiệp (03/2025):</strong> Đạt <strong>8.3/10</strong><br><em>Quy hoạch KTCQ KDL sinh thái nghỉ dưỡng Cồn Quạ (Đồng Tháp).</em></div>
-      <div class="edu-meta">Học tập: Loại B (Khá) • Rèn luyện: Loại A</div>
+      <div class="edu-school">ĐH Kiến&nbsp;trúc TP.&nbsp;Hồ&nbsp;Chí&nbsp;Minh</div>
+      <div class="edu-meta"><strong>Kiến&nbsp;trúc&nbsp;sư</strong> • Hệ chính&nbsp;quy<br><span style="white-space:nowrap;">(2020 – 2025)</span> • Kiến&nbsp;trúc Cảnh&nbsp;quan</div>
+      <div class="edu-meta"><strong>Đồ&nbsp;án tốt&nbsp;nghiệp (03/2025):</strong> <span style="white-space:nowrap;">Đạt <strong>8.3/10</strong></span><br><em>Quy&nbsp;hoạch KTCQ KDL sinh&nbsp;thái nghỉ&nbsp;dưỡng Cồn&nbsp;Quạ (Đồng&nbsp;Tháp).</em></div>
+      <div class="edu-meta">Học&nbsp;tập: Loại&nbsp;B (Khá)<br>Rèn&nbsp;luyện: Loại&nbsp;A</div>
     </div>
 
     <div class="side-section">
@@ -312,12 +328,13 @@
     <div class="side-section">
       <h3>Kỹ năng</h3>
       <ul class="side-list">
-        <li>Quản lý hồ sơ Thiết kế ý tưởng</li>
-        <li>Khai triển chi tiết &amp; Phối hợp khai triển hồ sơ thiết kế thi công</li>
-        <li>Làm việc theo quy trình</li>
-        <li>Diễn họa 3D &amp; Post-production</li>
-        <li>Ứng dụng AI trong thiết kế</li>
-        <li>Làm việc nhóm • Quản lý thời gian • Thuyết trình</li>
+        <li>Quản&nbsp;lý hồ&nbsp;sơ Thiết&nbsp;kế ý&nbsp;tưởng</li>
+        <li>Khai&nbsp;triển chi&nbsp;tiết &amp; Phối&nbsp;hợp khai&nbsp;triển hồ&nbsp;sơ thiết&nbsp;kế thi&nbsp;công</li>
+        <li>Làm&nbsp;việc theo quy&nbsp;trình</li>
+        <li>Diễn&nbsp;họa 3D &amp; Post-production</li>
+        <li>Ứng&nbsp;dụng AI trong thiết&nbsp;kế</li>
+        <li>Làm&nbsp;việc nhóm • Thuyết&nbsp;trình</li>
+        <li>Quản&nbsp;lý thời&nbsp;gian</li>
       </ul>
     </div>
 
@@ -339,19 +356,20 @@
 
   <main class="main">
     <header class="header">
-      <div class="role-badge">Kiến trúc sư Cảnh quan</div>
+      <div class="role-badge">Kiến&nbsp;trúc&nbsp;sư Cảnh&nbsp;quan</div>
       <h1>NGUYỄN ĐĂNG KHOA</h1>
-      <div class="sub-meta">Phường Nhiêu Lộc, TP. Hồ Chí Minh • Portfolio: <a href="https://lowdinguyen-ai.github.io/Portfolio-khoa-nguyen/" target="_blank" style="color:inherit;text-decoration:underline;">lowdinguyen-ai.github.io/Portfolio-khoa-nguyen</a></div>
+      <div class="sub-meta">Phường Nhiêu&nbsp;Lộc, TP.&nbsp;Hồ&nbsp;Chí&nbsp;Minh</div>
+      <div class="sub-portfolio"><strong>Portfolio:</strong> <a href="https://lowdinguyen-ai.github.io/Portfolio-khoa-nguyen/" target="_blank">https://lowdinguyen-ai.github.io/Portfolio-khoa-nguyen/</a></div>
     </header>
 
     <section class="section">
       <div class="section-title">Giới thiệu bản thân</div>
       <div class="summary">
         <p>
-          Tôi là <strong>Nguyễn&nbsp;Đăng&nbsp;Khoa</strong>, Kiến&nbsp;trúc&nbsp;sư Cảnh&nbsp;quan tốt&nbsp;nghiệp trường Đại&nbsp;học Kiến&nbsp;trúc TP.&nbsp;Hồ&nbsp;Chí&nbsp;Minh. Bắt&nbsp;đầu thực&nbsp;tập và cộng&nbsp;tác dự&nbsp;án thực&nbsp;tế từ năm&nbsp;nhất đại&nbsp;học cùng gần 2&nbsp;năm kinh&nbsp;nghiệm làm&nbsp;việc chuyên&nbsp;sâu trong lĩnh&nbsp;vực thiết&nbsp;kế, tôi đã tham&nbsp;gia vào nhiều giai&nbsp;đoạn thiết&nbsp;kế, từ phát&nbsp;triển ý&nbsp;tưởng đến triển&nbsp;khai hồ&nbsp;sơ thi&nbsp;công, tôi từng&nbsp;bước định&nbsp;hình thế&nbsp;mạnh của mình trong tư&nbsp;duy sáng&nbsp;tạo và giải&nbsp;quyết các bài&nbsp;toán không&nbsp;gian cảnh&nbsp;quan theo hướng bền&nbsp;vững, lấy người&nbsp;sử&nbsp;dụng làm trọng&nbsp;tâm.
+          Tôi là <strong>Nguyễn&nbsp;Đăng&nbsp;Khoa</strong>, Kiến&nbsp;trúc&nbsp;sư Cảnh&nbsp;quan tốt&nbsp;nghiệp trường Đại&nbsp;học Kiến&nbsp;trúc TP.&nbsp;Hồ&nbsp;Chí&nbsp;Minh. Bắt&nbsp;đầu thực&nbsp;tập và cộng&nbsp;tác dự&nbsp;án thực&nbsp;tế từ năm&nbsp;nhất đại&nbsp;học cùng gần 2&nbsp;năm kinh&nbsp;nghiệm làm&nbsp;việc chuyên&nbsp;sâu trong lĩnh&nbsp;vực thiết&nbsp;kế, tôi đã tham&nbsp;gia vào nhiều giai&nbsp;đoạn từ phát&nbsp;triển ý&nbsp;tưởng đến triển&nbsp;khai hồ&nbsp;sơ thi&nbsp;công, từng&nbsp;bước định&nbsp;hình thế&nbsp;mạnh trong tư&nbsp;duy sáng&nbsp;tạo và giải&nbsp;quyết bài&nbsp;toán không&nbsp;gian cảnh&nbsp;quan theo hướng bền&nbsp;vững, lấy người&nbsp;sử&nbsp;dụng làm trọng&nbsp;tâm.
         </p>
         <p>
-          Bên cạnh thiết&nbsp;kế, tôi đặc&nbsp;biệt yêu&nbsp;thích công&nbsp;việc dựng mô&nbsp;hình 3D và diễn&nbsp;họa, nhằm truyền&nbsp;tải ý&nbsp;tưởng thiết&nbsp;kế một&nbsp;cách trực&nbsp;quan và hiệu&nbsp;quả. Trong công&nbsp;việc, tôi luôn đề&nbsp;cao tinh&nbsp;thần làm&nbsp;việc theo quy&nbsp;trình, phối&nbsp;hợp nhóm, chủ&nbsp;động học&nbsp;hỏi và ứng&nbsp;dụng các công&nbsp;cụ AI để hỗ&nbsp;trợ phát&nbsp;triển ý&nbsp;tưởng, nâng&nbsp;cao hiệu&nbsp;quả quy&nbsp;trình thiết&nbsp;kế.
+          Bên cạnh thiết&nbsp;kế, tôi đặc&nbsp;biệt yêu&nbsp;thích công&nbsp;việc dựng mô&nbsp;hình&nbsp;3D và diễn&nbsp;họa nhằm truyền&nbsp;tải ý&nbsp;tưởng một&nbsp;cách trực&nbsp;quan, hiệu&nbsp;quả; luôn đề&nbsp;cao tinh&nbsp;thần làm&nbsp;việc theo quy&nbsp;trình và phối&nbsp;hợp nhóm. Mục&nbsp;tiêu trong 5&nbsp;năm tới của tôi là trở&nbsp;thành <strong>Design&nbsp;Manager</strong>, đồng&nbsp;thời tiên&nbsp;phong phát&nbsp;triển và đưa&nbsp;<strong>AI</strong> vào tối&nbsp;ưu quy&nbsp;trình làm&nbsp;việc cho Kiến&nbsp;trúc&nbsp;sư.
         </p>
       </div>
     </section>
@@ -364,22 +382,22 @@
           <span class="job-company">ONG &amp; ONG Co., LTD.</span>
           <span class="job-date">10/2025 – 12/2026</span>
         </div>
-        <div class="job-role">Kiến trúc sư Cảnh quan • Bộ phận Thiết kế Kiến trúc Cảnh quan</div>
+        <div class="job-role">Kiến&nbsp;trúc&nbsp;sư Cảnh&nbsp;quan • Bộ&nbsp;phận Thiết&nbsp;kế Kiến&nbsp;trúc Cảnh&nbsp;quan</div>
         <ul class="job-bullets">
           <li>
-            <strong>Thiết kế ý tưởng &amp; Trình bày dự án:</strong> Trực tiếp phát triển ý tưởng thiết kế cảnh quan cho đa dạng loại hình: khu đô thị, chung cư cao tầng, nhà ở thương mại và khu tiện ích cộng đồng (Clubhouse).
-            <span class="job-example"><em>Dự án tiêu biểu:</em> <strong>Serena Riverside</strong> (dự án đã ra mắt) — vai trò <strong>Project Coordinator</strong>.</span>
+            <strong>Thiết&nbsp;kế ý&nbsp;tưởng &amp; Trình&nbsp;bày dự&nbsp;án:</strong> Trực&nbsp;tiếp phát&nbsp;triển ý&nbsp;tưởng thiết&nbsp;kế cảnh&nbsp;quan cho đa&nbsp;dạng loại&nbsp;hình: khu&nbsp;đô&nbsp;thị, chung&nbsp;cư cao&nbsp;tầng, nhà&nbsp;ở thương&nbsp;mại và khu tiện&nbsp;ích cộng&nbsp;đồng (Clubhouse).
+            <span class="job-example"><em>Dự&nbsp;án tiêu&nbsp;biểu:</em> <strong>Serena&nbsp;Riverside</strong> (dự&nbsp;án đã ra&nbsp;mắt) — vai&nbsp;trò <span style="white-space:nowrap;"><strong>Project&nbsp;Coordinator</strong></span>.</span>
           </li>
           <li>
-            <strong>Dựng mô hình 3D &amp; Diễn họa công trình:</strong> Dựng mô hình 3D, thiết lập ánh sáng/vật liệu, xuất ảnh và video diễn họa chất lượng cao; đồng thời ứng dụng AI hỗ trợ phát triển ý tưởng.
-            <span class="job-example"><em>Dự án tiêu biểu:</em> <strong>48 Phan Chu Trinh</strong> (dự án độc lập — <em>SketchUp, D5 Render, Photoshop</em>).</span>
+            <strong>Dựng mô&nbsp;hình&nbsp;3D &amp; Diễn&nbsp;họa công&nbsp;trình:</strong> Dựng mô&nbsp;hình&nbsp;3D, thiết&nbsp;lập ánh&nbsp;sáng/vật&nbsp;liệu, xuất&nbsp;ảnh và video diễn&nbsp;họa chất&nbsp;lượng cao; đồng&nbsp;thời ứng&nbsp;dụng&nbsp;AI hỗ&nbsp;trợ phát&nbsp;triển ý&nbsp;tưởng.
+            <span class="job-example"><em>Dự&nbsp;án tiêu&nbsp;biểu:</em> <strong>48&nbsp;Phan&nbsp;Chu&nbsp;Trinh</strong> (dự&nbsp;án độc&nbsp;lập — <em>SketchUp, D5&nbsp;Render, Photoshop</em>).</span>
           </li>
           <li>
-            <strong>Khai triển hồ sơ thiết kế:</strong> Phối hợp triển khai bản vẽ kỹ thuật 2D và hoàn thiện hồ sơ thiết kế thi công.
-            <span class="job-example"><em>Dự án tiêu biểu:</em> <strong>Senturia Nam Sài Gòn</strong> (hồ sơ thiết kế thi công Clubhouse, Nhà ở xã hội, Trung tâm thương mại — <em>AutoCAD</em>).</span>
+            <strong>Khai&nbsp;triển hồ&nbsp;sơ thiết&nbsp;kế:</strong> Phối&nbsp;hợp triển&nbsp;khai bản&nbsp;vẽ kỹ&nbsp;thuật&nbsp;2D và hoàn&nbsp;thiện hồ&nbsp;sơ thiết&nbsp;kế thi&nbsp;công.
+            <span class="job-example"><em>Dự&nbsp;án tiêu&nbsp;biểu:</em> <strong>Senturia&nbsp;Nam&nbsp;Sài&nbsp;Gòn</strong> (hồ&nbsp;sơ thiết&nbsp;kế thi&nbsp;công Clubhouse, Nhà&nbsp;ở xã&nbsp;hội, Trung&nbsp;tâm thương&nbsp;mại — <em>AutoCAD</em>).</span>
           </li>
           <li>
-            <strong>Phối hợp liên bộ môn:</strong> Làm việc chặt chẽ với quản lý thiết kế và trưởng nhóm triển khai kỹ thuật nhằm đảm bảo đồng bộ từ bản vẽ ý tưởng đến hồ sơ thi công và chuẩn hóa dữ liệu bàn giao.
+            <strong>Phối&nbsp;hợp liên bộ&nbsp;môn:</strong> Làm&nbsp;việc chặt&nbsp;chẽ với quản&nbsp;lý thiết&nbsp;kế và trưởng&nbsp;nhóm triển&nbsp;khai kỹ&nbsp;thuật nhằm đảm&nbsp;bảo đồng&nbsp;bộ từ bản&nbsp;vẽ ý&nbsp;tưởng đến hồ&nbsp;sơ thi&nbsp;công và chuẩn&nbsp;hóa dữ&nbsp;liệu bàn&nbsp;giao.
           </li>
         </ul>
       </div>
@@ -388,7 +406,7 @@
         <div class="job-header">
           <span class="job-company">
             CÁC CÔNG TY KIẾN TRÚC – XÂY DỰNG
-            <span class="job-company-sub">(Kiến trúc Hà Thành, TECO Architecture &amp; Interior, Đất Mộc Arch &amp; Build)</span>
+            <span class="job-company-sub">(Kiến&nbsp;trúc Hà&nbsp;Thành, TECO&nbsp;Architecture&nbsp;&amp;&nbsp;Interior, <span style="white-space:nowrap;">Đất&nbsp;Mộc Arch&nbsp;&amp;&nbsp;Build</span>)</span>
           </span>
           <span class="job-date">2020 – 2025</span>
         </div>
