@@ -386,7 +386,7 @@ h1, h2, h3 {
   overflow: hidden;
   pointer-events: none;
   z-index: 0;
-  background: #141414 url("assets/projects/serena/serena-aerial.jpg") center / cover no-repeat;
+  background: #141414 url("assets/cards/projects/serena/serena-aerial.jpg") center / cover no-repeat;
 }
 
 .hero-video-bg iframe {

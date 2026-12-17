@@ -14,16 +14,16 @@ const projects = [
       { src: "assets/projects/serena/serena-night.jpg", label: "Phối cảnh tổng thể ban đêm (View 01)" },
       { src: "assets/projects/serena/serena-night-v2.jpg", label: "Phối cảnh tổng thể ban đêm (View 02)" },
       { src: "assets/projects/serena/serena-pool.jpg", label: "Hồ bơi vô cực / gia nhiệt tầng 5" },
-      { src: "assets/projects/serena/serena-pool-view.png", label: "Góc nhìn khu hồ bơi tầng 5" },
+      { src: "assets/projects/serena/serena-pool-view.jpg", label: "Góc nhìn khu hồ bơi tầng 5" },
       { src: "assets/projects/serena/serena-garden.jpg", label: "Vườn dạo & cảnh quan tầng 5" },
       { src: "assets/projects/serena/serena-kidarea.jpg", label: "Khu vui chơi trẻ em tầng 5" },
       { src: "assets/projects/serena/serena-waterfall.jpg", label: "Thác nước cảnh quan tầng trệt" },
-      { src: "assets/projects/serena/serena-gf-lobby.png", label: "Sảnh đón tầng trệt" },
+      { src: "assets/projects/serena/serena-gf-lobby.jpg", label: "Sảnh đón tầng trệt" },
       { src: "assets/projects/serena/serena-gf-view01.jpg", label: "Cảnh quan tầng trệt (View 01)" },
-      { src: "assets/projects/serena/serena-gf-view02.png", label: "Cảnh quan tầng trệt (View 02)" },
-      { src: "assets/projects/serena/serena-gf-v5.png", label: "Phối cảnh tầng trệt (V5)" },
-      { src: "assets/projects/serena/OO-01_2026-SERENA.png", label: "Phối cảnh tổng quan 2026 (01)" },
-      { src: "assets/projects/serena/OO-01_2026-SERENA%20(1).png", label: "Phối cảnh tổng quan 2026 (02)" }
+      { src: "assets/projects/serena/serena-gf-view02.jpg", label: "Cảnh quan tầng trệt (View 02)" },
+      { src: "assets/projects/serena/serena-gf-v5.jpg", label: "Phối cảnh tầng trệt (V5)" },
+      { src: "assets/projects/serena/OO-01_2026-SERENA.jpg", label: "Phối cảnh tổng quan 2026 (01)" },
+      { src: "assets/projects/serena/OO-01_2026-SERENA%20(1).jpg", label: "Phối cảnh tổng quan 2026 (02)" }
     ],
     summary: "Vai trò: Project Coordinator — Giai đoạn Thiết kế ý tưởng.\nDự án căn hộ cao cấp ven sông Sài Gòn (đường Vĩnh Phú 29, Lái Thiêu; quy mô ~5.692 m², 2 block 25–30 tầng, ~622 sản phẩm) theo định hướng khu nghỉ dưỡng 5 sao tại gia. Dự án đã chính thức ra mắt thị trường.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
@@ -40,28 +40,28 @@ const projects = [
     category: "concept",
     phase: "Dự án độc lập - Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
     company: "ONG & ONG Co., LTD.",
-    image: "assets/projects/pct/pct-entrance-1.png",
+    image: "assets/projects/pct/pct-entrance-1.jpg",
     gallery: [
-      { src: "assets/projects/pct/pct-entrance-1.png", label: "Cổng đón tầng trệt (View 1.1)" },
-      { src: "assets/projects/pct/pct-entrance-2.png", label: "Cổng đón tầng trệt (View 1.2)" },
-      { src: "assets/projects/pct/pct-entrance-3.png", label: "Cổng đón tầng trệt (View 1.3)" },
-      { src: "assets/projects/pct/pct-foyer-1.png", label: "Sảnh đón tầng trệt (View 2.1)" },
-      { src: "assets/projects/pct/pct-foyer-2-2.png", label: "Sảnh đón tầng trệt (View 2.2)" },
-      { src: "assets/projects/pct/pct-foyer-2.png", label: "Sảnh đón tầng trệt (View 2.3)" },
-      { src: "assets/projects/pct/pct-foyer-2-4.png", label: "Sảnh đón tầng trệt (View 2.4)" },
-      { src: "assets/projects/pct/pct-foyer-2-5.png", label: "Sảnh đón tầng trệt (View 2.5)" },
-      { src: "assets/projects/pct/pct-foyer-3.png", label: "Không gian sảnh tầng trệt (View 3.1)" },
-      { src: "assets/projects/pct/pct-foyer-3-2.png", label: "Không gian sảnh tầng trệt (View 3.2)" },
-      { src: "assets/projects/pct/pct-foyer-3-3.png", label: "Không gian sảnh tầng trệt (View 3.3)" },
-      { src: "assets/projects/pct/pct-foyer-3-4.png", label: "Không gian sảnh tầng trệt (View 3.4)" },
-      { src: "assets/projects/pct/pct-foyer-4-0.png", label: "Không gian sảnh tầng trệt (View 4)" },
-      { src: "assets/projects/pct/pct-foyer-4.png", label: "Không gian sảnh tầng trệt (View 5.1)" },
-      { src: "assets/projects/pct/pct-foyer-5-2.png", label: "Không gian sảnh tầng trệt (View 5.2)" },
-      { src: "assets/projects/pct/pct-pool-1.png", label: "Khu vực hồ bơi (View 6)" },
-      { src: "assets/projects/pct/pct-pool-2.png", label: "Khu vực hồ bơi (View 7.1)" },
-      { src: "assets/projects/pct/pct-pool-7-2.png", label: "Khu vực hồ bơi (View 7.2)" },
-      { src: "assets/projects/pct/pct-pool-7-3.png", label: "Khu vực hồ bơi (View 7.3)" },
-      { src: "assets/projects/pct/pct-pool-7-4.png", label: "Khu vực hồ bơi (View 7.4)" }
+      { src: "assets/projects/pct/pct-entrance-1.jpg", label: "Cổng đón tầng trệt (View 1.1)" },
+      { src: "assets/projects/pct/pct-entrance-2.jpg", label: "Cổng đón tầng trệt (View 1.2)" },
+      { src: "assets/projects/pct/pct-entrance-3.jpg", label: "Cổng đón tầng trệt (View 1.3)" },
+      { src: "assets/projects/pct/pct-foyer-1.jpg", label: "Sảnh đón tầng trệt (View 2.1)" },
+      { src: "assets/projects/pct/pct-foyer-2-2.jpg", label: "Sảnh đón tầng trệt (View 2.2)" },
+      { src: "assets/projects/pct/pct-foyer-2.jpg", label: "Sảnh đón tầng trệt (View 2.3)" },
+      { src: "assets/projects/pct/pct-foyer-2-4.jpg", label: "Sảnh đón tầng trệt (View 2.4)" },
+      { src: "assets/projects/pct/pct-foyer-2-5.jpg", label: "Sảnh đón tầng trệt (View 2.5)" },
+      { src: "assets/projects/pct/pct-foyer-3.jpg", label: "Không gian sảnh tầng trệt (View 3.1)" },
+      { src: "assets/projects/pct/pct-foyer-3-2.jpg", label: "Không gian sảnh tầng trệt (View 3.2)" },
+      { src: "assets/projects/pct/pct-foyer-3-3.jpg", label: "Không gian sảnh tầng trệt (View 3.3)" },
+      { src: "assets/projects/pct/pct-foyer-3-4.jpg", label: "Không gian sảnh tầng trệt (View 3.4)" },
+      { src: "assets/projects/pct/pct-foyer-4-0.jpg", label: "Không gian sảnh tầng trệt (View 4)" },
+      { src: "assets/projects/pct/pct-foyer-4.jpg", label: "Không gian sảnh tầng trệt (View 5.1)" },
+      { src: "assets/projects/pct/pct-foyer-5-2.jpg", label: "Không gian sảnh tầng trệt (View 5.2)" },
+      { src: "assets/projects/pct/pct-pool-1.jpg", label: "Khu vực hồ bơi (View 6)" },
+      { src: "assets/projects/pct/pct-pool-2.jpg", label: "Khu vực hồ bơi (View 7.1)" },
+      { src: "assets/projects/pct/pct-pool-7-2.jpg", label: "Khu vực hồ bơi (View 7.2)" },
+      { src: "assets/projects/pct/pct-pool-7-3.jpg", label: "Khu vực hồ bơi (View 7.3)" },
+      { src: "assets/projects/pct/pct-pool-7-4.jpg", label: "Khu vực hồ bơi (View 7.4)" }
     ],
     summary: "Dự án độc lập: trực tiếp thiết kế ý tưởng cảnh quan, triển khai bản vẽ 2D, dựng mô hình 3D SketchUp, render D5 các khu vực cổng đón, sảnh đón và hồ bơi, hậu kỳ Photoshop và lập Material board.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
@@ -72,28 +72,28 @@ const projects = [
     category: "concept",
     phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
     company: "ONG & ONG Co., LTD.",
-    image: "assets/projects/kog/kog-gf-gate.png",
+    image: "assets/projects/kog/kog-gf-gate.jpg",
     gallery: [
-      { src: "assets/projects/kog/kog-gf-gate.png", label: "Cổng đón tầng trệt (1.1)" },
-      { src: "assets/projects/kog/kog-gf-gate-2.png", label: "Cổng đón tầng trệt (1.1.2)" },
-      { src: "assets/projects/kog/kog-gf-playground.png", label: "Sân chơi trẻ em tầng trệt (1.2)" },
-      { src: "assets/projects/kog/kog-gf-bbq.png", label: "Khu BBQ tầng trệt (1.3)" },
-      { src: "assets/projects/kog/kog-gf-dropoff.png", label: "Khu vực Drop-off tầng trệt (1.4)" },
-      { src: "assets/projects/kog/kog-gf-greenisland.png", label: "Đảo xanh tầng trệt (1.5)" },
-      { src: "assets/projects/kog/kog-gf-canalside.png", label: "Cảnh quan ven kênh (1.6)" },
-      { src: "assets/projects/kog/kog-gf-garden.png", label: "Vườn tầng trệt (1.7)" },
-      { src: "assets/projects/kog/kog-pool.png", label: "Hồ bơi tiện ích (2.1)" },
-      { src: "assets/projects/kog/kog-pool-2.png", label: "Hồ bơi tiện ích (2.2)" },
-      { src: "assets/projects/kog/kog-kidszone-1.png", label: "Khu vui chơi trẻ em (2.3)" },
-      { src: "assets/projects/kog/kog-kidszone-2.png", label: "Khu vui chơi trẻ em (2.4)" },
-      { src: "assets/projects/kog/kog-library.png", label: "Không gian thư viện (2.5)" },
-      { src: "assets/projects/kog/kog-3f-garden.png", label: "Vườn cảnh quan tầng 3F (2.6)" },
-      { src: "assets/projects/kog/kog-3f-garden-2.png", label: "Vườn cảnh quan tầng 3F (2.7)" },
-      { src: "assets/projects/kog/kog-3f-hallway.png", label: "Hành lang cảnh quan tầng 3F (2.8)" },
-      { src: "assets/projects/kog/kog-29f-garden.png", label: "Vườn trên cao tầng 29F (3.1)" },
-      { src: "assets/projects/kog/kog-29f-movie.png", label: "Movie Lounge tầng 29F (3.2)" },
-      { src: "assets/projects/kog/kog-29f-garden-2.png", label: "Vườn trên cao tầng 29F (3.3)" },
-      { src: "assets/projects/kog/kog-29f-yoga.png", label: "Sân Yoga tầng 29F (3.4)" }
+      { src: "assets/projects/kog/kog-gf-gate.jpg", label: "Cổng đón tầng trệt (1.1)" },
+      { src: "assets/projects/kog/kog-gf-gate-2.jpg", label: "Cổng đón tầng trệt (1.1.2)" },
+      { src: "assets/projects/kog/kog-gf-playground.jpg", label: "Sân chơi trẻ em tầng trệt (1.2)" },
+      { src: "assets/projects/kog/kog-gf-bbq.jpg", label: "Khu BBQ tầng trệt (1.3)" },
+      { src: "assets/projects/kog/kog-gf-dropoff.jpg", label: "Khu vực Drop-off tầng trệt (1.4)" },
+      { src: "assets/projects/kog/kog-gf-greenisland.jpg", label: "Đảo xanh tầng trệt (1.5)" },
+      { src: "assets/projects/kog/kog-gf-canalside.jpg", label: "Cảnh quan ven kênh (1.6)" },
+      { src: "assets/projects/kog/kog-gf-garden.jpg", label: "Vườn tầng trệt (1.7)" },
+      { src: "assets/projects/kog/kog-pool.jpg", label: "Hồ bơi tiện ích (2.1)" },
+      { src: "assets/projects/kog/kog-pool-2.jpg", label: "Hồ bơi tiện ích (2.2)" },
+      { src: "assets/projects/kog/kog-kidszone-1.jpg", label: "Khu vui chơi trẻ em (2.3)" },
+      { src: "assets/projects/kog/kog-kidszone-2.jpg", label: "Khu vui chơi trẻ em (2.4)" },
+      { src: "assets/projects/kog/kog-library.jpg", label: "Không gian thư viện (2.5)" },
+      { src: "assets/projects/kog/kog-3f-garden.jpg", label: "Vườn cảnh quan tầng 3F (2.6)" },
+      { src: "assets/projects/kog/kog-3f-garden-2.jpg", label: "Vườn cảnh quan tầng 3F (2.7)" },
+      { src: "assets/projects/kog/kog-3f-hallway.jpg", label: "Hành lang cảnh quan tầng 3F (2.8)" },
+      { src: "assets/projects/kog/kog-29f-garden.jpg", label: "Vườn trên cao tầng 29F (3.1)" },
+      { src: "assets/projects/kog/kog-29f-movie.jpg", label: "Movie Lounge tầng 29F (3.2)" },
+      { src: "assets/projects/kog/kog-29f-garden-2.jpg", label: "Vườn trên cao tầng 29F (3.3)" },
+      { src: "assets/projects/kog/kog-29f-yoga.jpg", label: "Sân Yoga tầng 29F (3.4)" }
     ],
     summary: "Phối hợp thiết kế ý tưởng cảnh quan các tầng tiện ích (3F, 29F), dựng 3D SketchUp, render và hoàn thiện ảnh diễn họa.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
@@ -110,15 +110,15 @@ const projects = [
     category: "concept",
     phase: "Thiết kế ý tưởng cảnh quan - Mô hình 3D & Diễn họa",
     company: "ONG & ONG Co., LTD.",
-    image: "assets/projects/lavida/lavida-v1.png",
+    image: "assets/projects/lavida/lavida-v1.jpg",
     gallery: [
-      { src: "assets/projects/lavida/lavida-v1.png", label: "Phối cảnh tổng thể (View 1)" },
-      { src: "assets/projects/lavida/lavida-v2-1.png", label: "Không gian cảnh quan (View 2-1)" },
-      { src: "assets/projects/lavida/lavida-v2-2.png", label: "Không gian cảnh quan (View 2-2)" },
-      { src: "assets/projects/lavida/lavida-v2-3.png", label: "Không gian cảnh quan (View 2-3)" },
-      { src: "assets/projects/lavida/lavida-v2-4.png", label: "Không gian cảnh quan (View 2-4)" },
-      { src: "assets/projects/lavida/lavida-v3-1.png", label: "Phối cảnh phân khu (View 3-1)" },
-      { src: "assets/projects/lavida/lavida-v4-1.png", label: "Phối cảnh tiện ích (View 4-1)" }
+      { src: "assets/projects/lavida/lavida-v1.jpg", label: "Phối cảnh tổng thể (View 1)" },
+      { src: "assets/projects/lavida/lavida-v2-1.jpg", label: "Không gian cảnh quan (View 2-1)" },
+      { src: "assets/projects/lavida/lavida-v2-2.jpg", label: "Không gian cảnh quan (View 2-2)" },
+      { src: "assets/projects/lavida/lavida-v2-3.jpg", label: "Không gian cảnh quan (View 2-3)" },
+      { src: "assets/projects/lavida/lavida-v2-4.jpg", label: "Không gian cảnh quan (View 2-4)" },
+      { src: "assets/projects/lavida/lavida-v3-1.jpg", label: "Phối cảnh phân khu (View 3-1)" },
+      { src: "assets/projects/lavida/lavida-v4-1.jpg", label: "Phối cảnh tiện ích (View 4-1)" }
     ],
     summary: "• Phối hợp thiết kế ý tưởng cảnh quan, dựng mô hình 3D SketchUp và xuất ảnh diễn họa bằng D5 Render.\n• Triển khai, hướng dẫn đội ngũ và đưa D5 Render trở thành phần mềm render chính của team.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
@@ -132,19 +132,19 @@ const projects = [
     image: "assets/projects/frasers/frasers-area-a.jpg",
     gallery: [
       { src: "assets/projects/frasers/frasers-area-a.jpg", label: "Phân khu Compound — Area A" },
-      { src: "assets/projects/frasers/frasers-showunit.png", label: "Lối vào khu nhà mẫu (Showunit)" },
-      { src: "assets/projects/frasers/frasers-showunit-corner.png", label: "Nhà mẫu căn góc (Corner Unit)" },
-      { src: "assets/projects/frasers/frasers-showunit-op2.png", label: "Sân vườn lối vào nhà mẫu (Option 2)" },
-      { src: "assets/projects/frasers/frasers-showunit-top1.png", label: "Mặt bằng trên cao Showunit (Entrance)" },
-      { src: "assets/projects/frasers/frasers-showunit-top2.png", label: "Mặt bằng trên cao Showunit (Corner)" },
-      { src: "assets/projects/frasers/frasers-street-chala.png", label: "Cảnh quan trục đường (Chà Là)" },
-      { src: "assets/projects/frasers/frasers-street-osaka.png", label: "Cảnh quan trục đường (Osaka Hoa Đỏ)" },
-      { src: "assets/projects/frasers/frasers-salegallery-2.png", label: "Khu nhà điều hành (Sale Gallery 02)" },
-      { src: "assets/projects/frasers/frasers-salegallery-3.png", label: "Khu nhà điều hành (Sale Gallery 03)" },
+      { src: "assets/projects/frasers/frasers-showunit.jpg", label: "Lối vào khu nhà mẫu (Showunit)" },
+      { src: "assets/projects/frasers/frasers-showunit-corner.jpg", label: "Nhà mẫu căn góc (Corner Unit)" },
+      { src: "assets/projects/frasers/frasers-showunit-op2.jpg", label: "Sân vườn lối vào nhà mẫu (Option 2)" },
+      { src: "assets/projects/frasers/frasers-showunit-top1.jpg", label: "Mặt bằng trên cao Showunit (Entrance)" },
+      { src: "assets/projects/frasers/frasers-showunit-top2.jpg", label: "Mặt bằng trên cao Showunit (Corner)" },
+      { src: "assets/projects/frasers/frasers-street-chala.jpg", label: "Cảnh quan trục đường (Chà Là)" },
+      { src: "assets/projects/frasers/frasers-street-osaka.jpg", label: "Cảnh quan trục đường (Osaka Hoa Đỏ)" },
+      { src: "assets/projects/frasers/frasers-salegallery-2.jpg", label: "Khu nhà điều hành (Sale Gallery 02)" },
+      { src: "assets/projects/frasers/frasers-salegallery-3.jpg", label: "Khu nhà điều hành (Sale Gallery 03)" },
       { src: "assets/projects/frasers/frasers-area-b.jpg", label: "Phân khu Compound — Area B" },
       { src: "assets/projects/frasers/frasers-area-c.jpg", label: "Phân khu Compound — Area C" },
-      { src: "assets/projects/frasers/frasers-compound-s1.png", label: "Cảnh quan Compound (Scene 1)" },
-      { src: "assets/projects/frasers/frasers-linear-park.png", label: "Công viên tuyến tính (Linear Park)" },
+      { src: "assets/projects/frasers/frasers-compound-s1.jpg", label: "Cảnh quan Compound (Scene 1)" },
+      { src: "assets/projects/frasers/frasers-linear-park.jpg", label: "Công viên tuyến tính (Linear Park)" },
       { src: "assets/projects/frasers/frasers-welcomegate-1.jpg", label: "Cổng chào dự án (Welcome Gate 01)" },
       { src: "assets/projects/frasers/frasers-welcomegate-2.jpg", label: "Cổng chào dự án (Welcome Gate 02)" }
     ],
@@ -160,12 +160,12 @@ const projects = [
     image: "assets/projects/rox/rox-01-thumb.png?v=2",
     gallery: [
       { src: "assets/projects/rox/rox-01-op1-masterplan-1.png", label: "Option 1 — Master Plan Concept (01)" },
-      { src: "assets/projects/rox/rox-02-op1-masterplan-2.png", label: "Option 1 — Master Plan Concept (02)" },
-      { src: "assets/projects/rox/rox-03-op1-masterplan-3.png", label: "Option 1 — Master Plan Concept (03)" },
-      { src: "assets/projects/rox/rox-04-op1-view01.png", label: "Option 1 — Phối cảnh (View 01)" },
-      { src: "assets/projects/rox/rox-05-op1-view02.png", label: "Option 1 — Phối cảnh (View 02)" },
-      { src: "assets/projects/rox/rox-06-op1-view03.png", label: "Option 1 — Phối cảnh (View 03)" },
-      { src: "assets/projects/rox/rox-07-op1-view04.png", label: "Option 1 — Phối cảnh (View 04)" },
+      { src: "assets/projects/rox/rox-02-op1-masterplan-2.jpg", label: "Option 1 — Master Plan Concept (02)" },
+      { src: "assets/projects/rox/rox-03-op1-masterplan-3.jpg", label: "Option 1 — Master Plan Concept (03)" },
+      { src: "assets/projects/rox/rox-04-op1-view01.jpg", label: "Option 1 — Phối cảnh (View 01)" },
+      { src: "assets/projects/rox/rox-05-op1-view02.jpg", label: "Option 1 — Phối cảnh (View 02)" },
+      { src: "assets/projects/rox/rox-06-op1-view03.jpg", label: "Option 1 — Phối cảnh (View 03)" },
+      { src: "assets/projects/rox/rox-07-op1-view04.jpg", label: "Option 1 — Phối cảnh (View 04)" },
       { src: "assets/projects/rox/rox-08-op2-view01.jpg", label: "Option 2 — Phối cảnh (View 01)" },
       { src: "assets/projects/rox/rox-09-op2-view02.jpg", label: "Option 2 — Phối cảnh (View 02)" },
       { src: "assets/projects/rox/rox-10-op2-view03.jpg", label: "Option 2 — Phối cảnh (View 03)" },
@@ -194,12 +194,12 @@ const projects = [
       { src: "assets/projects/cit/cit-10-khu03-03.jpg", label: "Cảnh quan Khu 03 (View 03)" },
       { src: "assets/projects/cit/cit-11-centralpark-01.jpg", label: "Công viên trung tâm — Central Park (View 01)" },
       { src: "assets/projects/cit/cit-12-centralpark-02.jpg", label: "Công viên trung tâm — Central Park (View 02)" },
-      { src: "assets/projects/cit/cit-13-phase15-dailocay-01.png", label: "Phase 1.5 — Đại lộ cây (View 01)" },
-      { src: "assets/projects/cit/cit-14-phase15-dailocay-02.png", label: "Phase 1.5 — Đại lộ cây (View 02)" },
-      { src: "assets/projects/cit/cit-15-linearpark-01.png", label: "Công viên tuyến tính — Linear Park (View 01)" },
-      { src: "assets/projects/cit/cit-16-linearpark-02.png", label: "Công viên tuyến tính — Linear Park (View 02)" },
-      { src: "assets/projects/cit/cit-17-linearpark-03.png", label: "Công viên tuyến tính — Linear Park (View 03)" },
-      { src: "assets/projects/cit/cit-18-linearpark-04.png", label: "Công viên tuyến tính — Linear Park (View 04)" }
+      { src: "assets/projects/cit/cit-13-phase15-dailocay-01.jpg", label: "Phase 1.5 — Đại lộ cây (View 01)" },
+      { src: "assets/projects/cit/cit-14-phase15-dailocay-02.jpg", label: "Phase 1.5 — Đại lộ cây (View 02)" },
+      { src: "assets/projects/cit/cit-15-linearpark-01.jpg", label: "Công viên tuyến tính — Linear Park (View 01)" },
+      { src: "assets/projects/cit/cit-16-linearpark-02.jpg", label: "Công viên tuyến tính — Linear Park (View 02)" },
+      { src: "assets/projects/cit/cit-17-linearpark-03.jpg", label: "Công viên tuyến tính — Linear Park (View 03)" },
+      { src: "assets/projects/cit/cit-18-linearpark-04.jpg", label: "Công viên tuyến tính — Linear Park (View 04)" }
     ],
     summary: "Phối hợp thiết kế ý tưởng cảnh quan khu dân cư và công viên trung tâm, tham gia xử lí các vấn đề đối với dự án có quy mô lớn, dựng 3D SketchUp và xuất ảnh diễn họa D5 Render.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
@@ -523,7 +523,7 @@ grid.addEventListener("click", (e) => {
        </div>`
     : "";
   modalBody.innerHTML = `
-    ${p.image ? `<img id="modalMainImg" class="modal-img" src="${p.image}" alt="${p.title}" />` : ""}
+    ${p.image ? `<img id="modalMainImg" class="modal-img" src="${toCardThumb(p.image)}" data-full-src="${p.image}" alt="${p.title}" decoding="async" />` : ""}
     ${galleryHtml}
     <span class="section-tag">${p.phase}</span>
     <h2 style="margin-bottom:6px">${p.title}</h2>
@@ -547,7 +547,8 @@ grid.addEventListener("click", (e) => {
       const item = ev.target.closest(".modal-gallery-item");
       if (!item) return;
       const mImg = document.getElementById("modalMainImg");
-      mImg.src = item.dataset.src;
+      mImg.src = toCardThumb(item.dataset.src);
+      mImg.dataset.fullSrc = item.dataset.src;
       mImg.alt = item.title || p.title;
       modalGallery.querySelectorAll(".modal-gallery-item").forEach((el) => el.classList.remove("active"));
       item.classList.add("active");
@@ -559,7 +560,8 @@ grid.addEventListener("click", (e) => {
       const items = p.gallery
         ? p.gallery.map((g) => ({ src: g.src, label: g.label }))
         : [{ src: p.image, label: p.title }];
-      const curIdx = Math.max(0, items.findIndex((x) => x.src === modalMainImg.getAttribute("src")));
+      const activeSrc = modalMainImg.dataset.fullSrc || modalMainImg.getAttribute("src");
+      const curIdx = Math.max(0, items.findIndex((x) => x.src === activeSrc));
       openLightbox(items, curIdx);
     });
   }
@@ -674,13 +676,28 @@ function resetLightboxZoom() {
   applyLightboxZoom();
 }
 
+let lightboxLoadToken = 0;
+
 function renderLightbox() {
   const item = lightboxItems[lightboxIndex];
   if (!item) return;
   resetLightboxZoom();
-  lightboxImg.src = item.src;
+  const token = ++lightboxLoadToken;
+  const previewSrc = toCardThumb(item.src);
+  const hasSeparateFull = Boolean(previewSrc && previewSrc !== item.src);
+  lightboxImg.src = hasSeparateFull ? previewSrc : item.src;
   lightboxImg.alt = item.label || "";
   lightboxCaption.textContent = item.label ? `${item.label} (${lightboxIndex + 1}/${lightboxItems.length})` : "";
+  if (hasSeparateFull) {
+    const hdLoader = new Image();
+    hdLoader.decoding = "async";
+    hdLoader.onload = () => {
+      if (token !== lightboxLoadToken) return;
+      lightboxImg.src = item.src;
+      if (zoomScale > 1) applyLightboxZoom();
+    };
+    hdLoader.src = item.src;
+  }
   const showNav = lightboxItems.length > 1;
   lightboxPrev.style.display = showNav ? "block" : "none";
   lightboxNext.style.display = showNav ? "block" : "none";
@@ -858,7 +875,7 @@ if (heroThumbs && heroMainImg) {
   function setHeroSlide(idx) {
     heroIndex = (idx + thumbBtns.length) % thumbBtns.length;
     const btn = thumbBtns[heroIndex];
-    heroMainImg.src = btn.dataset.src;
+    heroMainImg.src = toCardThumb(btn.dataset.src);
     heroMainImg.alt = btn.dataset.alt || "Serena Riverside";
     thumbBtns.forEach((b) => b.classList.remove("active"));
     btn.classList.add("active");
