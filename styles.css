@@ -404,7 +404,10 @@ h1, h2, h3 {
 .featured-band {
   position: relative;
   overflow: hidden;
-  padding: 96px 0;
+  padding: 155px 0;
+  min-height: clamp(680px, 54vw, 840px);
+  display: flex;
+  align-items: center;
   background: #141414;
   color: #ffffff;
 }
@@ -422,10 +425,10 @@ h1, h2, h3 {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 100vw;
-  height: 56.25vw;
-  min-height: 100%;
-  min-width: 177.78vh;
+  width: 118vw;
+  height: 66.38vw;
+  min-height: calc(100% + 160px);
+  min-width: calc(177.78vh + 284px);
   transform: translate(-50%, -50%);
   border: 0;
 }
@@ -433,7 +436,7 @@ h1, h2, h3 {
 .hero-video-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(20, 20, 20, 0.52);
+  background: rgba(20, 20, 20, 0.36);
   z-index: 1;
   pointer-events: none;
 }
@@ -442,14 +445,15 @@ h1, h2, h3 {
   position: relative;
   z-index: 2;
   margin-top: 0;
+  width: 100%;
 }
 
 .hero-frame {
-  background: var(--surface);
-  border: 1px solid var(--border);
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.38);
   border-radius: var(--radius);
   overflow: hidden;
-  box-shadow: var(--shadow);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.28);
   width: 100%;
   max-width: 100%;
   display: grid;
@@ -479,7 +483,9 @@ h1, h2, h3 {
   flex-wrap: nowrap;
   gap: 6px;
   padding: 8px 10px 6px;
-  background: var(--surface);
+  background: rgba(255, 255, 255, 0.80);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   overflow-x: auto;
   scrollbar-width: none;
   -ms-overflow-style: none;
@@ -519,7 +525,10 @@ h1, h2, h3 {
   flex-direction: column;
   justify-content: center;
   padding: 20px 22px;
-  border-left: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-left: 1px solid rgba(255, 255, 255, 0.42);
   gap: 10px;
 }
 
@@ -789,7 +798,7 @@ h1, h2, h3 {
 
 .hero-caption-meta {
   font-size: 12.5px;
-  color: var(--muted);
+  color: #262926;
   margin-top: 2px;
   line-height: 1.45;
 }
@@ -837,13 +846,13 @@ h1, h2, h3 {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 1.4px;
-  color: var(--accent);
+  color: #465434;
   font-weight: 700;
 }
 
 .hero-caption strong {
   font-size: 14px;
-  color: var(--primary);
+  color: #111311;
 }
 
 /* Sections */
@@ -1625,12 +1634,17 @@ h1, h2, h3 {
   .menu-toggle {
     display: inline-block;
   }
+  .featured-band {
+    padding: 56px 0;
+    min-height: auto;
+  }
   .hero-caption {
   display: flex;
   flex-direction: column;
   justify-content: center;
   padding: 24px 26px;
-  border-left: 1px solid var(--border);
+  border-left: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.42);
   gap: 8px;
 }
 
