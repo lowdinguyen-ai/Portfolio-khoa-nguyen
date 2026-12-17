@@ -160,12 +160,12 @@ const projects = [
     image: "assets/projects/rox/rox-01-thumb.png?v=2",
     gallery: [
       { src: "assets/projects/rox/rox-01-op1-masterplan-1.png", label: "Option 1 — Master Plan Concept (01)" },
-      { src: "assets/projects/rox/rox-02-op1-masterplan-2.jpg", label: "Option 1 — Master Plan Concept (02)" },
-      { src: "assets/projects/rox/rox-03-op1-masterplan-3.jpg", label: "Option 1 — Master Plan Concept (03)" },
-      { src: "assets/projects/rox/rox-04-op1-view01.jpg", label: "Option 1 — Phối cảnh (View 01)" },
-      { src: "assets/projects/rox/rox-05-op1-view02.jpg", label: "Option 1 — Phối cảnh (View 02)" },
-      { src: "assets/projects/rox/rox-06-op1-view03.jpg", label: "Option 1 — Phối cảnh (View 03)" },
-      { src: "assets/projects/rox/rox-07-op1-view04.jpg", label: "Option 1 — Phối cảnh (View 04)" },
+      { src: "assets/projects/rox/rox-02-op1-masterplan-2.png", label: "Option 1 — Master Plan Concept (02)" },
+      { src: "assets/projects/rox/rox-03-op1-masterplan-3.png", label: "Option 1 — Master Plan Concept (03)" },
+      { src: "assets/projects/rox/rox-04-op1-view01.png", label: "Option 1 — Phối cảnh (View 01)" },
+      { src: "assets/projects/rox/rox-05-op1-view02.png", label: "Option 1 — Phối cảnh (View 02)" },
+      { src: "assets/projects/rox/rox-06-op1-view03.png", label: "Option 1 — Phối cảnh (View 03)" },
+      { src: "assets/projects/rox/rox-07-op1-view04.png", label: "Option 1 — Phối cảnh (View 04)" },
       { src: "assets/projects/rox/rox-08-op2-view01.jpg", label: "Option 2 — Phối cảnh (View 01)" },
       { src: "assets/projects/rox/rox-09-op2-view02.jpg", label: "Option 2 — Phối cảnh (View 02)" },
       { src: "assets/projects/rox/rox-10-op2-view03.jpg", label: "Option 2 — Phối cảnh (View 03)" },
@@ -194,12 +194,12 @@ const projects = [
       { src: "assets/projects/cit/cit-10-khu03-03.jpg", label: "Cảnh quan Khu 03 (View 03)" },
       { src: "assets/projects/cit/cit-11-centralpark-01.jpg", label: "Công viên trung tâm — Central Park (View 01)" },
       { src: "assets/projects/cit/cit-12-centralpark-02.jpg", label: "Công viên trung tâm — Central Park (View 02)" },
-      { src: "assets/projects/cit/cit-13-phase15-dailocay-01.jpg", label: "Phase 1.5 — Đại lộ cây (View 01)" },
-      { src: "assets/projects/cit/cit-14-phase15-dailocay-02.jpg", label: "Phase 1.5 — Đại lộ cây (View 02)" },
-      { src: "assets/projects/cit/cit-15-linearpark-01.jpg", label: "Công viên tuyến tính — Linear Park (View 01)" },
-      { src: "assets/projects/cit/cit-16-linearpark-02.jpg", label: "Công viên tuyến tính — Linear Park (View 02)" },
-      { src: "assets/projects/cit/cit-17-linearpark-03.jpg", label: "Công viên tuyến tính — Linear Park (View 03)" },
-      { src: "assets/projects/cit/cit-18-linearpark-04.jpg", label: "Công viên tuyến tính — Linear Park (View 04)" }
+      { src: "assets/projects/cit/cit-13-phase15-dailocay-01.png", label: "Phase 1.5 — Đại lộ cây (View 01)" },
+      { src: "assets/projects/cit/cit-14-phase15-dailocay-02.png", label: "Phase 1.5 — Đại lộ cây (View 02)" },
+      { src: "assets/projects/cit/cit-15-linearpark-01.png", label: "Công viên tuyến tính — Linear Park (View 01)" },
+      { src: "assets/projects/cit/cit-16-linearpark-02.png", label: "Công viên tuyến tính — Linear Park (View 02)" },
+      { src: "assets/projects/cit/cit-17-linearpark-03.png", label: "Công viên tuyến tính — Linear Park (View 03)" },
+      { src: "assets/projects/cit/cit-18-linearpark-04.png", label: "Công viên tuyến tính — Linear Park (View 04)" }
     ],
     summary: "Phối hợp thiết kế ý tưởng cảnh quan khu dân cư và công viên trung tâm, tham gia xử lí các vấn đề đối với dự án có quy mô lớn, dựng 3D SketchUp và xuất ảnh diễn họa D5 Render.",
     tools: ["AutoCAD", "SketchUp", "D5 Render", "Photoshop"],
@@ -448,6 +448,12 @@ function toThumb(src) {
   return clean.replace("assets/projects/", "assets/thumbs/projects/").replace(/\.(png|jpe?g)$/i, ".jpg");
 }
 
+function toCardThumb(src) {
+  if (!src || !src.startsWith("assets/projects/") || src.includes("rox-01-thumb")) return src;
+  const clean = src.split("?")[0];
+  return clean.replace("assets/projects/", "assets/cards/projects/").replace(/\.(png|jpe?g)$/i, ".jpg");
+}
+
 function renderProjects(filter = currentFilter) {
   currentFilter = filter;
   const list = filter === "all" ? projects : projects.filter((p) => p.category === filter);
@@ -459,7 +465,7 @@ function renderProjects(filter = currentFilter) {
       const numLabel = String(idx + 1).padStart(2, "0");
       const isReversed = idx % 2 === 1 ? "is-reversed" : "";
       const thumb = p.image
-        ? `<img src="${toThumb(p.image)}" alt="${p.title}" loading="lazy" decoding="async" />`
+        ? `<img src="${toCardThumb(p.image)}" alt="${p.title}" loading="lazy" decoding="async" draggable="false" />`
         : `<div class="project-placeholder">
              <span class="placeholder-code">${p.company}</span>
              <div class="placeholder-title">${p.title}</div>
@@ -1076,3 +1082,22 @@ if (langToggle) {
 }
 
 applyLanguage(currentLang);
+
+// Protect portfolio images from right-click / drag / save shortcuts
+document.addEventListener("contextmenu", (e) => {
+  if (e.target.closest("img, .project-thumb, .hero-media-wrap, .lightbox-stage, .hero-portrait-card")) {
+    e.preventDefault();
+  }
+});
+
+document.addEventListener("dragstart", (e) => {
+  if (e.target.tagName === "IMG") {
+    e.preventDefault();
+  }
+});
+
+document.addEventListener("keydown", (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") {
+    e.preventDefault();
+  }
+});
