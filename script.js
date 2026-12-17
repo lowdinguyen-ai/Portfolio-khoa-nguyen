@@ -966,7 +966,6 @@ const enTexts = {
   "nav.cv": "CV",
   "nav.portfolio": "Portfolio",
   "hero.eyebrow": "Landscape Architect • Ho Chi Minh City",
-  "hero.p2": "Beyond design, I am especially passionate about 3D modeling and visualization to communicate design concepts clearly and effectively. In every project, I value structured workflows, teamwork, proactive learning, and applying AI tools to support concept development and enhance design workflow efficiency.",
   "hero.ctaProjects": "Explore Projects",
   "hero.ctaCv": "Download / Print CV (PDF)",
   "hero.stat1Num": "~2 Years",
@@ -1027,6 +1026,7 @@ const enTexts = {
 const enHtmlTexts = {
   "hero.title": "Crafting landscape spaces from <em>Concept</em> to <em>Construction Docs</em>",
   "hero.p1": "I am <strong>Nguyen Dang Khoa</strong>, a Landscape Architect graduated from Ho Chi Minh City University of Architecture. Starting internships and real-world project collaborations from my first year at university alongside nearly 2 years of specialized experience in design, I have worked across multiple design phases—from concept development to construction documentation—honing my strengths in creative thinking and user-centric, sustainable spatial problem-solving.",
+  "hero.p2": "Beyond design, I am especially passionate about 3D modeling and visualization to communicate ideas clearly and effectively, while always valuing structured workflows and teamwork. My 5-year goal is to become a <strong>Design Manager</strong> and pioneer the development and integration of <strong>AI</strong> to optimize workflows for Architects.",
   "exp.li1": `<strong>Concept Design &amp; Project Presentation:</strong> Served as Landscape Architect, directly developing landscape design concepts across diverse project typologies:
     <ul class="sub-bullets">
       <li>Urban Township Landscape Architecture</li>
